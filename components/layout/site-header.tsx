@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { COMPANY_INFO, NAVIGATION } from "@/lib/content"
 import { cn } from "@/lib/utils"
 import { useTheme } from "next-themes"
@@ -18,14 +19,19 @@ export function SiteHeader() {
   }, [])
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-14 items-center px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="container mx-auto flex h-16 items-center px-4 sm:px-6 lg:px-8">
         {/* Desktop Navigation */}
         <div className="mr-4 hidden md:flex">
-          <Link href="/" className="mr-6 flex items-center space-x-2">
-            <span className="font-bold">
-              {COMPANY_INFO.name}
-            </span>
+          <Link href="/" className="mr-6 flex items-center space-x-2 pl-4">
+            <div className="relative w-28 h-12 opacity-90 hover:opacity-100 transition-opacity">
+              <Image
+                src="/images/new-logo-v2.jpg"
+                alt={COMPANY_INFO.name}
+                fill
+                className="object-contain object-left"
+              />
+            </div>
           </Link>
           <nav className="flex items-center gap-4 lg:gap-6 text-sm">
             {NAVIGATION.map((item) => (
@@ -45,9 +51,14 @@ export function SiteHeader() {
         {/* Mobile Logo */}
         <div className="flex md:hidden">
           <Link href="/" className="flex items-center space-x-2">
-            <span className="font-bold text-sm sm:text-base">
-              {COMPANY_INFO.name}
-            </span>
+            <div className="relative w-20 h-12 opacity-90">
+              <Image
+                src="/images/new-logo-v2.jpg"
+                alt={COMPANY_INFO.name}
+                fill
+                className="object-contain object-left"
+              />
+            </div>
           </Link>
         </div>
 

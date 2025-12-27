@@ -1,7 +1,7 @@
 export const COMPANY_INFO = {
   name: "LAMDAMPD", // Placeholder, will update if real name found
   tagline: "우리는 감정을 이해하는 AI를 만듭니다",
-  description: "6차원 감정 벡터를 이미지화해 멀티모달 분석 모델로 해석하고 추적하는 감정 분석 AI 모듈 기업",
+  description: "감정 벡터를 이미지화해 멀티모달 분석 모델로 해석하고 추적하는 감정 분석 AI 모듈 기업",
 };
 
 export const NAVIGATION = [
@@ -26,10 +26,10 @@ export const PROBLEM_SECTION = {
 };
 
 export const SOLUTION_SECTION = {
-  title: "감정을 6차원 벡터로 보고, 이미지로 그려냅니다",
+  title: "감정을 벡터로 보고, 이미지로 그려냅니다",
   description: "단순 텍스트 분석이 아닙니다. 우리는 감정을 구조화된 데이터로 변환하여 정밀하게 추적합니다.",
   steps: [
-    { id: 1, title: "Vectorize", description: "감정을 6차원 벡터로 구조화" },
+    { id: 1, title: "Vectorize", description: "감정을 벡터로 구조화" },
     { id: 2, title: "Image Generation", description: "벡터를 ‘감정 지문(Fingerprint)’ 이미지로 변환" },
     { id: 3, title: "AI Analysis", description: "멀티모달 모델이 이미지를 해석" },
     { id: 4, title: "Tracking", description: "시간축에 따른 변화와 패턴 추적" },

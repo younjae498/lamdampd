@@ -1,53 +1,69 @@
-import { Metadata } from "next"
-import { constructMetadata } from "@/lib/seo"
-import { TestCard } from "@/components/sections/test-card"
-
-export const metadata: Metadata = constructMetadata({
-  title: "심리 테스트",
-  description: "LAMDAMPD가 제공하는 다양한 심리 테스트를 통해 자신의 감정과 심리 상태를 이해해보세요. PERMA 이론 기반 테스트부터 다양한 감정 분석 도구를 제공합니다.",
-})
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight, ExternalLink } from "lucide-react";
 
 export default function TestsPage() {
   return (
-    <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
-      {/* Header Section */}
-      <div className="mb-12 text-center">
-        <h1 className="mb-4 text-4xl font-bold tracking-tight sm:text-5xl">
-          심리 테스트
+    <div className="min-h-screen bg-background text-foreground selection:bg-prism-violet/30 pt-24">
+
+      <section className="px-6 md:px-12 lg:px-24 mb-32">
+        <span className="text-prism-orange font-mono text-sm tracking-widest uppercase mb-6 block">
+          Playground
+        </span>
+        <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-[1.0]">
+          Explore your<br />
+          <span className="text-muted-foreground">Mind.</span>
         </h1>
-        <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
-          당신의 감정과 심리 상태를 이해하는 여정을 시작하세요.
-          <br />
-          과학적 이론에 기반한 다양한 테스트를 경험해보세요.
+        <p className="text-xl text-muted-foreground font-light leading-relaxed mb-8 border-l-2 border-border pl-6 max-w-2xl">
+          딱딱한 설문조사가 아닙니다. <br />
+          몰입감 있는 경험(Journey)을 통해 당신의 심해를 탐험해보세요.
         </p>
+      </section>
+
+      <div className="px-6 md:px-12 lg:px-24 grid grid-cols-1 md:grid-cols-2 gap-8 mb-24">
+        {/* Card 1 */}
+        <Link href="https://perma.lamdampd.com" target="_blank" className="group block relative aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden border border-border shadow-lg">
+          <Image src="/images/test-sea.png" alt="Sea" fill className="object-cover transition-transform duration-700 group-hover:scale-105" />
+          <div className="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors" />
+          <div className="absolute top-8 right-8 z-20">
+            <span className="text-xs font-bold text-white uppercase tracking-wider">Play Now</span>
+          </div>
+          <div className="absolute bottom-0 left-0 p-8 w-full z-20">
+            <div className="flex justify-between items-end">
+              <div>
+                <h3 className="text-3xl font-bold text-white mb-2">나의 바다를 찾아서</h3>
+                <p className="text-neutral-300">긍정 심리학(PERMA) 기반 성향 분석</p>
+              </div>
+              <ArrowRight className="text-white transform group-hover:translate-x-2 transition-transform" size={32} />
+            </div>
+          </div>
+        </Link>
+
+        {/* Card 2 */}
+        <Link href="https://prism.lamdampd.com" target="_blank" className="group block relative aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden border border-border ring-1 ring-prism-orange/50 shadow-lg">
+          <Image src="/images/test-prism.png" alt="Prism" fill className="object-cover transition-transform duration-700 group-hover:scale-105" />
+          <div className="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors" />
+          <div className="absolute top-8 right-8 z-20">
+            <span className="bg-prism-orange text-black px-3 py-1 rounded-full text-xs font-bold uppercase">
+              Hot
+            </span>
+          </div>
+          <div className="absolute bottom-0 left-0 p-8 w-full z-20">
+            <div className="flex justify-between items-end">
+              <div>
+                <h3 className="text-3xl font-bold text-white mb-2 font-mono">PRISM Connection</h3>
+                <p className="text-neutral-300">감정 스펙트럼 ID 발급 (Beta)</p>
+              </div>
+              <ExternalLink className="text-white transform group-hover:translate-x-2 transition-transform" size={32} />
+            </div>
+          </div>
+        </Link>
       </div>
 
-      {/* Tests Grid */}
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <TestCard
-          title="나의 바다를 찾아서"
-          description="PERMA 이론을 기반으로 한 심리 테스트로, 당신의 긍정 심리 상태를 바다의 모습으로 표현합니다. 긍정 감정, 몰입, 관계, 의미, 성취의 5가지 요소를 통해 당신의 심리적 웰빙을 탐색해보세요."
-          href="https://perma.lamdampd.com"
-          theory="PERMA 이론 기반"
-        />
+      <footer className="py-20 border-t border-border bg-card text-center">
+        <p className="text-muted-foreground">© 2024 LAMDAMPD. All rights reserved.</p>
+      </footer>
 
-        {/* Placeholder for future tests */}
-        {/* 
-        <TestCard
-          title="다음 테스트 제목"
-          description="테스트 설명..."
-          href="https://test2.lamdampd.com"
-          theory="이론 이름"
-        />
-        */}
-      </div>
-
-      {/* Coming Soon Message */}
-      <div className="mt-12 text-center">
-        <p className="text-sm text-muted-foreground">
-          더 많은 테스트가 곧 추가될 예정입니다. 기대해주세요! 🌊
-        </p>
-      </div>
     </div>
-  )
+  );
 }

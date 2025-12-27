@@ -1,19 +1,817 @@
-import { constructMetadata } from "@/lib/seo"
-import { GlowBackground } from "@/components/ui/glow-background"
-import { PrismIntro } from "@/components/sections/prism-intro"
-import { PageContent } from "@/components/layouts/page-content"
+'use client';
 
-export const metadata = constructMetadata({
-  title: "Home - Emotion AI Module",
-  description: "우리는 감정을 이해하는 AI를 만듭니다.",
-})
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight, ExternalLink, TrendingUp, Shield, Zap } from "lucide-react";
+import { useState, useEffect } from "react";
 
-export default function HomePage() {
+export default function Home() {
+  // PESMA Image Cycling - Using actual PESMA spectrum images
+  const pesmaImages = [
+    '/assets/pesma/pesma-7.png',
+    '/assets/pesma/pesma-8.png',
+    '/assets/pesma/pesma-9.png',
+    '/assets/pesma/pesma-11.png'
+  ];
+
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentImageIndex((prev) => (prev + 1) % pesmaImages.length);
+    }, 2000);
+
+    return () => clearInterval(interval);
+  }, [pesmaImages.length]);
+
   return (
-    <>
-      <PrismIntro />
-      <PageContent />
-      <GlowBackground />
-    </>
-  )
+    <div className="min-h-screen bg-background text-foreground selection:bg-prism-orange/30 font-sans overflow-x-hidden">
+
+      {/* HERO - 신뢰성 & 사업 명확성 */}
+      <section className="relative min-h-screen flex items-center justify-center px-6 md:px-12 lg:px-24 overflow-hidden">
+        {/* Ambient Glow */}
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute top-1/4 left-1/4 w-[800px] h-[800px] bg-prism-blue/20 blur-[150px] rounded-full animate-blob" />
+          <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] bg-prism-violet/20 blur-[150px] rounded-full animate-blob animation-delay-2000" />
+        </div>
+
+        <div className="relative z-10 max-w-7xl mx-auto">
+          {/* 상단 크레덴셜 */}
+          <div className="text-center mb-12">
+            <span className="inline-block px-4 py-2 bg-card border border-border rounded-full text-sm font-mono mb-4">
+              차세대 감정 분석 AI 솔루션
+            </span>
+          </div>
+
+          {/* 메인 헤드라인 */}
+          <h1 className="text-center text-[8vw] md:text-[7vw] lg:text-[5.5rem] xl:text-[7rem] font-black leading-[0.95] mb-6" style={{ letterSpacing: '-0.015em' }}>
+            보이지 않는
+            <br />
+            마음을
+            <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-blue via-prism-violet to-prism-orange">
+              데이터로 읽다
+            </span>
+          </h1>
+
+          {/* 서브 헤드라인 */}
+          <p className="text-center text-lg md:text-xl text-muted-foreground font-light max-w-4xl mx-auto mb-12 leading-relaxed">
+            감정을 이미지로 변환하여 추적하는
+            <br />
+            <span className="font-semibold">감정 이해 솔루션</span>
+          </p>
+
+          {/* CTA */}
+          <div className="flex flex-wrap gap-6 justify-center">
+            <Link
+              href="/technology"
+              className="btn-prism px-8 py-4 text-white font-bold rounded-lg transition-all text-lg shadow-lg hover:shadow-xl"
+            >
+              기술 알아보기
+            </Link>
+            <Link
+              href="/business"
+              className="px-8 py-4 border-2 border-transparent bg-clip-padding relative overflow-hidden font-bold rounded-lg text-lg group"
+              style={{
+                background: 'linear-gradient(var(--background), var(--background)) padding-box, linear-gradient(135deg, var(--prism-violet), var(--prism-blue), var(--prism-green), var(--prism-orange)) border-box'
+              }}
+            >
+              <span className="relative z-10">비즈니스 모델</span>
+              <div className="absolute inset-0 bg-gradient-to-r from-prism-violet/10 to-prism-orange/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 감정 스펙트럼 시각화 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24 bg-gradient-to-b from-background via-card/20 to-background">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
+            <div>
+              <span className="px-4 py-2 bg-prism-orange/10 border border-prism-orange/30 rounded-full text-prism-orange text-sm font-bold uppercase tracking-wider inline-block mb-8">
+                Emotion Spectrum
+              </span>
+              <h2 className="text-5xl md:text-6xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
+                감정을 이미지로
+                <br />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-red via-prism-green to-prism-violet">
+                  시각적 학습과 예측
+                </span>
+              </h2>
+              <p className="text-xl text-muted-foreground leading-relaxed mb-8">
+                복잡한 감정 데이터를 시각화된 팩터 이미지로 변환하여 고성능 컴퓨터 비전(Computer Vision) 모델의 학습 데이터로 활용합니다.
+              </p>
+
+              <div className="space-y-6">
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 bg-gradient-to-br from-prism-blue/20 to-prism-violet/20 rounded-full flex items-center justify-center flex-shrink-0">
+                    <span className="text-2xl">📊</span>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-lg mb-2">CNN 딥러닝</h4>
+                    <p className="text-muted-foreground text-sm">
+                      반환된 팩터 이미지를 CNN 모델로 학습하여 비선형적 감정 패턴 인식 및 분류
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 bg-gradient-to-br from-prism-orange/20 to-prism-red/20 rounded-full flex items-center justify-center flex-shrink-0">
+                    <span className="text-2xl">⚡</span>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-lg mb-2">예측 분석</h4>
+                    <p className="text-muted-foreground text-sm">
+                      시계열 이미지 분석을 통해 감정 상태의 미래 변화 추이 및 조기 경보 시스템 구현
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="relative aspect-square rounded-2xl overflow-hidden border-2 border-border bg-black">
+              <div className="absolute inset-0">
+                {pesmaImages.map((img, index) => (
+                  <img
+                    key={index}
+                    src={img}
+                    alt={`PESMA Emotion Spectrum ${index + 1}`}
+                    className="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000"
+                    style={{
+                      opacity: currentImageIndex === index ? 1 : 0,
+                      zIndex: currentImageIndex === index ? 1 : 0,
+                      transform: 'scale(1.5)'
+                    }}
+                  />
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* PESMA 감정 스펙트럼 예시 */}
+          <div className="mb-12">
+            <h3 className="text-3xl font-bold mb-8 text-center">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-violet to-prism-orange">
+                감정 벡터 시각화
+              </span>
+            </h3>
+            <p className="text-center text-muted-foreground mb-12 max-w-3xl mx-auto">
+              각 개인의 고유한 감정 상태를 벡터로 표현하고, 이를 스펙트럼 이미지로 변환합니다.
+              <br />
+              프리즘을 통과한 빛처럼, 복잡한 감정이 명확한 패턴으로 분리됩니다.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-violet transition-colors">
+              <img
+                src="/assets/pesma/pesma-7.png"
+                alt="Emotion Spectrum 1"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                <div className="text-xs font-mono text-prism-violet">
+                  ID: 7 | PESMA Vector
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-blue transition-colors">
+              <img
+                src="/assets/pesma/pesma-8.png"
+                alt="Emotion Spectrum 2"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                <div className="text-xs font-mono text-prism-blue">
+                  ID: 8 | PESMA Vector
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-green transition-colors">
+              <img
+                src="/assets/pesma/pesma-9.png"
+                alt="Emotion Spectrum 3"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                <div className="text-xs font-mono text-prism-green">
+                  ID: 9 | PESMA Vector
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-orange transition-colors">
+              <img
+                src="/assets/pesma/pesma-11.png"
+                alt="Emotion Spectrum 4"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                <div className="text-xs font-mono text-prism-orange">
+                  ID: 11 | PESMA Vector
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 핵심 가치 제안 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24 bg-card/30 border-y border-border">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-5xl md:text-6xl font-bold mb-16 text-center">
+            단순 분석을 넘어
+            <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
+              변화를 추적합니다
+            </span>
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="p-8 bg-card border border-border rounded-2xl hover:border-prism-blue transition-colors">
+              <TrendingUp className="w-12 h-12 text-prism-blue mb-6" />
+              <h3 className="text-2xl font-bold mb-4">
+                지속적 변화 모니터링
+                <span className="block text-sm text-muted-foreground font-normal mt-1">Drift Tracking</span>
+              </h3>
+              <p className="text-muted-foreground leading-relaxed">
+                개인별 감정 베이스라인 대비 이탈(Drift) 정도를 실시간으로 추적하여 상태 악화 징후를 조기에 발견합니다.
+              </p>
+            </div>
+
+            <div className="p-8 bg-card border border-border rounded-2xl hover:border-prism-orange transition-colors">
+              <Shield className="w-12 h-12 text-prism-orange mb-6" />
+              <h3 className="text-2xl font-bold mb-4">
+                위험 신호 조기 경보
+                <span className="block text-sm text-muted-foreground font-normal mt-1">Early Warning System</span>
+              </h3>
+              <p className="text-muted-foreground leading-relaxed">
+                데이터 기반의 트리거 분석을 통해 사용자가 인지하기 전 위험 신호를 감지하고 골든타임 내 개입을 유도합니다.
+              </p>
+            </div>
+
+            <div className="p-8 bg-card border border-border rounded-2xl hover:border-prism-violet transition-colors">
+              <Zap className="w-12 h-12 text-prism-violet mb-6" />
+              <h3 className="text-2xl font-bold mb-4">
+                맞춤형 개입 및 연계
+                <span className="block text-sm text-muted-foreground font-normal mt-1">Smart Intervention</span>
+              </h3>
+              <p className="text-muted-foreground leading-relaxed">
+                분석 결과에 따라 자가 관리, 상담사 연결, 의료기관 연계 등 상황에 최적화된 솔루션을 자동으로 추천합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 도덕적 비즈니스 모델 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24 bg-gradient-to-b from-card/50 to-background border-y border-border">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-16">
+            <span className="px-4 py-2 bg-prism-green/10 border border-prism-green/30 rounded-full text-prism-green text-sm font-bold uppercase tracking-wider inline-block mb-8">
+              Ethical Business Model
+            </span>
+            <h2 className="text-5xl md:text-6xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
+              우리는
+              <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-green to-prism-blue">
+                API/SDK만 제공합니다
+              </span>
+            </h2>
+            <p className="text-2xl text-muted-foreground font-light leading-relaxed max-w-3xl mx-auto">
+              감정 데이터의 민감성을 존중하며,
+              <br />
+              도덕적 책임을 다하는 기업으로 성장합니다
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div className="p-8 bg-card border-2 border-prism-green/30 rounded-2xl">
+              <div className="w-16 h-16 bg-prism-green/10 rounded-full flex items-center justify-center mb-6">
+                <span className="text-3xl">🛡️</span>
+              </div>
+              <h3 className="text-2xl font-bold mb-4">자동 암호화 처리</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                감정 데이터를 이미지로 변환하여 자동 암호화가 이루어집니다.
+                사용자의 직접적인 오더나 개인정보를 기록하지 않습니다.
+              </p>
+            </div>
+
+            <div className="p-8 bg-card border-2 border-prism-blue/30 rounded-2xl">
+              <div className="w-16 h-16 bg-prism-blue/10 rounded-full flex items-center justify-center mb-6">
+                <span className="text-3xl">🔐</span>
+              </div>
+              <h3 className="text-2xl font-bold mb-4">온디바이스 처리</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                모든 감정 분석은 사용자의 기기 내에서 실시간으로 처리되며,
+                외부 서버로 전송되지 않습니다.
+              </p>
+            </div>
+
+            <div className="p-8 bg-card border-2 border-prism-violet/30 rounded-2xl">
+              <div className="w-16 h-16 bg-prism-violet/10 rounded-full flex items-center justify-center mb-6">
+                <span className="text-3xl">🤝</span>
+              </div>
+              <h3 className="text-2xl font-bold mb-4">파트너 중심</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                자동차, 홈 IoT, 콘텐츠 플랫폼 등 파트너사에게 기술만 제공하며,
+                최종 사용자와의 관계는 파트너가 관리합니다.
+              </p>
+            </div>
+
+            <div className="p-8 bg-card border-2 border-prism-orange/30 rounded-2xl">
+              <div className="w-16 h-16 bg-prism-orange/10 rounded-full flex items-center justify-center mb-6">
+                <span className="text-3xl">⚖️</span>
+              </div>
+              <h3 className="text-2xl font-bold mb-4">투명한 운영</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                감정 데이터의 사용 목적과 범위를 명확히 하며,
+                파트너사와 함께 윤리적 가이드라인을 준수합니다.
+              </p>
+            </div>
+          </div>
+
+          <div className="text-center p-8 bg-gradient-to-r from-prism-green/5 to-prism-blue/5 border border-border rounded-2xl">
+            <p className="text-lg text-foreground font-semibold mb-2">
+              "기술은 강력하지만, 사용 방식은 신중해야 합니다"
+            </p>
+            <p className="text-muted-foreground">
+              LMPD는 감정 AI의 힘을 인정하면서도, 그 책임을 결코 잊지 않습니다
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* 타겟 시장 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <h2 className="text-5xl font-bold mb-8">
+                비임상 구간의
+                <br />
+                거대한 사각지대
+              </h2>
+              <p className="text-xl text-muted-foreground leading-relaxed mb-8">
+                성인 4명 중 1명(22.8%)이 우울 위험군에 해당하지만,
+                병원에 갈 정도는 아니라는 이유로 방치됩니다.
+              </p>
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <div className="w-2 h-2 bg-prism-orange rounded-full mt-2"></div>
+                  <div>
+                    <h4 className="font-bold mb-1">전문 상담 접근성의 한계</h4>
+                    <p className="text-sm text-muted-foreground">비용 부담(42.6%), 심리적 낙인(33.4%)으로 상담센터 방문을 주저</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-2 h-2 bg-prism-orange rounded-full mt-2"></div>
+                  <div>
+                    <h4 className="font-bold mb-1">지속적 모니터링 부재</h4>
+                    <p className="text-sm text-muted-foreground">일회성 자가진단으로는 감정의 악화 패턴을 감지할 수 없음</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-2 h-2 bg-prism-orange rounded-full mt-2"></div>
+                  <div>
+                    <h4 className="font-bold mb-1">골든타임의 상실</h4>
+                    <p className="text-sm text-muted-foreground">적절한 개입 타이밍을 놓쳐 사회적 비용이 증가</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-card p-8 rounded-2xl border border-border">
+              <div className="text-center mb-8">
+                <div className="text-7xl font-black mb-4">22.8%</div>
+                <p className="text-muted-foreground">대한민국 성인 우울 위험군 비율</p>
+              </div>
+              <div className="space-y-4 text-sm">
+                <div className="flex justify-between p-4 bg-background rounded-lg">
+                  <span className="text-muted-foreground">비용 부담</span>
+                  <span className="font-bold">42.6%</span>
+                </div>
+                <div className="flex justify-between p-4 bg-background rounded-lg">
+                  <span className="text-muted-foreground">심리적 부담/낙인</span>
+                  <span className="font-bold">33.4%</span>
+                </div>
+                <p className="text-xs text-muted-foreground pt-4">
+                  출처: 보건복지부 2023 정신건강 실태조사
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3단계 로드맵 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24 bg-card/30 border-y border-border">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-5xl font-bold mb-16 text-center">3단계 확장 전략</h2>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="relative">
+              <div className="absolute -left-4 top-0 w-1 h-full bg-prism-orange rounded-full"></div>
+              <div className="pl-8">
+                <div className="text-7xl font-black text-muted-foreground/10 mb-4">01</div>
+                <span className="text-prism-orange font-mono text-sm uppercase mb-4 block">Phase 01</span>
+                <h3 className="text-3xl font-bold mb-4">데이터 엔진 구축</h3>
+                <p className="text-muted-foreground leading-relaxed mb-6">
+                  심리테스트 고도화로 감정 데이터를 수집 및 학습. 문화·사회적 맥락에 맞는 챗봇 엔진을 위한 초기 데이터 파이프라인 완성.
+                </p>
+                <div className="text-sm text-muted-foreground">
+                  Target: Psychometric Market
+                </div>
+              </div>
+            </div>
+
+            <div className="relative">
+              <div className="absolute -left-4 top-0 w-1 h-full bg-border rounded-full"></div>
+              <div className="pl-8">
+                <div className="text-7xl font-black text-muted-foreground/10 mb-4">02</div>
+                <span className="text-muted-foreground font-mono text-sm uppercase mb-4 block">Phase 02</span>
+                <h3 className="text-3xl font-bold mb-4">B2C 챗봇 플랫폼</h3>
+                <p className="text-muted-foreground leading-relaxed mb-6">
+                  음성/텍스트 대화로 스트레스를 완화하고 일상을 기록하는 구독형 플랫폼. 새로운 형태의 추억(단편영화) 제공.
+                </p>
+                <div className="text-sm text-muted-foreground">
+                  Target: Mental Care Market
+                </div>
+              </div>
+            </div>
+
+            <div className="relative">
+              <div className="absolute -left-4 top-0 w-1 h-full bg-border rounded-full"></div>
+              <div className="pl-8">
+                <div className="text-7xl font-black text-muted-foreground/10 mb-4">03</div>
+                <span className="text-muted-foreground font-mono text-sm uppercase mb-4 block">Phase 03</span>
+                <h3 className="text-3xl font-bold mb-4">감정 모듈 상품화</h3>
+                <p className="text-muted-foreground leading-relaxed mb-6">
+                  직접 서비스 운영 배제, 오직 API/SDK 형태로만 제공하는 윤리적 전략. 기업 및 공공기관에 라이선스 제공.
+                </p>
+                <div className="text-sm text-muted-foreground">
+                  Target: Emotion AI Market
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 기술 시각화 섹션 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="relative aspect-square rounded-2xl overflow-hidden border border-border">
+            <Image
+              src="/images/tech-neural.png"
+              alt="Neural Prism Technology"
+              fill
+              className="object-cover"
+              priority
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-8">
+              <span className="px-3 py-1 bg-prism-orange/20 backdrop-blur border border-prism-orange/50 rounded-full text-xs text-prism-orange font-bold uppercase">
+                Neural Prism™
+              </span>
+            </div>
+          </div>
+
+          <div>
+            <h2 className="text-5xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
+              감정을 이미지로
+              <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-blue to-prism-violet">
+                Vision Learning
+              </span>
+            </h2>
+            <p className="text-xl text-muted-foreground leading-relaxed mb-8">
+              복잡한 감정 데이터를 시각화된 벡터 이미지로 변환하여
+              고성능 컴퓨터 비전(Computer Vision) 모델의 학습 데이터로 활용합니다.
+            </p>
+            <div className="space-y-6">
+              <div className="flex gap-4">
+                <div className="w-12 h-12 bg-prism-blue/10 rounded-full flex items-center justify-center shrink-0">
+                  <span className="text-2xl">🧠</span>
+                </div>
+                <div>
+                  <h4 className="font-bold mb-1">CNN 딥러닝</h4>
+                  <p className="text-sm text-muted-foreground">
+                    변환된 벡터 이미지를 CNN 모델로 학습하여 비선형적 감정 패턴 인식
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-4">
+                <div className="w-12 h-12 bg-prism-orange/10 rounded-full flex items-center justify-center shrink-0">
+                  <span className="text-2xl">📊</span>
+                </div>
+                <div>
+                  <h4 className="font-bold mb-1">예측 분석</h4>
+                  <p className="text-sm text-muted-foreground">
+                    이미지 분석을 통해 감정 상태의 미래 변화 추이 예측
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Use Cases 비주얼 그리드 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24 bg-card/30 border-y border-border">
+        <div className="mb-16 text-center">
+          <h2 className="text-5xl md:text-6xl font-bold mb-6" style={{ letterSpacing: '-0.02em' }}>
+            감정이 스며드는
+            <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-green to-prism-blue">
+              시스템
+            </span>
+          </h2>
+          <p className="text-xl text-muted-foreground">
+            3 Verticals. 9 Scenarios. Infinite Empathy.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+          {/* Adaptive Mobility */}
+          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-orange transition-all duration-300">
+            <Image
+              src="/images/usecase-car.png"
+              alt="Adaptive Mobility"
+              fill
+              className="object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
+            <div className="absolute inset-0 p-8 flex flex-col justify-end">
+              <span className="px-3 py-1 bg-white/10 backdrop-blur border border-white/20 rounded-full text-xs text-white font-medium mb-4 self-start">
+                Adaptive Mobility
+              </span>
+              <h3 className="text-3xl font-bold text-white mb-3">적응형 모빌리티</h3>
+              <p className="text-neutral-200 text-sm mb-4">
+                로드 레이지 예방, 졸음 감지, 탑승객 맞춤 환경 제공
+              </p>
+              <div className="flex gap-2 flex-wrap">
+                <span className="px-2 py-1 bg-red-500/20 text-red-200 text-xs rounded">Road Rage</span>
+                <span className="px-2 py-1 bg-blue-500/20 text-blue-200 text-xs rounded">Drowsiness</span>
+                <span className="px-2 py-1 bg-purple-500/20 text-purple-200 text-xs rounded">Passenger</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Ambient Home */}
+          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-blue transition-all duration-300">
+            <Image
+              src="/images/future-home.png"
+              alt="Ambient Home"
+              fill
+              className="object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
+            <div className="absolute inset-0 p-8 flex flex-col justify-end">
+              <span className="px-3 py-1 bg-white/10 backdrop-blur border border-white/20 rounded-full text-xs text-white font-medium mb-4 self-start">
+                Ambient Home
+              </span>
+              <h3 className="text-3xl font-bold text-white mb-3">앰비언트 홈</h3>
+              <p className="text-neutral-200 text-sm mb-4">
+                명령어 없이 공기처럼 스며드는 케어
+              </p>
+              <div className="flex gap-2 flex-wrap">
+                <span className="px-2 py-1 bg-yellow-500/20 text-yellow-200 text-xs rounded">Silent Welcome</span>
+                <span className="px-2 py-1 bg-green-500/20 text-green-200 text-xs rounded">Family Harmony</span>
+                <span className="px-2 py-1 bg-purple-500/20 text-purple-200 text-xs rounded">Sleep Care</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Interactive Content */}
+          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-violet transition-all duration-300">
+            <Image
+              src="/images/glass-brain.png"
+              alt="Interactive Content"
+              fill
+              className="object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
+            <div className="absolute inset-0 p-8 flex flex-col justify-end">
+              <span className="px-3 py-1 bg-white/10 backdrop-blur border border-white/20 rounded-full text-xs text-white font-medium mb-4 self-start">
+                Interactive Content
+              </span>
+              <h3 className="text-3xl font-bold text-white mb-3">반응형 스토리텔링</h3>
+              <p className="text-neutral-200 text-sm mb-4">
+                당신의 심장박동이 곧 스토리의 전개
+              </p>
+              <div className="flex gap-2 flex-wrap">
+                <span className="px-2 py-1 bg-red-500/20 text-red-200 text-xs rounded">Adaptive Horror</span>
+                <span className="px-2 py-1 bg-pink-500/20 text-pink-200 text-xs rounded">Interactive Cinema</span>
+                <span className="px-2 py-1 bg-blue-500/20 text-blue-200 text-xs rounded">Empathetic Tutor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Impact 비주얼 섹션 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <h2 className="text-5xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
+              안전하고 건강한
+              <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-green to-prism-blue">
+                디지털 생태계
+              </span>
+            </h2>
+            <p className="text-xl text-muted-foreground leading-relaxed mb-8">
+              차가운 네트워크 위에 신뢰를 재건합니다.
+              디지털 공간에서도 따뜻한 공감이 흐르도록.
+            </p>
+            <div className="space-y-6">
+              <div className="p-6 bg-card border border-border rounded-xl">
+                <h4 className="font-bold mb-2 flex items-center gap-2">
+                  <span className="text-2xl">🌐</span>
+                  맥락 복원
+                </h4>
+                <p className="text-sm text-muted-foreground">
+                  온라인 혐오와 갈등의 대부분은 '맥락의 부재'에서 시작됩니다.
+                  텍스트에 감정의 메타데이터를 부여하여 불필요한 오해를 예방합니다.
+                </p>
+              </div>
+              <div className="p-6 bg-card border border-border rounded-xl">
+                <h4 className="font-bold mb-2 flex items-center gap-2">
+                  <span className="text-2xl">💊</span>
+                  디지털 치료제
+                </h4>
+                <p className="text-sm text-muted-foreground">
+                  스마트폰과 워치를 '마음 건강 지킴이'로 변화시켜
+                  병원에 가기 전, 일상 속에서 가장 가까운 심리 케어 솔루션을 제공합니다.
+                </p>
+              </div>
+              <div className="p-6 bg-card border border-border rounded-xl">
+                <h4 className="font-bold mb-2 flex items-center gap-2">
+                  <span className="text-2xl">🤝</span>
+                  자폐 스펙트럼을 위한 기술
+                </h4>
+                <p className="text-sm text-muted-foreground">
+                  감정을 읽는 데 어려움을 겪는 자폐 스펙트럼(ASD) 아동들에게,
+                  LMPD의 안경은 세상과 소통하는 창이 됩니다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="relative aspect-square rounded-2xl overflow-hidden border border-border">
+            <Image
+              src="/images/impact-connection.png"
+              alt="Social Impact"
+              fill
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-8">
+              <span className="px-3 py-1 bg-prism-green/20 backdrop-blur border border-prism-green/50 rounded-full text-xs text-prism-green font-bold uppercase">
+                Social Impact
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 미래 시장 가치 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24 bg-gradient-to-b from-background to-card/30">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-5xl md:text-6xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
+            미래 시장,
+            <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
+              우리가 선도합니다
+            </span>
+          </h2>
+          <p className="text-2xl text-muted-foreground font-light leading-relaxed mb-12">
+            Emotion AI 시장은 2030년까지 <span className="text-foreground font-bold">$9.01B</span> 규모로 성장하며,
+            <br />
+            연평균 <span className="text-foreground font-bold">21.9%</span>의 폭발적인 성장세를 보이고 있습니다.
+          </p>
+          <div className="inline-block p-8 bg-card border border-border rounded-2xl">
+            <p className="text-lg text-muted-foreground mb-4">
+              LMPD는 독자적인 <span className="text-prism-orange font-bold">감정 이해 기술</span>과
+              <br />
+              <span className="text-prism-blue font-bold">멀티모달 분석 엔진</span>으로
+            </p>
+            <p className="text-3xl font-bold text-foreground">
+              이 거대한 시장을 선점합니다
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* 테스트 체험 섹션 */}
+      <section className="py-32 px-6 md:px-12 lg:px-24 border-t border-border">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-5xl md:text-6xl font-bold mb-6" style={{ letterSpacing: '-0.02em' }}>
+              지금 바로
+              <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-blue to-prism-violet">
+                체험해보세요
+              </span>
+            </h2>
+            <p className="text-xl text-muted-foreground">
+              LMPD의 감정 분석 기술을 직접 경험해보세요
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            {/* Test 1: 나의 바다를 찾아서 */}
+            <Link
+              href="https://perma.lamdampd.com"
+              target="_blank"
+              className="group block relative aspect-[4/3] rounded-2xl overflow-hidden border border-border shadow-lg hover:shadow-2xl transition-all duration-300"
+            >
+              <Image
+                src="/images/test-sea.png"
+                alt="나의 바다를 찾아서"
+                fill
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+              <div className="absolute inset-0 p-8 flex flex-col justify-between">
+                <div className="flex gap-2">
+                  <span className="px-3 py-1 bg-white/10 backdrop-blur border border-white/20 rounded-full text-xs text-white font-medium">
+                    심리 분석
+                  </span>
+                  <span className="px-3 py-1 bg-white/10 backdrop-blur border border-white/20 rounded-full text-xs text-white font-medium">
+                    PERMA 모델
+                  </span>
+                </div>
+                <div>
+                  <h3 className="text-3xl md:text-4xl font-bold text-white mb-3">나의 바다를 찾아서</h3>
+                  <p className="text-neutral-200 mb-4 text-sm md:text-base">긍정 심리학(PERMA) 기반 성향 분석으로 당신만의 감정 지도를 발견하세요</p>
+                  <div className="flex items-center gap-2 text-white font-semibold">
+                    <span>테스트 시작하기</span>
+                    <ArrowRight className="transform group-hover:translate-x-2 transition-transform" size={20} />
+                  </div>
+                </div>
+              </div>
+            </Link>
+
+            {/* Test 2: Prism Connection */}
+            <Link
+              href="https://prism.lamdampd.com"
+              target="_blank"
+              className="group block relative aspect-[4/3] rounded-2xl overflow-hidden border-2 border-prism-orange/50 shadow-lg hover:shadow-2xl hover:border-prism-orange transition-all duration-300"
+            >
+              <div className="absolute top-4 left-4 right-4 z-20 flex flex-wrap gap-2 justify-between items-start">
+                <span className="px-3 py-1 bg-prism-orange/90 backdrop-blur border border-prism-orange text-white rounded-full text-xs font-bold uppercase shadow-[0_0_15px_rgba(255,165,0,0.4)] whitespace-nowrap">
+                  🎁 소프트 런칭 무료 리포트
+                </span>
+                <div className="relative flex-shrink-0">
+                  <span className="flex h-3 w-3">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-prism-orange opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-3 w-3 bg-prism-orange"></span>
+                  </span>
+                </div>
+              </div>
+
+              <Image
+                src="/images/test-prism.png"
+                alt="Prism Connection"
+                fill
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+              <div className="absolute inset-0 p-8 flex flex-col justify-between">
+                <div className="flex flex-wrap gap-2">
+                  <span className="px-3 py-1 bg-prism-orange/20 backdrop-blur border border-prism-orange/50 rounded-full text-xs text-prism-orange font-medium">
+                    감정 이해
+                  </span>
+                  <span className="px-3 py-1 bg-prism-orange/20 backdrop-blur border border-prism-orange/50 rounded-full text-xs text-prism-orange font-medium">
+                    감정 ID
+                  </span>
+                </div>
+                <div>
+                  <h3 className="text-3xl md:text-4xl font-bold text-white mb-3">Prism Connection</h3>
+                  <p className="text-neutral-200 mb-4 text-sm md:text-base">감정 이해 스펙트럼 분석으로 당신만의 감정 ID를 발급받으세요. 지금 심층 리포트 무료 제공!</p>
+                  <div className="flex items-center gap-2 text-prism-orange font-semibold">
+                    <span>무료 리포트 받기</span>
+                    <ExternalLink className="transform group-hover:translate-x-2 transition-transform" size={20} />
+                  </div>
+                </div>
+              </div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="py-20 border-t border-border bg-card/30 text-center">
+        <div className="mb-8 relative w-12 h-12 mx-auto opacity-50">
+          <Image src="/images/logo-glass.jpg" alt="LMPD" fill className="object-contain" />
+        </div>
+        <p className="text-muted-foreground text-sm mb-2">LMPD Labs. Seoul, Republic of Korea.</p>
+        <p className="text-muted-foreground/60 text-xs">© 2025 All Rights Reserved.</p>
+      </footer>
+    </div>
+  );
 }
