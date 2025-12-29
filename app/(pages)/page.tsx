@@ -37,7 +37,7 @@ export default function Home() {
 
         <div className="relative z-10 max-w-7xl mx-auto">
           {/* 상단 크레덴셜 */}
-          <div className="text-center mb-12">
+          <div className="text-center mb-2">
             <span className="inline-block px-4 py-2 bg-card border border-border rounded-full text-sm font-mono mb-4">
               차세대 감정 분석 AI 솔루션
             </span>
@@ -61,23 +61,32 @@ export default function Home() {
             <span className="font-semibold">감정 이해 솔루션</span>
           </p>
 
-          {/* CTA */}
+          {/* CTA Buttons with Glassmorphism */}
           <div className="flex flex-wrap gap-6 justify-center">
             <Link
               href="/technology"
-              className="btn-prism px-8 py-4 text-white font-bold rounded-lg transition-all text-lg shadow-lg hover:shadow-xl"
+              className="group relative px-8 py-4 font-bold rounded-xl text-lg overflow-hidden"
             >
-              기술 알아보기
+              {/* Glass Background */}
+              <div className="absolute inset-0 bg-gradient-to-r from-prism-violet/90 via-prism-blue/90 to-prism-green/90 backdrop-blur-xl animate-[rainbow-shimmer_6s_ease-in-out_infinite]" style={{ backgroundSize: '200% 200%' }} />
+              {/* Light Refraction Effect */}
+              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000" />
+              {/* Border Glow */}
+              <div className="absolute inset-0 rounded-xl animate-[prism-glow_3s_ease-in-out_infinite]" />
+              <span className="relative z-10 text-white drop-shadow-lg">기술 알아보기</span>
             </Link>
+
             <Link
               href="/business"
-              className="px-8 py-4 border-2 border-transparent bg-clip-padding relative overflow-hidden font-bold rounded-lg text-lg group"
-              style={{
-                background: 'linear-gradient(var(--background), var(--background)) padding-box, linear-gradient(135deg, var(--prism-violet), var(--prism-blue), var(--prism-green), var(--prism-orange)) border-box'
-              }}
+              className="group relative px-8 py-4 font-bold rounded-xl text-lg overflow-hidden"
             >
+              {/* Glass Background */}
+              <div className="absolute inset-0 bg-background/40 backdrop-blur-xl border-2 border-prism-violet/50" />
+              {/* Animated Border */}
+              <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-prism-violet via-prism-blue via-prism-green to-prism-orange opacity-0 group-hover:opacity-100 transition-opacity duration-500 animate-[rainbow-shimmer_4s_linear_infinite]" style={{ backgroundSize: '200% 200%', padding: '2px', WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)', WebkitMaskComposite: 'xor', maskComposite: 'exclude' }} />
+              {/* Light Refraction */}
+              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-prism-violet/20 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000" />
               <span className="relative z-10">비즈니스 모델</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-prism-violet/10 to-prism-orange/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             </Link>
           </div>
         </div>
