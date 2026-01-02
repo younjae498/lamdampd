@@ -114,53 +114,86 @@ export default function TechnologyPage() {
          <section className="py-24 px-6 md:px-12 lg:px-24">
             <div className="mb-16">
                <h2 className="text-6xl font-bold mb-6">4-Layer 멀티모달 퓨전</h2>
-               <p className="text-xl text-muted-foreground">
+               <p className="text-xl text-muted-foreground mb-4">
                   단일 모달리티의 불확실성을 상호 보완하는 Late Fusion 아키텍처
                </p>
+               <div className="p-4 bg-prism-violet/10 border border-prism-violet/20 rounded-lg inline-block">
+                  <p className="text-sm text-prism-violet font-semibold">
+                     * 6DL (6-Directory Layer) Parallel Computing
+                  </p>
+                  <p className="text-xs text-muted-foreground mt-1">
+                     6차원 PESMA 벡터를 6개의 독립 레이어로 적층(Stacking)하여<br />
+                     다중 차원의 데이터를 실시간 동시 연산 처리합니다.
+                  </p>
+               </div>
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                <div className="p-6 bg-card border border-border rounded-xl">
                   <EyePictogram size={48} className="mb-4 text-prism-blue" />
                   <h4 className="font-bold mb-2">Visual Layer</h4>
-                  <p className="text-sm text-muted-foreground mb-4">Facial Action Coding System</p>
-                  <ul className="text-xs text-muted-foreground space-y-1">
-                     <li>• AU(Action Unit) 단위 근육 분석</li>
-                     <li>• Gaze Tracking (시선 추적)</li>
-                     <li>• rPPG 비접촉 심박 측정</li>
+                  <p className="text-sm text-muted-foreground mb-4 font-mono">Facial Action Coding System</p>
+                  <ul className="text-xs text-muted-foreground space-y-2">
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-blue">•</span> AU(Action Unit) 단위 근육 분석
+                     </li>
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-blue">•</span> Gaze Tracking (시선 추적)
+                     </li>
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-blue">•</span> rPPG 비접촉 심박 측정
+                     </li>
                   </ul>
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <SoundPictogram size={48} className="mb-4 text-prism-orange" />
                   <h4 className="font-bold mb-2">Audio Layer</h4>
-                  <p className="text-sm text-muted-foreground mb-4">Prosodic Features</p>
-                  <ul className="text-xs text-muted-foreground space-y-1">
-                     <li>• Pitch, Jitter, Shimmer 분석</li>
-                     <li>• 발화 속도 및 휴지기 측정</li>
-                     <li>• 비언어적 음성(한숨 등) 감지</li>
+                  <p className="text-sm text-muted-foreground mb-4 font-mono">Prosodic Features</p>
+                  <ul className="text-xs text-muted-foreground space-y-2">
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-orange">•</span> Pitch, Jitter, Shimmer 분석
+                     </li>
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-orange">•</span> 발화 속도 및 휴지기 측정
+                     </li>
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-orange">•</span> 비언어적 음성(한숨 등) 감지
+                     </li>
                   </ul>
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <MessagePictogram size={48} className="mb-4 text-prism-violet" />
                   <h4 className="font-bold mb-2">Text Layer</h4>
-                  <p className="text-sm text-muted-foreground mb-4">NLP & Sentiment Analysis</p>
-                  <ul className="text-xs text-muted-foreground space-y-1">
-                     <li>• BERT 기반 문맥 감성 분석</li>
-                     <li>• 은유 및 반어법 탐지</li>
-                     <li>• 대화 의도(Intent) 분류</li>
+                  <p className="text-sm text-muted-foreground mb-4 font-mono">NLP & Sentiment Analysis</p>
+                  <ul className="text-xs text-muted-foreground space-y-2">
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-violet">•</span> BERT 기반 문맥 감성 분석
+                     </li>
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-violet">•</span> 은유 및 반어법 탐지
+                     </li>
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-violet">•</span> 대화 의도(Intent) 분류
+                     </li>
                   </ul>
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <HeartbeatPictogram size={48} className="mb-4 text-prism-green" />
                   <h4 className="font-bold mb-2">Bio Layer</h4>
-                  <p className="text-sm text-muted-foreground mb-4">Physiological Signals</p>
-                  <ul className="text-xs text-muted-foreground space-y-1">
-                     <li>• HRV(심박 변이도) 스트레스 지표</li>
-                     <li>• GSR(피부 전도도) 각성 수준</li>
-                     <li>• 수면 퀄리티 및 생체 리듬</li>
+                  <p className="text-sm text-muted-foreground mb-4 font-mono">Physiological Signals</p>
+                  <ul className="text-xs text-muted-foreground space-y-2">
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-green">•</span> HRV(심박 변이도) 스트레스 지표
+                     </li>
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-green">•</span> GSR(피부 전도도) 각성 수준
+                     </li>
+                     <li className="flex items-start gap-2">
+                        <span className="text-prism-green">•</span> 수면 퀄리티 및 생체 리듬
+                     </li>
                   </ul>
                </div>
             </div>
