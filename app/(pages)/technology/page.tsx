@@ -66,46 +66,49 @@ export default function TechnologyPage() {
             </div>
          </section>
 
-         {/* 6D VECTOR - 핵심 기술 */}
+         {/* 6DL - 핵심 기술 */}
          <section className="py-24 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
             <div className="mb-16">
-               <h2 className="text-6xl font-bold mb-6">6차원 PESMA 벡터</h2>
+               <h2 className="text-6xl font-bold mb-6">6DL (6-Directory Layer) 연산</h2>
                <p className="text-xl text-muted-foreground max-w-3xl">
-                  기존 Ekman의 감정 분류를 넘어선 6개의 독립 차원(P, E, S, M, A, D)으로
-                  인간의 복잡하고 미묘한 심리 상태를 정밀하게 좌표화합니다.
+                  단순한 감정 분류를 넘어, <strong>행동지향(Behavioral)</strong>, <strong>인지성능(Cognitive)</strong>, <strong>심리상태(Psychology)</strong>를
+                  <br />
+                  6개의 독립 레이어로 적층하여 실시간 동시 연산합니다.
                </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                <div className="bg-card border border-border p-8 rounded-xl hover:border-prism-orange transition-colors group">
-                  <Layers className="text-prism-orange mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
-                  <h4 className="text-2xl font-bold mb-3">다차원 공간 매핑</h4>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                     <strong className="text-foreground">P</strong>leasure (즐거움)<br />
-                     <strong className="text-foreground">E</strong>ngagement (몰입)<br />
-                     <strong className="text-foreground">S</strong>tress (스트레스)<br />
-                     <strong className="text-foreground">M</strong>otivation (동기)<br />
-                     <strong className="text-foreground">A</strong>rousal (각성)<br />
-                     <strong className="text-foreground">D</strong>epression (우울)
-                  </p>
+                  <Activity className="text-prism-orange mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
+                  <h4 className="text-2xl font-bold mb-3">Behavioral Orientation</h4>
+                  <p className="text-muted-foreground text-sm leading-relaxed mb-2">행동 지향성 및 충동 조절</p>
+                  <ul className="text-xs text-muted-foreground space-y-1">
+                     <li>• Action Tendency (행동 경향성)</li>
+                     <li>• Impulse Control (충동 조절)</li>
+                     <li>• Social Interaction (사회적 상호작용)</li>
+                  </ul>
                </div>
 
                <div className="bg-card border border-border p-8 rounded-xl hover:border-blue-500 transition-colors group">
-                  <EyePictogram className="text-blue-500 mb-6 group-hover:scale-110 transition-transform" size={48} />
-                  <h4 className="text-2xl font-bold mb-3">미세 표정 분석</h4>
-                  <p className="text-muted-foreground">
-                     0.1초 미만의 Micro-expression 근육 변화와 동공 확장을 포착하여
-                     사용자가 의식적으로 억제한 잠재적 감정(Subconscious Affect)까지 탐지합니다.
-                  </p>
+                  <Cpu className="text-blue-500 mb-6 group-hover:scale-110 transition-transform" size={48} />
+                  <h4 className="text-2xl font-bold mb-3">Cognitive Performance</h4>
+                  <p className="text-muted-foreground text-sm leading-relaxed mb-2">인지 처리 및 판단 능력</p>
+                  <ul className="text-xs text-muted-foreground space-y-1">
+                     <li>• Attention Span (주의 집중력)</li>
+                     <li>• Processing Speed (정보 처리 속도)</li>
+                     <li>• Decision Making (의사결정 패턴)</li>
+                  </ul>
                </div>
 
                <div className="bg-card border border-border p-8 rounded-xl hover:border-green-500 transition-colors group">
-                  <Activity className="text-green-500 mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
-                  <h4 className="text-2xl font-bold mb-3">신뢰도 점수 검증</h4>
-                  <p className="text-muted-foreground">
-                     모든 분석 결과에 대해 Confidence Score를 산출하여,
-                     데이터의 신뢰성이 확보된 경우에만 의사결정 파이프라인에 반영합니다.
-                  </p>
+                  <Layers className="text-green-500 mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
+                  <h4 className="text-2xl font-bold mb-3">Psychological State</h4>
+                  <p className="text-muted-foreground text-sm leading-relaxed mb-2">심리 및 정서 상태 (PESMA)</p>
+                  <ul className="text-xs text-muted-foreground space-y-1">
+                     <li>• Emotional Valence (정서가)</li>
+                     <li>• Stress & Resilience (회복 탄력성)</li>
+                     <li>• Mood Stability (기분 안정성)</li>
+                  </ul>
                </div>
             </div>
          </section>
@@ -113,16 +116,16 @@ export default function TechnologyPage() {
          {/* 멀티모달 입력 */}
          <section className="py-24 px-6 md:px-12 lg:px-24">
             <div className="mb-16">
-               <h2 className="text-6xl font-bold mb-6">4-Layer 멀티모달 퓨전</h2>
+               <h2 className="text-6xl font-bold mb-6">4-Channel 멀티모달 퓨전</h2>
                <p className="text-xl text-muted-foreground mb-4">
-                  단일 모달리티의 불확실성을 상호 보완하는 Late Fusion 아키텍처
+                  4가지 <strong>입력 신호(Input Signal)</strong>를 동시 연산하여 불확실성을 최소화하는 퓨전 아키텍처
                </p>
                <div className="p-4 bg-prism-violet/10 border border-prism-violet/20 rounded-lg inline-block">
                   <p className="text-sm text-prism-violet font-semibold">
                      * 6DL (6-Directory Layer) Parallel Computing
                   </p>
                   <p className="text-xs text-muted-foreground mt-1">
-                     6차원 PESMA 벡터를 6개의 독립 레이어로 적층(Stacking)하여<br />
+                     행동지향, 인지성능, 심리 데이터를 6개의 독립 레이어로 적층(Stacking)하여<br />
                      다중 차원의 데이터를 실시간 동시 연산 처리합니다.
                   </p>
                </div>
@@ -131,7 +134,7 @@ export default function TechnologyPage() {
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                <div className="p-6 bg-card border border-border rounded-xl">
                   <EyePictogram size={48} className="mb-4 text-prism-blue" />
-                  <h4 className="font-bold mb-2">Visual Layer</h4>
+                  <h4 className="font-bold mb-2">Visual Input Signal</h4>
                   <p className="text-sm text-muted-foreground mb-4 font-mono">Facial Action Coding System</p>
                   <ul className="text-xs text-muted-foreground space-y-2">
                      <li className="flex items-start gap-2">
@@ -148,7 +151,7 @@ export default function TechnologyPage() {
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <SoundPictogram size={48} className="mb-4 text-prism-orange" />
-                  <h4 className="font-bold mb-2">Audio Layer</h4>
+                  <h4 className="font-bold mb-2">Audio Input Signal</h4>
                   <p className="text-sm text-muted-foreground mb-4 font-mono">Prosodic Features</p>
                   <ul className="text-xs text-muted-foreground space-y-2">
                      <li className="flex items-start gap-2">
@@ -165,7 +168,7 @@ export default function TechnologyPage() {
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <MessagePictogram size={48} className="mb-4 text-prism-violet" />
-                  <h4 className="font-bold mb-2">Text Layer</h4>
+                  <h4 className="font-bold mb-2">Text Input Signal</h4>
                   <p className="text-sm text-muted-foreground mb-4 font-mono">NLP & Sentiment Analysis</p>
                   <ul className="text-xs text-muted-foreground space-y-2">
                      <li className="flex items-start gap-2">
@@ -182,7 +185,7 @@ export default function TechnologyPage() {
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <HeartbeatPictogram size={48} className="mb-4 text-prism-green" />
-                  <h4 className="font-bold mb-2">Bio Layer</h4>
+                  <h4 className="font-bold mb-2">Bio Input Signal</h4>
                   <p className="text-sm text-muted-foreground mb-4 font-mono">Physiological Signals</p>
                   <ul className="text-xs text-muted-foreground space-y-2">
                      <li className="flex items-start gap-2">
