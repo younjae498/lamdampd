@@ -105,7 +105,7 @@ export default function Home() {
       {/* 감정 스펙트럼 시각화 - Neural Prism Vision Learning */}
       <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-background via-card/20 to-background">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center mb-20 max-md:mb-12">
+          <div className="grid grid-cols-2 max-md:grid-cols-1 gap-16 max-md:gap-8 items-center mb-20 max-md:mb-12">
             <div>
               <span className="px-4 py-2 bg-prism-orange/10 border border-prism-orange/30 rounded-full text-prism-orange text-sm font-bold uppercase tracking-wider inline-block mb-8 max-md:mb-4">
                 Neural Prism™
@@ -545,7 +545,7 @@ export default function Home() {
 
       {/* 기술 시각화 섹션 */}
       <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6">
-        <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center">
+        <div className="grid grid-cols-2 max-md:grid-cols-1 gap-16 max-md:gap-8 items-center">
           <div className="relative aspect-square rounded-2xl overflow-hidden border border-border bg-slate-950">
             <Image
               src="/images/tech-neural.png"
@@ -617,7 +617,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="grid grid-cols-3 max-md:grid-cols-1 gap-8 max-md:gap-6 max-w-7xl mx-auto">
+        <div className="grid grid-cols-3 max-lg:grid-cols-2 max-md:grid-cols-1 gap-8 max-md:gap-6 max-w-7xl mx-auto">
           {/* Adaptive Mobility */}
           <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-orange transition-all duration-300 bg-slate-950">
             <Image
