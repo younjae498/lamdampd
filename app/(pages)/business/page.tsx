@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { TrendingUp, PieChart, Briefcase, Users, Landmark, Coins, DollarSign } from "lucide-react";
+import { TrendingUp, PieChart } from "lucide-react";
+import { UsersPictogram, HandshakePictogram, ScalePictogram, CoinsPictogram } from "@/components/ui/pictograms";
 
 export default function BusinessPage() {
     return (
@@ -56,7 +57,7 @@ export default function BusinessPage() {
                         <div className="h-1 w-full bg-muted rounded mb-4 overflow-hidden">
                             <div className="h-full bg-blue-500 w-[30%]"></div>
                         </div>
-                        <p className="text-sm text-muted-foreground">APAC 시장 점유율</p>
+                        <p className="text-sm text-muted-foreground">APAC 시장 비중</p>
                     </div>
                 </div>
 
@@ -78,7 +79,7 @@ export default function BusinessPage() {
                     {/* B2C */}
                     <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-prism-orange/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-prism-orange/20 transition-colors">
-                            <Users className="text-prism-orange" size={32} />
+                            <UsersPictogram className="text-prism-orange" size={32} />
                         </div>
                         <h3 className="text-2xl font-bold mb-2">B2C 구독</h3>
                         <p className="text-prism-orange font-mono text-xs mb-4 uppercase">월 구독 수익</p>
@@ -94,7 +95,7 @@ export default function BusinessPage() {
                     {/* B2B */}
                     <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-blue-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-blue-500/20 transition-colors">
-                            <Briefcase className="text-blue-500" size={32} />
+                            <HandshakePictogram className="text-blue-500" size={32} />
                         </div>
                         <h3 className="text-2xl font-bold mb-2">B2B API</h3>
                         <p className="text-blue-500 font-mono text-xs mb-4 uppercase">라이선스 수익</p>
@@ -110,7 +111,7 @@ export default function BusinessPage() {
                     {/* B2G */}
                     <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-green-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-green-500/20 transition-colors">
-                            <Landmark className="text-green-500" size={32} />
+                            <ScalePictogram className="text-green-500" size={32} />
                         </div>
                         <h3 className="text-2xl font-bold mb-2">B2G 패키지</h3>
                         <p className="text-green-500 font-mono text-xs mb-4 uppercase">공공 솔루션</p>
@@ -126,7 +127,7 @@ export default function BusinessPage() {
                     {/* 전문가 매칭 */}
                     <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-purple-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-purple-500/20 transition-colors">
-                            <DollarSign className="text-purple-500" size={32} />
+                            <CoinsPictogram className="text-purple-500" size={32} />
                         </div>
                         <h3 className="text-2xl font-bold mb-2">전문가 매칭</h3>
                         <p className="text-purple-500 font-mono text-xs mb-4 uppercase">중개 수수료</p>
@@ -168,21 +169,18 @@ export default function BusinessPage() {
                     </div>
 
                     <div className="bg-card p-8 rounded-2xl border border-border text-center">
-                        <Coins className="text-yellow-500 w-20 h-20 mx-auto mb-6" />
+                        <CoinsPictogram className="text-yellow-500 w-20 h-20 mx-auto mb-6" size={80} />
                         <h3 className="text-3xl font-bold mb-4">흑자 구조 확립</h3>
                         <p className="text-muted-foreground text-sm leading-relaxed mb-8">
                             각 사업 단계(Phase)마다 독립적인 흑자 구조를 확보하여
                             외부 자금 의존도를 낮추고 지속 가능한 성장을 만듭니다.
                         </p>
-                        <div className="grid grid-cols-2 gap-4 mb-8">
-                            <div className="p-4 bg-background rounded-lg">
-                                <div className="text-3xl font-bold mb-1">₩9,900</div>
-                                <div className="text-xs text-muted-foreground">목표 ARPPU</div>
-                            </div>
-                            <div className="p-4 bg-background rounded-lg">
-                                <div className="text-3xl font-bold mb-1">5.0%</div>
-                                <div className="text-xs text-muted-foreground">유료 전환율</div>
-                            </div>
+                        <div className="mb-8 p-6 bg-background/50 rounded-xl border border-border/50">
+                            <p className="text-sm text-muted-foreground">
+                                상세한 재무 로드맵과 수익성 지표는
+                                <br />
+                                <span className="font-semibold text-foreground">IR 자료</span>를 통해 확인하실 수 있습니다.
+                            </p>
                         </div>
                         <Link href="/contact" className="inline-block w-full py-4 bg-foreground text-background font-bold rounded-lg hover:bg-foreground/90 transition-colors">
                             투자 문의하기

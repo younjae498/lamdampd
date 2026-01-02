@@ -2,7 +2,7 @@ export const COMPANY_INFO = {
   name: "LAMDAMPD", // Placeholder, will update if real name found
   tagline: "우리는 감정을 이해하는 AI를 만듭니다",
   description: "감정 벡터를 이미지화해 멀티모달 분석 모델로 해석하고 추적하는 감정 분석 AI 모듈 기업",
-  email: "contact@lamdampd.com",
+  email: "johan.yu@lamdampd.com",
   location: "Seoul, Republic of Korea",
 };
 
@@ -116,7 +116,7 @@ export const COMPETITIVE_ADVANTAGES = [
 ];
 
 export const CONTACT_INFO = {
-  email: "contact@lamdampd.com",
+  email: "johan.yu@lamdampd.com",
   location: "Seoul, Republic of Korea",
   cta: {
     business: {

@@ -10,21 +10,21 @@ export default function UseCasesPage() {
          <section className="px-6 md:px-12 lg:px-24 mb-32 min-h-[70vh] flex items-center">
             <div className="max-w-5xl">
                <span className="text-prism-orange font-mono text-sm tracking-widest uppercase mb-6 block">
-                  Use Cases
+                  Future Vision
                </span>
-               <h1 className="text-7xl md:text-9xl font-black leading-[0.95] mb-16" style={{ letterSpacing: '-0.015em' }}>
-                  감정이
+               <h1 className="text-6xl md:text-8xl font-black leading-[0.95] mb-16" style={{ letterSpacing: '-0.015em' }}>
+                  LAMDAMPD와
                   <br />
-                  스며드는
+                  함께하는
                   <br />
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-blue to-prism-green">
-                     시스템
+                     미래
                   </span>
                </h1>
                <p className="text-2xl text-muted-foreground font-light leading-relaxed">
-                  기술이 삶에 스며드는 장면(Scene)을 설계합니다.
+                  우리의 기술로 구현 가능한 새로운 일상을 제안합니다.
                   <br />
-                  3 Verticals. 9 Scenarios. Infinite Empathy.
+                  아직 닿지 않은, 하지만 곧 경험하게 될 감정 기술의 확장성.
                </p>
             </div>
          </section>
@@ -120,7 +120,7 @@ export default function UseCasesPage() {
 
                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-border">
                   <Image
-                     src="/images/future-home.png"
+                     src="/images/future-home-hq.png"
                      alt="Ambient Home"
                      fill
                      className="object-cover"

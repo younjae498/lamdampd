@@ -8,6 +8,14 @@ import { ChartPictogram, TargetPictogram, ShieldPictogram, LockPictogram, Handsh
 import { MARKET_DATA, COMPETITIVE_ADVANTAGES, CONTACT_INFO } from "@/lib/content";
 
 export default function Home() {
+  const [visualIndex, setVisualIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setVisualIndex((prev) => (prev + 1) % 2);
+    }, 3000);
+    return () => clearInterval(interval);
+  }, []);
   // PESMA Image Cycling - Using actual PESMA spectrum images
   const pesmaImages = [
     '/assets/pesma/pesma-7.png',
@@ -29,8 +37,8 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground selection:bg-prism-orange/30 font-sans overflow-x-hidden">
 
-      {/* HERO - 신뢰성 & 사업 명확성 */}
-      <section className="relative min-h-screen flex items-center justify-center px-24 max-lg:px-12 max-md:px-6 overflow-hidden">
+      {/* HERO - 신뢰성 & 사업 명확성 - Always Dark for Consistency */}
+      <section className="relative min-h-screen flex items-center justify-center px-24 max-lg:px-12 max-md:px-6 overflow-hidden bg-slate-950 text-white">
         {/* Ambient Glow */}
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-1/4 left-1/4 w-[800px] h-[800px] max-md:w-[400px] max-md:h-[400px] bg-prism-blue/20 blur-[150px] rounded-full animate-blob" />
@@ -40,13 +48,13 @@ export default function Home() {
         <div className="relative z-10 max-w-7xl mx-auto">
           {/* 상단 크레덴셜 */}
           <div className="text-center mb-2">
-            <span className="inline-block px-4 py-2 bg-card border border-border rounded-full text-sm font-mono mb-4">
+            <span className="inline-block px-4 py-2 bg-white/10 border border-white/20 rounded-full text-sm font-mono mb-4 !text-white">
               차세대 감정 분석 AI 솔루션
             </span>
           </div>
 
           {/* 메인 헤드라인 */}
-          <h1 className="text-center text-[7rem] max-xl:text-[5.5rem] max-lg:text-[7vw] max-md:text-[8vw] font-black leading-[0.95] mb-6" style={{ letterSpacing: '-0.015em' }}>
+          <h1 className="text-center text-[7rem] max-xl:text-[5.5rem] max-lg:text-[7vw] max-md:text-[8vw] font-black leading-[0.95] mb-6 !text-white" style={{ letterSpacing: '-0.015em' }}>
             보이지 않는
             <br />
             마음을
@@ -57,10 +65,10 @@ export default function Home() {
           </h1>
 
           {/* 서브 헤드라인 */}
-          <p className="text-center text-xl max-md:text-lg text-muted-foreground font-light max-w-4xl mx-auto mb-12 leading-relaxed">
+          <p className="text-center text-xl max-md:text-lg !text-slate-300 font-light max-w-4xl mx-auto mb-12 leading-relaxed">
             감정을 이미지로 변환하여 추적하는
             <br />
-            <span className="font-semibold">감정 이해 솔루션</span>
+            <span className="font-semibold text-white">감정 이해 솔루션</span>
           </p>
 
           {/* CTA Buttons with Glassmorphism */}
@@ -80,10 +88,10 @@ export default function Home() {
 
             <Link
               href="/business"
-              className="group relative px-8 py-4 font-bold rounded-xl text-lg overflow-hidden"
+              className="group relative px-8 py-4 font-bold rounded-xl text-lg overflow-hidden text-white"
             >
               {/* Glass Background */}
-              <div className="absolute inset-0 bg-background/40 backdrop-blur-xl border-2 border-prism-violet/50" />
+              <div className="absolute inset-0 bg-white/10 backdrop-blur-xl border-2 border-prism-violet/50" />
               {/* Animated Border */}
               <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-prism-violet via-prism-blue via-prism-green to-prism-orange opacity-0 group-hover:opacity-100 transition-opacity duration-500 animate-[rainbow-shimmer_4s_linear_infinite]" style={{ backgroundSize: '200% 200%', padding: '2px', WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)', WebkitMaskComposite: 'xor', maskComposite: 'exclude' }} />
               {/* Light Refraction */}
@@ -94,23 +102,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 감정 스펙트럼 시각화 */}
+      {/* 감정 스펙트럼 시각화 - Neural Prism Vision Learning */}
       <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-background via-card/20 to-background">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center mb-20 max-md:mb-12">
             <div>
               <span className="px-4 py-2 bg-prism-orange/10 border border-prism-orange/30 rounded-full text-prism-orange text-sm font-bold uppercase tracking-wider inline-block mb-8 max-md:mb-4">
-                Emotion Spectrum
+                Neural Prism™
               </span>
               <h2 className="text-6xl max-md:text-5xl font-bold mb-8 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
                 감정을 이미지로
                 <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-red via-prism-green to-prism-violet">
-                  시각적 학습과 예측
+                  다중 레이어 2D 시각화
                 </span>
               </h2>
               <p className="text-xl max-md:text-base text-muted-foreground leading-relaxed mb-8 max-md:mb-6">
-                복잡한 감정 데이터를 시각화된 팩터 이미지로 변환하여 고성능 컴퓨터 비전(Computer Vision) 모델의 학습 데이터로 활용합니다.
+                복잡한 다중 레이어 연산 결과를 2차원 스펙트럼으로 시각화하여,
+                고성능 Vision Learning 모델이 감정의 미세한 패턴과 흐름을 직관적으로 학습합니다.
               </p>
 
               <div className="space-y-6 max-md:space-y-4">
@@ -119,9 +128,9 @@ export default function Home() {
                     <ChartPictogram size={28} className="text-prism-blue" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-lg mb-2">CNN 딥러닝</h4>
+                    <h4 className="font-bold text-lg mb-2">다중 레이어 연산 시각화</h4>
                     <p className="text-muted-foreground text-sm">
-                      반환된 팩터 이미지를 CNN 모델로 학습하여 비선형적 감정 패턴 인식 및 분류
+                      고차원 데이터의 복잡한 연산 과정을 2D 매니폴드로 투영하여 시각적 패턴 생성
                     </p>
                   </div>
                 </div>
@@ -131,9 +140,21 @@ export default function Home() {
                     <TargetPictogram size={28} className="text-prism-orange" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-lg mb-2">예측 분석</h4>
+                    <h4 className="font-bold text-lg mb-2">Vision Learning</h4>
                     <p className="text-muted-foreground text-sm">
-                      시계열 이미지 분석을 통해 감정 상태의 미래 변화 추이 및 조기 경보 시스템 구현
+                      생성된 2D 이미지를 CNN 모델로 학습하여 비선형적 감정 변화를 정밀하게 추적
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 bg-gradient-to-br from-prism-green/20 to-prism-blue/20 rounded-full flex items-center justify-center flex-shrink-0">
+                    <NetworkPictogram size={28} className="text-prism-green" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-lg mb-2">패턴 인식 및 예측</h4>
+                    <p className="text-muted-foreground text-sm">
+                      이미지화된 감정 지도에서 이상 징후(Anomaly)와 변화 추이(Trend)를 예측
                     </p>
                   </div>
                 </div>
@@ -141,88 +162,139 @@ export default function Home() {
             </div>
 
             <div className="relative aspect-square rounded-2xl overflow-hidden border-2 border-border bg-black">
-              <div className="absolute inset-0">
-                {pesmaImages.map((img, index) => (
-                  <img
-                    key={index}
-                    src={img}
-                    alt={`PESMA Emotion Spectrum ${index + 1}`}
-                    className="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000"
-                    style={{
-                      opacity: currentImageIndex === index ? 1 : 0,
-                      zIndex: currentImageIndex === index ? 1 : 0,
-                      transform: 'scale(1.5)'
-                    }}
-                  />
-                ))}
+              {/* Image 1: 3D Wave */}
+              <div
+                className={`absolute inset-0 transition-opacity duration-1000 ${visualIndex === 0 ? 'opacity-100' : 'opacity-0'}`}
+              >
+                <Image
+                  src="/images/pesma-visual-1.jpg"
+                  alt="PESMA Multi-layer Visualization - 3D View"
+                  fill
+                  className="object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black via-black/80 to-transparent">
+                  <div className="font-mono text-xs text-green-400 mb-2">
+                    Neural Prism Output: Layer A
+                  </div>
+                  <div className="font-mono text-[10px] text-slate-400">
+                    Topographic Manifold Projection
+                  </div>
+                </div>
+              </div>
+
+              {/* Image 2: 2D Map */}
+              <div
+                className={`absolute inset-0 transition-opacity duration-1000 ${visualIndex === 1 ? 'opacity-100' : 'opacity-0'}`}
+              >
+                <Image
+                  src="/images/pesma-visual-2.png"
+                  alt="PESMA Multi-layer Visualization - 2D Map"
+                  fill
+                  className="object-cover scale-150"
+                />
+                <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black via-black/80 to-transparent">
+                  <div className="font-mono text-xs text-prism-violet mb-2">
+                    Neural Prism Output: Layer B
+                  </div>
+                  <div className="font-mono text-[10px] text-slate-400">
+                    Vector Field & Gradient Map
+                  </div>
+                </div>
               </div>
             </div>
           </div>
 
-          {/* PESMA 감정 스펙트럼 예시 */}
+          {/* PESMA 2D 스펙트럼 비교 */}
           <div className="mb-12 max-md:mb-8">
             <h3 className="text-3xl max-md:text-2xl font-bold mb-8 max-md:mb-4 text-center">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-violet to-prism-orange">
-                감정 벡터 시각화
+                개인별 감정 패턴의 시각적 차이
               </span>
             </h3>
             <p className="text-center text-muted-foreground mb-12 max-md:mb-6 max-w-3xl mx-auto">
-              각 개인의 고유한 감정 상태를 벡터로 표현하고, 이를 스펙트럼 이미지로 변환합니다.
+              동일한 자극도 개인의 심리적 기제에 따라 완전히 다른 연산 결과로 나타납니다.
               <br />
-              프리즘을 통과한 빛처럼, 복잡한 감정이 명확한 패턴으로 분리됩니다.
+              이러한 복잡성을 2D 이미지로 변환하여 직관적으로 비교·분석합니다.
             </p>
           </div>
 
           <div className="grid grid-cols-4 max-md:grid-cols-2 gap-6 max-md:gap-4">
-            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-violet transition-colors">
+            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-violet transition-colors bg-black">
               <img
                 src="/assets/pesma/pesma-7.png"
-                alt="Emotion Spectrum 1"
-                className="w-full h-full object-cover"
+                alt="PESMA Vector 7"
+                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
                 <div className="text-xs font-mono text-prism-violet">
-                  ID: 7 | PESMA Vector
+                  ID: 7 | 2D Vector
                 </div>
               </div>
             </div>
 
-            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-blue transition-colors">
+            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-blue transition-colors bg-black">
               <img
                 src="/assets/pesma/pesma-8.png"
-                alt="Emotion Spectrum 2"
-                className="w-full h-full object-cover"
+                alt="PESMA Vector 8"
+                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
                 <div className="text-xs font-mono text-prism-blue">
-                  ID: 8 | PESMA Vector
+                  ID: 8 | 2D Vector
                 </div>
               </div>
             </div>
 
-            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-green transition-colors">
+            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-green transition-colors bg-black">
               <img
                 src="/assets/pesma/pesma-9.png"
-                alt="Emotion Spectrum 3"
-                className="w-full h-full object-cover"
+                alt="PESMA Vector 9"
+                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
                 <div className="text-xs font-mono text-prism-green">
-                  ID: 9 | PESMA Vector
+                  ID: 9 | 2D Vector
                 </div>
               </div>
             </div>
 
-            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-orange transition-colors">
+            <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-orange transition-colors bg-black">
               <img
                 src="/assets/pesma/pesma-11.png"
-                alt="Emotion Spectrum 4"
-                className="w-full h-full object-cover"
+                alt="PESMA Vector 11"
+                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
                 <div className="text-xs font-mono text-prism-orange">
-                  ID: 11 | PESMA Vector
+                  ID: 11 | 2D Vector
                 </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Technical Specifications */}
+          <div className="mt-16 grid grid-cols-3 max-md:grid-cols-1 gap-6">
+            <div className="p-6 bg-card border border-border rounded-xl">
+              <div className="text-3xl font-bold text-prism-blue mb-2">Multi-layer</div>
+              <div className="text-sm text-muted-foreground mb-3">Computation</div>
+              <div className="text-xs text-muted-foreground">
+                다층 레이어 연산 결과를 단일 2D 이미지 평면에 압축 및 표현
+              </div>
+            </div>
+
+            <div className="p-6 bg-card border border-border rounded-xl">
+              <div className="text-3xl font-bold text-prism-orange mb-2">Vector</div>
+              <div className="text-sm text-muted-foreground mb-3">Image Format</div>
+              <div className="text-xs text-muted-foreground">
+                해상도 제약 없는 벡터 이미지로 변환하여 미세한 패턴까지 정밀하게 보존
+              </div>
+            </div>
+
+            <div className="p-6 bg-card border border-border rounded-xl">
+              <div className="text-3xl font-bold text-prism-violet mb-2">Target 95%</div>
+              <div className="text-sm text-muted-foreground mb-3">Target Accuracy</div>
+              <div className="text-xs text-muted-foreground">
+                CNN 기반 감정 분류 정확도 목표 (Research Goal)
               </div>
             </div>
           </div>
@@ -474,7 +546,7 @@ export default function Home() {
       {/* 기술 시각화 섹션 */}
       <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6">
         <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center">
-          <div className="relative aspect-square rounded-2xl overflow-hidden border border-border">
+          <div className="relative aspect-square rounded-2xl overflow-hidden border border-border bg-slate-950">
             <Image
               src="/images/tech-neural.png"
               alt="Neural Prism Technology"
@@ -547,7 +619,7 @@ export default function Home() {
 
         <div className="grid grid-cols-3 max-md:grid-cols-1 gap-8 max-md:gap-6 max-w-7xl mx-auto">
           {/* Adaptive Mobility */}
-          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-orange transition-all duration-300">
+          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-orange transition-all duration-300 bg-slate-950">
             <Image
               src="/images/usecase-car.png"
               alt="Adaptive Mobility"
@@ -572,9 +644,9 @@ export default function Home() {
           </div>
 
           {/* Ambient Home */}
-          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-blue transition-all duration-300">
+          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-blue transition-all duration-300 bg-slate-950">
             <Image
-              src="/images/future-home.png"
+              src="/images/future-home-hq.png"
               alt="Ambient Home"
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -597,7 +669,7 @@ export default function Home() {
           </div>
 
           {/* Interactive Content */}
-          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-violet transition-all duration-300">
+          <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-violet transition-all duration-300 bg-slate-950">
             <Image
               src="/images/glass-brain.png"
               alt="Interactive Content"

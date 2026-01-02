@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Network, Cpu, Zap, Activity, Layers, Database, Bell, TrendingUp } from "lucide-react";
 import { useState, useEffect } from "react";
 import { EyePictogram, SoundPictogram, MessagePictogram, HeartbeatPictogram } from "@/components/ui/pictograms";
+import SystemMonitor from "@/components/system-monitor";
 
 export default function TechnologyPage() {
    // PESMA Image Cycling
@@ -43,10 +44,11 @@ export default function TechnologyPage() {
                   </h1>
 
                   <p className="text-2xl text-muted-foreground font-light leading-relaxed mb-12">
+                     비정형 감정 데이터를
                      <br />
-                     이미지화하여 추적하는
+                     <span className="text-foreground font-medium">Vision Learning</span> 가능한
                      <br />
-                     독자적 분석 파이프라인
+                     고해상도 다차원 이미지로 변환합니다
                   </p>
                </div>
 
@@ -67,20 +69,24 @@ export default function TechnologyPage() {
          {/* 6D VECTOR - 핵심 기술 */}
          <section className="py-24 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
             <div className="mb-16">
-               <h2 className="text-6xl font-bold mb-6">6차원 감정 벡터</h2>
+               <h2 className="text-6xl font-bold mb-6">6차원 PESMA 벡터</h2>
                <p className="text-xl text-muted-foreground max-w-3xl">
-                  Ekman의 6대 감정을 넘어선 초정밀 벡터.
-                  <br />
-                  단순 긍/부정이 아닌, 다차원 공간 상의 좌표로 감정의 '결'을 해석합니다.
+                  기존 Ekman의 감정 분류를 넘어선 6개의 독립 차원(P, E, S, M, A, D)으로
+                  인간의 복잡하고 미묘한 심리 상태를 정밀하게 좌표화합니다.
                </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                <div className="bg-card border border-border p-8 rounded-xl hover:border-prism-orange transition-colors group">
                   <Layers className="text-prism-orange mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
-                  <h4 className="text-2xl font-bold mb-3">고차원 공간 매핑</h4>
-                  <p className="text-muted-foreground">
-                     Valence, Arousal 등 6개 축을 통해 '슬프지만 후련한' 같은 복합적인 감정 상태를 정밀하게 매핑합니다.
+                  <h4 className="text-2xl font-bold mb-3">다차원 공간 매핑</h4>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                     <strong className="text-foreground">P</strong>leasure (즐거움)<br />
+                     <strong className="text-foreground">E</strong>ngagement (몰입)<br />
+                     <strong className="text-foreground">S</strong>tress (스트레스)<br />
+                     <strong className="text-foreground">M</strong>otivation (동기)<br />
+                     <strong className="text-foreground">A</strong>rousal (각성)<br />
+                     <strong className="text-foreground">D</strong>epression (우울)
                   </p>
                </div>
 
@@ -88,15 +94,17 @@ export default function TechnologyPage() {
                   <EyePictogram className="text-blue-500 mb-6 group-hover:scale-110 transition-transform" size={48} />
                   <h4 className="text-2xl font-bold mb-3">미세 표정 분석</h4>
                   <p className="text-muted-foreground">
-                     0.1초 단위의 미세 표정 근육 변화와 눈 깜빡임을 포착하여 의식적으로 숨긴 감정까지 찾아냅니다.
+                     0.1초 미만의 Micro-expression 근육 변화와 동공 확장을 포착하여
+                     사용자가 의식적으로 억제한 잠재적 감정(Subconscious Affect)까지 탐지합니다.
                   </p>
                </div>
 
                <div className="bg-card border border-border p-8 rounded-xl hover:border-green-500 transition-colors group">
                   <Activity className="text-green-500 mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
-                  <h4 className="text-2xl font-bold mb-3">신뢰도 점수 산출</h4>
+                  <h4 className="text-2xl font-bold mb-3">신뢰도 점수 검증</h4>
                   <p className="text-muted-foreground">
-                     단순한 결과뿐만 아니라 AI 판단의 '확신도(Confidence Score)'를 함께 출력하여 신뢰성을 확보합니다.
+                     모든 분석 결과에 대해 Confidence Score를 산출하여,
+                     데이터의 신뢰성이 확보된 경우에만 의사결정 파이프라인에 반영합니다.
                   </p>
                </div>
             </div>
@@ -105,92 +113,93 @@ export default function TechnologyPage() {
          {/* 멀티모달 입력 */}
          <section className="py-24 px-6 md:px-12 lg:px-24">
             <div className="mb-16">
-               <h2 className="text-6xl font-bold mb-6">멀티모달 감정 입력</h2>
+               <h2 className="text-6xl font-bold mb-6">4-Layer 멀티모달 퓨전</h2>
                <p className="text-xl text-muted-foreground">
-                  단일 데이터의 한계를 넘어, 4가지 핵심 모달리티를 종합적으로 분석
+                  단일 모달리티의 불확실성을 상호 보완하는 Late Fusion 아키텍처
                </p>
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                <div className="p-6 bg-card border border-border rounded-xl">
                   <EyePictogram size={48} className="mb-4 text-prism-blue" />
-                  <h4 className="font-bold mb-2">얼굴 표정</h4>
-                  <p className="text-sm text-muted-foreground mb-4">Visual Cues</p>
+                  <h4 className="font-bold mb-2">Visual Layer</h4>
+                  <p className="text-sm text-muted-foreground mb-4">Facial Action Coding System</p>
                   <ul className="text-xs text-muted-foreground space-y-1">
-                     <li>• 미세 표정 근육 변화 감지</li>
-                     <li>• 눈 깜빡임 및 시선 추적</li>
-                     <li>• 실시간 혈류 변화(PPG)</li>
+                     <li>• AU(Action Unit) 단위 근육 분석</li>
+                     <li>• Gaze Tracking (시선 추적)</li>
+                     <li>• rPPG 비접촉 심박 측정</li>
                   </ul>
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <SoundPictogram size={48} className="mb-4 text-prism-orange" />
-                  <h4 className="font-bold mb-2">음성 신호</h4>
-                  <p className="text-sm text-muted-foreground mb-4">Auditory Cues</p>
+                  <h4 className="font-bold mb-2">Audio Layer</h4>
+                  <p className="text-sm text-muted-foreground mb-4">Prosodic Features</p>
                   <ul className="text-xs text-muted-foreground space-y-1">
-                     <li>• 톤, 높낮이(Pitch), 속도 분석</li>
-                     <li>• 음성 떨림 및 강세 패턴</li>
-                     <li>• 비언어적 발성(한숨 등)</li>
+                     <li>• Pitch, Jitter, Shimmer 분석</li>
+                     <li>• 발화 속도 및 휴지기 측정</li>
+                     <li>• 비언어적 음성(한숨 등) 감지</li>
                   </ul>
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <MessagePictogram size={48} className="mb-4 text-prism-violet" />
-                  <h4 className="font-bold mb-2">텍스트 문맥</h4>
-                  <p className="text-sm text-muted-foreground mb-4">Linguistic Cues</p>
+                  <h4 className="font-bold mb-2">Text Layer</h4>
+                  <p className="text-sm text-muted-foreground mb-4">NLP & Sentiment Analysis</p>
                   <ul className="text-xs text-muted-foreground space-y-1">
-                     <li>• 사용 단어의 감성 극성</li>
-                     <li>• 문장 구조 및 맥락 파악</li>
-                     <li>• 의도 및 숨겨진 감정 추론</li>
+                     <li>• BERT 기반 문맥 감성 분석</li>
+                     <li>• 은유 및 반어법 탐지</li>
+                     <li>• 대화 의도(Intent) 분류</li>
                   </ul>
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
                   <HeartbeatPictogram size={48} className="mb-4 text-prism-green" />
-                  <h4 className="font-bold mb-2">생체 신호</h4>
-                  <p className="text-sm text-muted-foreground mb-4">Physiological Cues</p>
+                  <h4 className="font-bold mb-2">Bio Layer</h4>
+                  <p className="text-sm text-muted-foreground mb-4">Physiological Signals</p>
                   <ul className="text-xs text-muted-foreground space-y-1">
-                     <li>• 심박 변이도(HRV) 측정</li>
-                     <li>• 피부 전기 전도도(GSR)</li>
-                     <li>• 수면 패턴 및 활동량</li>
+                     <li>• HRV(심박 변이도) 스트레스 지표</li>
+                     <li>• GSR(피부 전도도) 각성 수준</li>
+                     <li>• 수면 퀄리티 및 생체 리듬</li>
                   </ul>
                </div>
             </div>
          </section>
 
-         {/* 감정 이미지화 */}
+         {/* 감정 이미지화 - Vision Learning */}
          <section className="py-24 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
                <div>
                   <h2 className="text-5xl font-bold mb-8">
-                     감정을 이미지로
+                     Vision Learning
                      <br />
-                     시각적 학습과 예측
+                     <span className="text-prism-violet">다중 레이어 2D 시각화</span>
                   </h2>
                   <p className="text-xl text-muted-foreground leading-relaxed mb-8">
-                     복잡한 감정 데이터를 시각화된 벡터 이미지로 변환하여
-                     고성능 컴퓨터 비전(Computer Vision) 모델의 학습 데이터로 활용합니다.
+                     6차원 PESMA 벡터와 멀티모달 데이터를 <strong className="text-foreground">고해상도 2D 스펙트럼 이미지</strong>로 변환합니다.
+                     <br />
+                     숫자가 아닌 '이미지'로 학습함으로써 CNN(Convolutional Neural Network)의 강력한 패턴 인식 능력을 감정 분석에 적용합니다.
                   </p>
                   <div className="space-y-6">
                      <div className="flex gap-4">
                         <div className="w-12 h-12 bg-prism-blue/10 rounded-full flex items-center justify-center shrink-0">
-                           <TrendingUp className="text-prism-blue" />
+                           <Layers className="text-prism-blue" />
                         </div>
                         <div>
-                           <h4 className="font-bold mb-1">CNN 딥러닝</h4>
+                           <h4 className="font-bold mb-1">CNN 패턴 분류</h4>
                            <p className="text-sm text-muted-foreground">
-                              변환된 벡터 이미지를 CNN 모델로 학습하여 비선형적 감정 패턴 인식 및 분류
+                              ResNet 기반 아키텍처를 사용하여 비선형적이고 복잡한 감정의 패턴 분류 (Target Accuracy: 94%+)
                            </p>
                         </div>
                      </div>
                      <div className="flex gap-4">
                         <div className="w-12 h-12 bg-prism-orange/10 rounded-full flex items-center justify-center shrink-0">
-                           <Zap className="text-prism-orange" />
+                           <TrendingUp className="text-prism-orange" />
                         </div>
                         <div>
-                           <h4 className="font-bold mb-1">예측 분석</h4>
+                           <h4 className="font-bold mb-1">Anomaly Detection</h4>
                            <p className="text-sm text-muted-foreground">
-                              시계열 이미지 분석을 통해 감정 상태의 미래 변화 추이와 이상 징후 조기 예측
+                              정상 범주 이미지와 다른 패턴(Drift)이 발생할 경우, 시각적 차이를 즉시 감지하여 이상 징후를 조기에 경고합니다.
                            </p>
                         </div>
                      </div>
@@ -199,20 +208,15 @@ export default function TechnologyPage() {
 
                <div className="bg-card p-4 rounded-2xl border border-border">
                   <div className="aspect-square bg-black rounded-xl overflow-hidden relative">
-                     <div className="absolute inset-0">
-                        {pesmaImages.map((img, index) => (
-                           <img
-                              key={index}
-                              src={img}
-                              alt={`PESMA Emotion Spectrum ${index + 1}`}
-                              className="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000"
-                              style={{
-                                 opacity: currentImageIndex === index ? 1 : 0,
-                                 zIndex: currentImageIndex === index ? 1 : 0,
-                                 transform: 'scale(1.5)'
-                              }}
-                           />
-                        ))}
+                     <Image
+                        src="/images/pesma-3d-single.jpg"
+                        alt="Neural Prism Visualization"
+                        fill
+                        className="object-cover"
+                     />
+                     <div className="absolute bottom-4 left-4 right-4 bg-black/60 backdrop-blur px-4 py-2 rounded border border-white/10">
+                        <div className="text-xs text-green-400 font-mono">Neural Prism Output Layer</div>
+                        <div className="text-[10px] text-gray-400 font-mono mt-1">Target: Multi-layer Manifold Projection</div>
                      </div>
                   </div>
                </div>
@@ -229,18 +233,18 @@ export default function TechnologyPage() {
                      <span className="text-prism-orange">조기 경보</span>
                   </h2>
                   <p className="text-xl text-muted-foreground leading-relaxed mb-8">
-                     단순한 상태 확인을 넘어, 사용자의 감정 기준선 이탈(Drift)과
-                     위험 트리거를 실시간으로 탐지하여 골든타임을 확보합니다.
+                     단발성 분석이 아닌, 시계열 데이터(Time-series)의 연속적인 흐름을 추적합니다.
+                     LSTM 알고리즘을 통해 사용자의 감정 기준선 이탈(Drift)을 감지하고 골든타임을 확보합니다.
                   </p>
 
                   <div className="grid grid-cols-2 gap-6 mb-8">
                      <div className="p-6 bg-card border border-border rounded-xl">
-                        <div className="text-4xl font-bold text-prism-orange mb-2">94.2%</div>
-                        <div className="text-xs text-muted-foreground">위험 감지 정확도</div>
+                        <div className="text-4xl font-bold text-prism-orange mb-2">Target 94%</div>
+                        <div className="text-xs text-muted-foreground">위험 감지 목표 정확도</div>
                      </div>
                      <div className="p-6 bg-card border border-border rounded-xl">
-                        <div className="text-4xl font-bold text-prism-blue mb-2">1.5일</div>
-                        <div className="text-xs text-muted-foreground">평균 감지 선행 시간</div>
+                        <div className="text-4xl font-bold text-prism-blue mb-2">Target 24h+</div>
+                        <div className="text-xs text-muted-foreground">목표 선행 탐지 시간</div>
                      </div>
                   </div>
 
@@ -248,55 +252,23 @@ export default function TechnologyPage() {
                      <li className="flex gap-4">
                         <Database className="text-muted-foreground mt-1 shrink-0" />
                         <div>
-                           <h4 className="font-bold mb-1">장기 기억</h4>
-                           <p className="text-sm text-muted-foreground">일시적 기분이 아닌, 장기적인 감정의 흐름(Flow)을 기억합니다</p>
+                           <h4 className="font-bold mb-1">장기 기억 (Long-term Memory)</h4>
+                           <p className="text-sm text-muted-foreground">Vector DB를 활용하여 사용자의 장기적인 감정 히스토리를 저장하고 맥락을 유지합니다.</p>
                         </div>
                      </li>
                      <li className="flex gap-4">
                         <Bell className="text-red-500 mt-1 shrink-0" />
                         <div>
-                           <h4 className="font-bold mb-1">조기 경보 시스템</h4>
-                           <p className="text-sm text-muted-foreground">우울/불안 급증 등 이상 징후 포착 시 즉각적인 Alert를 발생시킵니다</p>
+                           <h4 className="font-bold mb-1">임계치 기반 알림</h4>
+                           <p className="text-sm text-muted-foreground">개인화된 Stress/Depression 임계치 초과 시, 보호자 및 전문가에게 즉시 Alert를 전송합니다.</p>
                         </div>
                      </li>
                   </ul>
                </div>
 
-               {/* Dashboard Mockup */}
-               <div className="bg-card rounded-2xl p-8 border border-border relative overflow-hidden">
-                  <div className="absolute top-0 right-0 p-4 opacity-50">
-                     <Activity size={100} className="text-muted/20" />
-                  </div>
-                  <div className="space-y-4 relative z-10">
-                     <div className="flex justify-between items-center pb-4 border-b border-border">
-                        <span className="text-xs font-mono text-muted-foreground">시스템 모니터</span>
-                        <span className="text-xs font-bold text-green-500 flex items-center gap-2">
-                           <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div> 실시간
-                        </span>
-                     </div>
-                     <div className="space-y-2">
-                        <div className="flex justify-between text-sm">
-                           <span className="text-muted-foreground">현재 Valence</span>
-                           <span className="font-mono">-0.42</span>
-                        </div>
-                        <div className="w-full bg-muted h-1 rounded overflow-hidden">
-                           <div className="bg-prism-orange w-[30%] h-full"></div>
-                        </div>
-                     </div>
-                     <div className="space-y-2">
-                        <div className="flex justify-between text-sm">
-                           <span className="text-muted-foreground">Drift 수준</span>
-                           <span className="text-red-500 font-mono font-bold">위험 (85%)</span>
-                        </div>
-                        <div className="w-full bg-muted h-1 rounded overflow-hidden">
-                           <div className="bg-red-500 w-[85%] h-full animate-pulse"></div>
-                        </div>
-                     </div>
-                     <div className="mt-6 bg-red-500/10 border border-red-500/50 p-4 rounded text-sm text-red-600 dark:text-red-200">
-                        <strong className="block mb-1 text-red-600 dark:text-red-500 uppercase text-xs">경보 발생</strong>
-                        급격한 부정적 변화 감지. 개입 권장.
-                     </div>
-                  </div>
+               {/* Live System Monitor Dashboard */}
+               <div className="w-full">
+                  <SystemMonitor />
                </div>
             </div>
          </section>

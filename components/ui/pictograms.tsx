@@ -1,5 +1,5 @@
 import React from 'react';
-import { Eye, AudioLines, MessageSquare, Siren, Moon, Music, Sun, Users, Ghost, Clapperboard, BookOpen } from 'lucide-react';
+import { Eye, AudioLines, MessageSquare, Siren, Moon, Music, Sun, Users, Ghost, Clapperboard, BookOpen, Coins } from 'lucide-react';
 
 interface PictogramProps {
     className?: string;
@@ -157,4 +157,8 @@ export const ClapperboardPictogram: React.FC<PictogramProps> = ({ className = ""
 
 export const BookOpenPictogram: React.FC<PictogramProps> = ({ className = "", size = 48 }) => (
     <BookOpen className={className} size={size} strokeWidth={2.5} />
+);
+
+export const CoinsPictogram: React.FC<PictogramProps> = ({ className = "", size = 48 }) => (
+    <Coins className={className} size={size} strokeWidth={2.5} />
 );
