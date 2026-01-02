@@ -2,6 +2,8 @@ export const COMPANY_INFO = {
   name: "LAMDAMPD", // Placeholder, will update if real name found
   tagline: "우리는 감정을 이해하는 AI를 만듭니다",
   description: "감정 벡터를 이미지화해 멀티모달 분석 모델로 해석하고 추적하는 감정 분석 AI 모듈 기업",
+  email: "contact@lamdampd.com",
+  location: "Seoul, Republic of Korea",
 };
 
 export const NAVIGATION = [
@@ -76,6 +78,59 @@ export const USE_CASES = {
     title: "Public Sector",
     description: "교육 및 복지 사각지대 해소를 위한 공공 솔루션",
     features: ["학생/청년 고위험군 조기 발굴", "24시간 AI 예진 및 상담 트리아지", "맞춤형 정책 연결"],
+  },
+};
+
+export const MARKET_DATA = {
+  global: {
+    emotionAI: "$181B",
+    mentalHealth: "$12.4B",
+  },
+  korea: {
+    wellness: "4,000억 달러",
+    mentalHealth: "488억 달러",
+  },
+  growth: {
+    cagr: "21.9%",
+    targetRevenue: "연간 2천만 달러 이상",
+  },
+  sources: ["KPMG 2024", "Market & Market", "S&S Insider", "Acumen Research", "Saramin"],
+};
+
+export const COMPETITIVE_ADVANTAGES = [
+  { feature: "실시간 감정 상태 확인", status: "YES" },
+  { feature: "감정 변화 라이브 트래킹", status: "YES" },
+  { feature: "4차원 감정 시각화", status: "YES" },
+  { feature: "감정 해상도 (미세 감정)", status: "HIGH" },
+  { feature: "6~7개 감정 이상 표현", status: "YES" },
+  { feature: "복합 감정 동시 인식", status: "YES" },
+  { feature: "감정 패턴 누적 분석", status: "YES" },
+  { feature: "감정 문제 조기 신호 탐지", status: "YES" },
+  { feature: "감정 악화 경향 예측", status: "YES" },
+  { feature: "감정 일계점(붕괴) 점근 감지", status: "YES" },
+  { feature: "반어/우울 전이 예측", status: "YES" },
+  { feature: "사용자 맞춤 감정 베이스라인", status: "YES" },
+  { feature: "감정 변화 속도·방향 분석", status: "YES" },
+  { feature: "감정 이상치 (Anomaly) 감지", status: "YES" },
+  { feature: "감정 상태 행동 개입 연결", status: "YES" },
+];
+
+export const CONTACT_INFO = {
+  email: "contact@lamdampd.com",
+  location: "Seoul, Republic of Korea",
+  cta: {
+    business: {
+      title: "비즈니스 문의",
+      description: "파트너십 및 기업 솔루션 도입 상담",
+    },
+    partnership: {
+      title: "파트너십 상담",
+      description: "SDK/API 통합 및 기술 협력",
+    },
+    materials: {
+      title: "자료 요청",
+      description: "기술 문서 및 비즈니스 제안서",
+    },
   },
 };
 

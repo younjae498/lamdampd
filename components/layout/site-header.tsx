@@ -20,9 +20,9 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-16 items-center px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto flex h-16 items-center px-8 max-lg:px-6 max-sm:px-4">
         {/* Desktop Navigation */}
-        <div className="mr-4 hidden md:flex">
+        <div className="mr-4 flex max-md:hidden">
           <Link href="/" className="mr-6 flex items-center space-x-2 pl-4">
             <div className="relative w-28 h-12 opacity-90 hover:opacity-100 transition-opacity">
               <Image
@@ -33,7 +33,7 @@ export function SiteHeader() {
               />
             </div>
           </Link>
-          <nav className="flex items-center gap-4 lg:gap-6 text-sm">
+          <nav className="flex items-center gap-6 max-lg:gap-4 text-sm">
             {NAVIGATION.map((item) => (
               <Link
                 key={item.href}
@@ -49,7 +49,7 @@ export function SiteHeader() {
         </div>
 
         {/* Mobile Logo */}
-        <div className="flex md:hidden">
+        <div className="hidden max-md:flex">
           <Link href="/" className="flex items-center space-x-2">
             <div className="relative w-20 h-12 opacity-90">
               <Image
@@ -85,7 +85,7 @@ export function SiteHeader() {
             <Button
               variant="ghost"
               size="icon"
-              className="h-8 w-8 px-0 md:hidden"
+              className="h-8 w-8 px-0 hidden max-md:inline-flex"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             >
               {mobileMenuOpen ? (
@@ -101,8 +101,8 @@ export function SiteHeader() {
 
       {/* Mobile Menu Dropdown */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-t">
-          <nav className="container mx-auto flex flex-col gap-4 py-4 px-4 sm:px-6">
+        <div className="hidden max-md:block border-t">
+          <nav className="container mx-auto flex flex-col gap-4 py-4 px-6 max-sm:px-4">
             {NAVIGATION.map((item) => (
               <Link
                 key={item.href}

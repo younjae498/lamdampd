@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Car, Home, Gamepad } from "lucide-react";
+import { AlertPictogram, MoonStarsPictogram, MusicNotePictogram, SunRisePictogram, UsersPictogram, GhostPictogram, ClapperboardPictogram, BookOpenPictogram } from "@/components/ui/pictograms";
 
 export default function UseCasesPage() {
    return (
@@ -61,7 +62,7 @@ export default function UseCasesPage() {
                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                   <div className="bg-card border border-border rounded-2xl p-8 hover:border-red-500 transition-colors group">
                      <div className="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-red-500/20 transition-colors">
-                        <span className="text-3xl">🚨</span>
+                        <AlertPictogram size={36} className="text-red-500" />
                      </div>
                      <h3 className="text-2xl font-bold mb-4">로드 레이지 예방</h3>
                      <p className="text-muted-foreground text-sm mb-6">
@@ -75,7 +76,7 @@ export default function UseCasesPage() {
 
                   <div className="bg-card border border-border rounded-2xl p-8 hover:border-blue-500 transition-colors group">
                      <div className="w-16 h-16 bg-blue-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-blue-500/20 transition-colors">
-                        <span className="text-3xl">😴</span>
+                        <MoonStarsPictogram size={36} className="text-blue-500" />
                      </div>
                      <h3 className="text-2xl font-bold mb-4">졸음 & 활력 관리</h3>
                      <p className="text-muted-foreground text-sm mb-6">
@@ -89,7 +90,7 @@ export default function UseCasesPage() {
 
                   <div className="bg-card border border-border rounded-2xl p-8 hover:border-purple-500 transition-colors group">
                      <div className="w-16 h-16 bg-purple-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-purple-500/20 transition-colors">
-                        <span className="text-3xl">🎵</span>
+                        <MusicNotePictogram size={36} className="text-purple-500" />
                      </div>
                      <h3 className="text-2xl font-bold mb-4">탑승객 버블</h3>
                      <p className="text-muted-foreground text-sm mb-6">
@@ -135,7 +136,7 @@ export default function UseCasesPage() {
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
                <div className="border border-border rounded-2xl p-8 bg-card hover:border-yellow-500 transition-colors">
-                  <div className="text-5xl mb-6">🌅</div>
+                  <SunRisePictogram size={48} className="mb-6 text-yellow-500" />
                   <h3 className="text-2xl font-bold mb-4">침묵의 환영</h3>
                   <p className="text-muted-foreground leading-relaxed text-sm">
                      발걸음 무게와 한숨 소리로 피로도를 감지.
@@ -144,7 +145,7 @@ export default function UseCasesPage() {
                </div>
 
                <div className="border border-border rounded-2xl p-8 bg-card hover:border-green-500 transition-colors">
-                  <div className="text-5xl mb-6">💚</div>
+                  <UsersPictogram size={48} className="mb-6 text-green-500" />
                   <h3 className="text-2xl font-bold mb-4">가족 조화</h3>
                   <p className="text-muted-foreground leading-relaxed text-sm">
                      대화 속 긴장감을 감지하여
@@ -153,7 +154,7 @@ export default function UseCasesPage() {
                </div>
 
                <div className="border border-border rounded-2xl p-8 bg-card hover:border-purple-500 transition-colors">
-                  <div className="text-5xl mb-6">🌙</div>
+                  <MoonStarsPictogram size={48} className="mb-6 text-purple-500" />
                   <h3 className="text-2xl font-bold mb-4">깊은 수면 케어</h3>
                   <p className="text-muted-foreground leading-relaxed text-sm">
                      심박수 분석으로 수면 유도 주파수를 미세하게 재생.
@@ -194,7 +195,7 @@ export default function UseCasesPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                <div className="border border-border rounded-2xl p-8 bg-card hover:border-red-500 transition-colors">
-                  <div className="text-5xl mb-6">👻</div>
+                  <GhostPictogram size={48} className="mb-6 text-red-500" />
                   <h3 className="text-2xl font-bold mb-4">적응형 호러</h3>
                   <p className="text-muted-foreground text-sm">
                      심박수가 평온하면 점프 스케어 빈도를 높이고 조명을 더 어둡게 조절
@@ -202,7 +203,7 @@ export default function UseCasesPage() {
                </div>
 
                <div className="border border-border rounded-2xl p-8 bg-card hover:border-pink-500 transition-colors">
-                  <div className="text-5xl mb-6">🎬</div>
+                  <ClapperboardPictogram size={48} className="mb-6 text-pink-500" />
                   <h3 className="text-2xl font-bold mb-4">인터랙티브 시네마</h3>
                   <p className="text-muted-foreground text-sm">
                      안타까워하는 표정을 지으면 주인공이 용기를 얻고 위기를 극복
@@ -210,7 +211,7 @@ export default function UseCasesPage() {
                </div>
 
                <div className="border border-border rounded-2xl p-8 bg-card hover:border-blue-500 transition-colors">
-                  <div className="text-5xl mb-6">📚</div>
+                  <BookOpenPictogram size={48} className="mb-6 text-blue-500" />
                   <h3 className="text-2xl font-bold mb-4">공감형 튜터</h3>
                   <p className="text-muted-foreground text-sm">
                      미간을 찌푸리거나 하품하는 순간을 포착하여 학습 속도 조절

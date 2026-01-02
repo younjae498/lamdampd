@@ -1,8 +1,9 @@
 'use client';
 
 import Image from "next/image";
-import { Network, Cpu, Zap, Activity, Layers, Eye, Database, Bell, TrendingUp } from "lucide-react";
+import { Network, Cpu, Zap, Activity, Layers, Database, Bell, TrendingUp } from "lucide-react";
 import { useState, useEffect } from "react";
+import { EyePictogram, SoundPictogram, MessagePictogram, HeartbeatPictogram } from "@/components/ui/pictograms";
 
 export default function TechnologyPage() {
    // PESMA Image Cycling
@@ -84,7 +85,7 @@ export default function TechnologyPage() {
                </div>
 
                <div className="bg-card border border-border p-8 rounded-xl hover:border-blue-500 transition-colors group">
-                  <Eye className="text-blue-500 mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
+                  <EyePictogram className="text-blue-500 mb-6 group-hover:scale-110 transition-transform" size={48} />
                   <h4 className="text-2xl font-bold mb-3">미세 표정 분석</h4>
                   <p className="text-muted-foreground">
                      0.1초 단위의 미세 표정 근육 변화와 눈 깜빡임을 포착하여 의식적으로 숨긴 감정까지 찾아냅니다.
@@ -112,7 +113,7 @@ export default function TechnologyPage() {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                <div className="p-6 bg-card border border-border rounded-xl">
-                  <div className="text-4xl mb-4">👁️</div>
+                  <EyePictogram size={48} className="mb-4 text-prism-blue" />
                   <h4 className="font-bold mb-2">얼굴 표정</h4>
                   <p className="text-sm text-muted-foreground mb-4">Visual Cues</p>
                   <ul className="text-xs text-muted-foreground space-y-1">
@@ -123,7 +124,7 @@ export default function TechnologyPage() {
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
-                  <div className="text-4xl mb-4">🎤</div>
+                  <SoundPictogram size={48} className="mb-4 text-prism-orange" />
                   <h4 className="font-bold mb-2">음성 신호</h4>
                   <p className="text-sm text-muted-foreground mb-4">Auditory Cues</p>
                   <ul className="text-xs text-muted-foreground space-y-1">
@@ -134,7 +135,7 @@ export default function TechnologyPage() {
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
-                  <div className="text-4xl mb-4">💬</div>
+                  <MessagePictogram size={48} className="mb-4 text-prism-violet" />
                   <h4 className="font-bold mb-2">텍스트 문맥</h4>
                   <p className="text-sm text-muted-foreground mb-4">Linguistic Cues</p>
                   <ul className="text-xs text-muted-foreground space-y-1">
@@ -145,7 +146,7 @@ export default function TechnologyPage() {
                </div>
 
                <div className="p-6 bg-card border border-border rounded-xl">
-                  <div className="text-4xl mb-4">💓</div>
+                  <HeartbeatPictogram size={48} className="mb-4 text-prism-green" />
                   <h4 className="font-bold mb-2">생체 신호</h4>
                   <p className="text-sm text-muted-foreground mb-4">Physiological Cues</p>
                   <ul className="text-xs text-muted-foreground space-y-1">

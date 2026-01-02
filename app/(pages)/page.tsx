@@ -2,8 +2,10 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ExternalLink, TrendingUp, Shield, Zap } from "lucide-react";
+import { ArrowRight, ExternalLink, TrendingUp, Shield, Zap, Mail, Phone, FileText } from "lucide-react";
 import { useState, useEffect } from "react";
+import { ChartPictogram, TargetPictogram, ShieldPictogram, LockPictogram, HandshakePictogram, ScalePictogram, BrainPictogram, HeartbeatPictogram, NetworkPictogram, DatabasePictogram, GlobePictogram } from "@/components/ui/pictograms";
+import { MARKET_DATA, COMPETITIVE_ADVANTAGES, CONTACT_INFO } from "@/lib/content";
 
 export default function Home() {
   // PESMA Image Cycling - Using actual PESMA spectrum images
@@ -28,11 +30,11 @@ export default function Home() {
     <div className="min-h-screen bg-background text-foreground selection:bg-prism-orange/30 font-sans overflow-x-hidden">
 
       {/* HERO - 신뢰성 & 사업 명확성 */}
-      <section className="relative min-h-screen flex items-center justify-center px-6 md:px-12 lg:px-24 overflow-hidden">
+      <section className="relative min-h-screen flex items-center justify-center px-24 max-lg:px-12 max-md:px-6 overflow-hidden">
         {/* Ambient Glow */}
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-1/4 left-1/4 w-[800px] h-[800px] bg-prism-blue/20 blur-[150px] rounded-full animate-blob" />
-          <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] bg-prism-violet/20 blur-[150px] rounded-full animate-blob animation-delay-2000" />
+          <div className="absolute top-1/4 left-1/4 w-[800px] h-[800px] max-md:w-[400px] max-md:h-[400px] bg-prism-blue/20 blur-[150px] rounded-full animate-blob" />
+          <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] max-md:w-[300px] max-md:h-[300px] bg-prism-violet/20 blur-[150px] rounded-full animate-blob animation-delay-2000" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto">
@@ -44,7 +46,7 @@ export default function Home() {
           </div>
 
           {/* 메인 헤드라인 */}
-          <h1 className="text-center text-[8vw] md:text-[7vw] lg:text-[5.5rem] xl:text-[7rem] font-black leading-[0.95] mb-6" style={{ letterSpacing: '-0.015em' }}>
+          <h1 className="text-center text-[7rem] max-xl:text-[5.5rem] max-lg:text-[7vw] max-md:text-[8vw] font-black leading-[0.95] mb-6" style={{ letterSpacing: '-0.015em' }}>
             보이지 않는
             <br />
             마음을
@@ -55,7 +57,7 @@ export default function Home() {
           </h1>
 
           {/* 서브 헤드라인 */}
-          <p className="text-center text-lg md:text-xl text-muted-foreground font-light max-w-4xl mx-auto mb-12 leading-relaxed">
+          <p className="text-center text-xl max-md:text-lg text-muted-foreground font-light max-w-4xl mx-auto mb-12 leading-relaxed">
             감정을 이미지로 변환하여 추적하는
             <br />
             <span className="font-semibold">감정 이해 솔루션</span>
@@ -93,28 +95,28 @@ export default function Home() {
       </section>
 
       {/* 감정 스펙트럼 시각화 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24 bg-gradient-to-b from-background via-card/20 to-background">
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-background via-card/20 to-background">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
+          <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center mb-20 max-md:mb-12">
             <div>
-              <span className="px-4 py-2 bg-prism-orange/10 border border-prism-orange/30 rounded-full text-prism-orange text-sm font-bold uppercase tracking-wider inline-block mb-8">
+              <span className="px-4 py-2 bg-prism-orange/10 border border-prism-orange/30 rounded-full text-prism-orange text-sm font-bold uppercase tracking-wider inline-block mb-8 max-md:mb-4">
                 Emotion Spectrum
               </span>
-              <h2 className="text-5xl md:text-6xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
+              <h2 className="text-6xl max-md:text-5xl font-bold mb-8 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
                 감정을 이미지로
                 <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-red via-prism-green to-prism-violet">
                   시각적 학습과 예측
                 </span>
               </h2>
-              <p className="text-xl text-muted-foreground leading-relaxed mb-8">
+              <p className="text-xl max-md:text-base text-muted-foreground leading-relaxed mb-8 max-md:mb-6">
                 복잡한 감정 데이터를 시각화된 팩터 이미지로 변환하여 고성능 컴퓨터 비전(Computer Vision) 모델의 학습 데이터로 활용합니다.
               </p>
 
-              <div className="space-y-6">
+              <div className="space-y-6 max-md:space-y-4">
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 bg-gradient-to-br from-prism-blue/20 to-prism-violet/20 rounded-full flex items-center justify-center flex-shrink-0">
-                    <span className="text-2xl">📊</span>
+                    <ChartPictogram size={28} className="text-prism-blue" />
                   </div>
                   <div>
                     <h4 className="font-bold text-lg mb-2">CNN 딥러닝</h4>
@@ -126,7 +128,7 @@ export default function Home() {
 
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 bg-gradient-to-br from-prism-orange/20 to-prism-red/20 rounded-full flex items-center justify-center flex-shrink-0">
-                    <span className="text-2xl">⚡</span>
+                    <TargetPictogram size={28} className="text-prism-orange" />
                   </div>
                   <div>
                     <h4 className="font-bold text-lg mb-2">예측 분석</h4>
@@ -158,20 +160,20 @@ export default function Home() {
           </div>
 
           {/* PESMA 감정 스펙트럼 예시 */}
-          <div className="mb-12">
-            <h3 className="text-3xl font-bold mb-8 text-center">
+          <div className="mb-12 max-md:mb-8">
+            <h3 className="text-3xl max-md:text-2xl font-bold mb-8 max-md:mb-4 text-center">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-violet to-prism-orange">
                 감정 벡터 시각화
               </span>
             </h3>
-            <p className="text-center text-muted-foreground mb-12 max-w-3xl mx-auto">
+            <p className="text-center text-muted-foreground mb-12 max-md:mb-6 max-w-3xl mx-auto">
               각 개인의 고유한 감정 상태를 벡터로 표현하고, 이를 스펙트럼 이미지로 변환합니다.
               <br />
               프리즘을 통과한 빛처럼, 복잡한 감정이 명확한 패턴으로 분리됩니다.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-4 max-md:grid-cols-2 gap-6 max-md:gap-4">
             <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-violet transition-colors">
               <img
                 src="/assets/pesma/pesma-7.png"
@@ -228,9 +230,9 @@ export default function Home() {
       </section>
 
       {/* 핵심 가치 제안 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24 bg-card/30 border-y border-border">
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-card/30 border-y border-border">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-5xl md:text-6xl font-bold mb-16 text-center">
+          <h2 className="text-6xl max-md:text-5xl font-bold mb-16 max-md:mb-8 text-center">
             단순 분석을 넘어
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
@@ -238,7 +240,7 @@ export default function Home() {
             </span>
           </h2>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-3 max-md:grid-cols-1 gap-8 max-md:gap-6">
             <div className="p-8 bg-card border border-border rounded-2xl hover:border-prism-blue transition-colors">
               <TrendingUp className="w-12 h-12 text-prism-blue mb-6" />
               <h3 className="text-2xl font-bold mb-4">
@@ -276,30 +278,30 @@ export default function Home() {
       </section>
 
       {/* 도덕적 비즈니스 모델 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24 bg-gradient-to-b from-card/50 to-background border-y border-border">
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-card/50 to-background border-y border-border">
         <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-16">
-            <span className="px-4 py-2 bg-prism-green/10 border border-prism-green/30 rounded-full text-prism-green text-sm font-bold uppercase tracking-wider inline-block mb-8">
+          <div className="text-center mb-16 max-md:mb-8">
+            <span className="px-4 py-2 bg-prism-green/10 border border-prism-green/30 rounded-full text-prism-green text-sm font-bold uppercase tracking-wider inline-block mb-8 max-md:mb-4">
               Ethical Business Model
             </span>
-            <h2 className="text-5xl md:text-6xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
+            <h2 className="text-6xl max-md:text-5xl font-bold mb-8 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
               우리는
               <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-green to-prism-blue">
                 API/SDK만 제공합니다
               </span>
             </h2>
-            <p className="text-2xl text-muted-foreground font-light leading-relaxed max-w-3xl mx-auto">
+            <p className="text-2xl max-md:text-xl text-muted-foreground font-light leading-relaxed max-w-3xl mx-auto">
               감정 데이터의 민감성을 존중하며,
               <br />
               도덕적 책임을 다하는 기업으로 성장합니다
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+          <div className="grid grid-cols-2 max-md:grid-cols-1 gap-8 max-md:gap-6 mb-12 max-md:mb-8">
             <div className="p-8 bg-card border-2 border-prism-green/30 rounded-2xl">
               <div className="w-16 h-16 bg-prism-green/10 rounded-full flex items-center justify-center mb-6">
-                <span className="text-3xl">🛡️</span>
+                <ShieldPictogram size={36} className="text-prism-green" />
               </div>
               <h3 className="text-2xl font-bold mb-4">자동 암호화 처리</h3>
               <p className="text-muted-foreground leading-relaxed">
@@ -310,7 +312,7 @@ export default function Home() {
 
             <div className="p-8 bg-card border-2 border-prism-blue/30 rounded-2xl">
               <div className="w-16 h-16 bg-prism-blue/10 rounded-full flex items-center justify-center mb-6">
-                <span className="text-3xl">🔐</span>
+                <LockPictogram size={36} className="text-prism-blue" />
               </div>
               <h3 className="text-2xl font-bold mb-4">온디바이스 처리</h3>
               <p className="text-muted-foreground leading-relaxed">
@@ -321,7 +323,7 @@ export default function Home() {
 
             <div className="p-8 bg-card border-2 border-prism-violet/30 rounded-2xl">
               <div className="w-16 h-16 bg-prism-violet/10 rounded-full flex items-center justify-center mb-6">
-                <span className="text-3xl">🤝</span>
+                <HandshakePictogram size={36} className="text-prism-violet" />
               </div>
               <h3 className="text-2xl font-bold mb-4">파트너 중심</h3>
               <p className="text-muted-foreground leading-relaxed">
@@ -332,7 +334,7 @@ export default function Home() {
 
             <div className="p-8 bg-card border-2 border-prism-orange/30 rounded-2xl">
               <div className="w-16 h-16 bg-prism-orange/10 rounded-full flex items-center justify-center mb-6">
-                <span className="text-3xl">⚖️</span>
+                <ScalePictogram size={36} className="text-prism-orange" />
               </div>
               <h3 className="text-2xl font-bold mb-4">투명한 운영</h3>
               <p className="text-muted-foreground leading-relaxed">
@@ -354,9 +356,9 @@ export default function Home() {
       </section>
 
       {/* 타겟 시장 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24">
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6">
         <div className="max-w-6xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center">
             <div>
               <h2 className="text-5xl font-bold mb-8">
                 비임상 구간의
@@ -416,11 +418,11 @@ export default function Home() {
       </section>
 
       {/* 3단계 로드맵 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24 bg-card/30 border-y border-border">
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-card/30 border-y border-border">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-5xl font-bold mb-16 text-center">3단계 확장 전략</h2>
+          <h2 className="text-5xl max-md:text-4xl font-bold mb-16 max-md:mb-8 text-center">3단계 확장 전략</h2>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-3 max-md:grid-cols-1 gap-8 max-md:gap-6">
             <div className="relative">
               <div className="absolute -left-4 top-0 w-1 h-full bg-prism-orange rounded-full"></div>
               <div className="pl-8">
@@ -470,8 +472,8 @@ export default function Home() {
       </section>
 
       {/* 기술 시각화 섹션 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6">
+        <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center">
           <div className="relative aspect-square rounded-2xl overflow-hidden border border-border">
             <Image
               src="/images/tech-neural.png"
@@ -503,7 +505,7 @@ export default function Home() {
             <div className="space-y-6">
               <div className="flex gap-4">
                 <div className="w-12 h-12 bg-prism-blue/10 rounded-full flex items-center justify-center shrink-0">
-                  <span className="text-2xl">🧠</span>
+                  <BrainPictogram size={28} className="text-prism-blue" />
                 </div>
                 <div>
                   <h4 className="font-bold mb-1">CNN 딥러닝</h4>
@@ -514,7 +516,7 @@ export default function Home() {
               </div>
               <div className="flex gap-4">
                 <div className="w-12 h-12 bg-prism-orange/10 rounded-full flex items-center justify-center shrink-0">
-                  <span className="text-2xl">📊</span>
+                  <ChartPictogram size={28} className="text-prism-orange" />
                 </div>
                 <div>
                   <h4 className="font-bold mb-1">예측 분석</h4>
@@ -529,21 +531,21 @@ export default function Home() {
       </section>
 
       {/* Use Cases 비주얼 그리드 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24 bg-card/30 border-y border-border">
-        <div className="mb-16 text-center">
-          <h2 className="text-5xl md:text-6xl font-bold mb-6" style={{ letterSpacing: '-0.02em' }}>
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-card/30 border-y border-border">
+        <div className="mb-16 max-md:mb-8 text-center">
+          <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
             감정이 스며드는
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-green to-prism-blue">
               시스템
             </span>
           </h2>
-          <p className="text-xl text-muted-foreground">
+          <p className="text-xl max-md:text-base text-muted-foreground">
             3 Verticals. 9 Scenarios. Infinite Empathy.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+        <div className="grid grid-cols-3 max-md:grid-cols-1 gap-8 max-md:gap-6 max-w-7xl mx-auto">
           {/* Adaptive Mobility */}
           <div className="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-border hover:border-prism-orange transition-all duration-300">
             <Image
@@ -622,8 +624,8 @@ export default function Home() {
       </section>
 
       {/* Impact 비주얼 섹션 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6">
+        <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center">
           <div>
             <h2 className="text-5xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
               안전하고 건강한
@@ -639,7 +641,7 @@ export default function Home() {
             <div className="space-y-6">
               <div className="p-6 bg-card border border-border rounded-xl">
                 <h4 className="font-bold mb-2 flex items-center gap-2">
-                  <span className="text-2xl">🌐</span>
+                  <GlobePictogram size={24} className="text-prism-blue" />
                   맥락 복원
                 </h4>
                 <p className="text-sm text-muted-foreground">
@@ -649,7 +651,7 @@ export default function Home() {
               </div>
               <div className="p-6 bg-card border border-border rounded-xl">
                 <h4 className="font-bold mb-2 flex items-center gap-2">
-                  <span className="text-2xl">💊</span>
+                  <HeartbeatPictogram size={24} className="text-prism-green" />
                   디지털 치료제
                 </h4>
                 <p className="text-sm text-muted-foreground">
@@ -659,7 +661,7 @@ export default function Home() {
               </div>
               <div className="p-6 bg-card border border-border rounded-xl">
                 <h4 className="font-bold mb-2 flex items-center gap-2">
-                  <span className="text-2xl">🤝</span>
+                  <NetworkPictogram size={24} className="text-prism-violet" />
                   자폐 스펙트럼을 위한 기술
                 </h4>
                 <p className="text-sm text-muted-foreground">
@@ -688,50 +690,231 @@ export default function Home() {
       </section>
 
       {/* 미래 시장 가치 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24 bg-gradient-to-b from-background to-card/30">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-5xl md:text-6xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
-            미래 시장,
-            <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
-              우리가 선도합니다
-            </span>
-          </h2>
-          <p className="text-2xl text-muted-foreground font-light leading-relaxed mb-12">
-            Emotion AI 시장은 2030년까지 <span className="text-foreground font-bold">$9.01B</span> 규모로 성장하며,
-            <br />
-            연평균 <span className="text-foreground font-bold">21.9%</span>의 폭발적인 성장세를 보이고 있습니다.
-          </p>
-          <div className="inline-block p-8 bg-card border border-border rounded-2xl">
-            <p className="text-lg text-muted-foreground mb-4">
-              LMPD는 독자적인 <span className="text-prism-orange font-bold">감정 이해 기술</span>과
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-background to-card/30">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16 max-md:mb-8">
+            <h2 className="text-6xl max-md:text-5xl font-bold mb-8 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+              미래 시장,
               <br />
-              <span className="text-prism-blue font-bold">멀티모달 분석 엔진</span>으로
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
+                우리가 선도합니다
+              </span>
+            </h2>
+            <p className="text-2xl max-md:text-xl text-muted-foreground font-light leading-relaxed mb-12 max-md:mb-8 max-w-4xl mx-auto">
+              Emotion AI 시장은 2030년까지 <span className="text-foreground font-bold">{MARKET_DATA.global.emotionAI}</span> 규모로 성장하며,
+              <br />
+              연평균 <span className="text-foreground font-bold">{MARKET_DATA.growth.cagr}</span>의 폭발적인 성장세를 보이고 있습니다.
             </p>
-            <p className="text-3xl font-bold text-foreground">
+          </div>
+
+          <div className="grid grid-cols-2 max-md:grid-cols-1 gap-8 max-md:gap-6 mb-12 max-md:mb-8">
+            <div className="p-8 max-md:p-6 bg-card border-2 border-prism-orange/30 rounded-2xl">
+              <div className="text-sm text-prism-orange font-bold uppercase tracking-wider mb-4">Global Market</div>
+              <div className="text-5xl max-md:text-4xl font-black mb-2">{MARKET_DATA.global.emotionAI}</div>
+              <div className="text-muted-foreground mb-4">Emotion AI 시장 (2030)</div>
+              <div className="text-3xl max-md:text-2xl font-bold text-prism-blue mb-2">{MARKET_DATA.global.mentalHealth}</div>
+              <div className="text-sm text-muted-foreground">Mental Health 시장</div>
+            </div>
+
+            <div className="p-8 max-md:p-6 bg-card border-2 border-prism-blue/30 rounded-2xl">
+              <div className="text-sm text-prism-blue font-bold uppercase tracking-wider mb-4">Korean Market</div>
+              <div className="text-5xl max-md:text-4xl font-black mb-2">{MARKET_DATA.korea.wellness}</div>
+              <div className="text-muted-foreground mb-4">복합적인 시장 규모</div>
+              <div className="text-3xl max-md:text-2xl font-bold text-prism-green mb-2">{MARKET_DATA.korea.mentalHealth}</div>
+              <div className="text-sm text-muted-foreground">정신건강 시장 (약 65조원)</div>
+            </div>
+          </div>
+
+          <div className="p-8 max-md:p-6 bg-gradient-to-r from-prism-violet/10 to-prism-blue/10 border border-prism-violet/30 rounded-2xl text-center">
+            <p className="text-lg max-md:text-base text-muted-foreground mb-4">
+              LMPD는 독자적인 <span className="text-prism-orange font-bold">감정 이해 기술</span>과
+              <br className="max-md:hidden" />
+              <span className="text-prism-blue font-bold"> 멀티모달 분석 엔진</span>으로
+            </p>
+            <p className="text-3xl max-md:text-2xl font-bold text-foreground mb-4">
               이 거대한 시장을 선점합니다
+            </p>
+            <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
+              <span>목표:</span>
+              <span className="font-semibold text-foreground">{MARKET_DATA.growth.targetRevenue}</span>
+            </div>
+          </div>
+
+          <div className="mt-8 max-md:mt-6 text-center">
+            <p className="text-xs text-muted-foreground">
+              출처: {MARKET_DATA.sources.join(", ")}
             </p>
           </div>
         </div>
       </section>
 
-      {/* 테스트 체험 섹션 */}
-      <section className="py-32 px-6 md:px-12 lg:px-24 border-t border-border">
+      {/* 경쟁우위 분석 */}
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 border-y border-border">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-5xl md:text-6xl font-bold mb-6" style={{ letterSpacing: '-0.02em' }}>
+          <div className="text-center mb-16 max-md:mb-8">
+            <span className="px-4 py-2 bg-prism-blue/10 border border-prism-blue/30 rounded-full text-prism-blue text-sm font-bold uppercase tracking-wider inline-block mb-8 max-md:mb-4">
+              Competitive Advantage
+            </span>
+            <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+              압도적인
+              <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-blue to-prism-violet">
+                기술 우위
+              </span>
+            </h2>
+            <p className="text-xl max-md:text-base text-muted-foreground max-w-3xl mx-auto">
+              15개 핵심 기능에서 경쟁사 대비 완전한 우위를 확보했습니다
+            </p>
+          </div>
+
+          <div className="grid grid-cols-3 max-lg:grid-cols-2 max-md:grid-cols-1 gap-4 max-md:gap-3">
+            {COMPETITIVE_ADVANTAGES.map((item, index) => (
+              <div
+                key={index}
+                className="p-6 max-md:p-4 bg-card border border-border rounded-xl hover:border-prism-blue/50 transition-colors"
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  {item.status === "YES" && (
+                    <div className="w-6 h-6 rounded-full bg-prism-green/20 flex items-center justify-center flex-shrink-0">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" className="text-prism-green">
+                        <path d="M2 7L5.5 10.5L12 3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </div>
+                  )}
+                  {item.status === "HIGH" && (
+                    <div className="w-6 h-6 rounded-full bg-prism-blue/20 flex items-center justify-center flex-shrink-0">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" className="text-prism-blue">
+                        <path d="M7 12V2M7 2L3 6M7 2L11 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </div>
+                  )}
+                  <span className="text-sm font-semibold text-foreground">{item.feature}</span>
+                </div>
+                <div className="text-xs text-muted-foreground ml-9">
+                  {item.status === "YES" ? "완전 지원" : "고해상도"}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-12 max-md:mt-8 p-8 max-md:p-6 bg-gradient-to-r from-prism-blue/5 to-prism-violet/5 border border-prism-blue/20 rounded-2xl text-center">
+            <p className="text-lg max-md:text-base font-semibold text-foreground mb-2">
+              경쟁사는 부분적 지원 또는 미지원
+            </p>
+            <p className="text-sm text-muted-foreground">
+              Replika, iMotions, 마인드카페/트로스트 등 주요 경쟁사 대비 전 영역에서 기술적 우위 확보
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* 연락처 및 CTA */}
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-card/30 to-background">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+            함께 성장할
+            <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
+              파트너를 찾습니다
+            </span>
+          </h2>
+          <p className="text-xl max-md:text-lg text-muted-foreground mb-12 max-md:mb-8 max-w-3xl mx-auto leading-relaxed">
+            감정 AI의 미래를 함께 만들어갈 파트너사, 투자자, 연구기관을 찾고 있습니다.
+            <br />
+            SDK/API 통합부터 기술 협력까지, 다양한 형태의 협업이 가능합니다.
+          </p>
+
+          <div className="grid grid-cols-3 max-md:grid-cols-1 gap-6 max-md:gap-4 mb-16 max-md:mb-8">
+            <a
+              href={`mailto:${CONTACT_INFO.email}?subject=비즈니스 문의`}
+              className="group relative p-8 max-md:p-6 bg-card border-2 border-prism-orange/30 rounded-2xl hover:border-prism-orange hover:shadow-lg hover:shadow-prism-orange/20 transition-all duration-300"
+            >
+              <div className="w-16 h-16 max-md:w-12 max-md:h-12 mx-auto mb-6 max-md:mb-4 bg-prism-orange/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <Mail className="w-8 h-8 max-md:w-6 max-md:h-6 text-prism-orange" />
+              </div>
+              <h3 className="text-2xl max-md:text-xl font-bold mb-3 max-md:mb-2">{CONTACT_INFO.cta.business.title}</h3>
+              <p className="text-sm text-muted-foreground mb-4 max-md:mb-3">
+                {CONTACT_INFO.cta.business.description}
+              </p>
+              <div className="flex items-center justify-center gap-2 text-prism-orange font-semibold text-sm">
+                <span>문의하기</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </a>
+
+            <a
+              href={`mailto:${CONTACT_INFO.email}?subject=파트너십 상담`}
+              className="group relative p-8 max-md:p-6 bg-card border-2 border-prism-blue/30 rounded-2xl hover:border-prism-blue hover:shadow-lg hover:shadow-prism-blue/20 transition-all duration-300"
+            >
+              <div className="w-16 h-16 max-md:w-12 max-md:h-12 mx-auto mb-6 max-md:mb-4 bg-prism-blue/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <Phone className="w-8 h-8 max-md:w-6 max-md:h-6 text-prism-blue" />
+              </div>
+              <h3 className="text-2xl max-md:text-xl font-bold mb-3 max-md:mb-2">{CONTACT_INFO.cta.partnership.title}</h3>
+              <p className="text-sm text-muted-foreground mb-4 max-md:mb-3">
+                {CONTACT_INFO.cta.partnership.description}
+              </p>
+              <div className="flex items-center justify-center gap-2 text-prism-blue font-semibold text-sm">
+                <span>상담 신청</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </a>
+
+            <a
+              href={`mailto:${CONTACT_INFO.email}?subject=자료 요청`}
+              className="group relative p-8 max-md:p-6 bg-card border-2 border-prism-violet/30 rounded-2xl hover:border-prism-violet hover:shadow-lg hover:shadow-prism-violet/20 transition-all duration-300"
+            >
+              <div className="w-16 h-16 max-md:w-12 max-md:h-12 mx-auto mb-6 max-md:mb-4 bg-prism-violet/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <FileText className="w-8 h-8 max-md:w-6 max-md:h-6 text-prism-violet" />
+              </div>
+              <h3 className="text-2xl max-md:text-xl font-bold mb-3 max-md:mb-2">{CONTACT_INFO.cta.materials.title}</h3>
+              <p className="text-sm text-muted-foreground mb-4 max-md:mb-3">
+                {CONTACT_INFO.cta.materials.description}
+              </p>
+              <div className="flex items-center justify-center gap-2 text-prism-violet font-semibold text-sm">
+                <span>자료 받기</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </a>
+          </div>
+
+          <div className="p-6 max-md:p-4 bg-card/50 border border-border rounded-xl">
+            <div className="flex flex-col max-md:flex-col items-center justify-center gap-6 max-md:gap-4">
+              <div className="flex items-center gap-3">
+                <Mail className="w-5 h-5 text-muted-foreground" />
+                <a href={`mailto:${CONTACT_INFO.email}`} className="text-foreground hover:text-prism-orange transition-colors font-mono">
+                  {CONTACT_INFO.email}
+                </a>
+              </div>
+              <div className="flex items-center gap-3">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" className="text-muted-foreground">
+                  <path d="M10 2C6.13 2 3 5.13 3 9C3 13.17 10 18 10 18C10 18 17 13.17 17 9C17 5.13 13.87 2 10 2ZM10 11C8.9 11 8 10.1 8 9C8 7.9 8.9 7 10 7C11.1 7 12 7.9 12 9C12 10.1 11.1 11 10 11Z" fill="currentColor" />
+                </svg>
+                <span className="text-muted-foreground">
+                  {CONTACT_INFO.location}
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 테스트 체험 섹션 */}
+      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 border-t border-border">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16 max-md:mb-8">
+            <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
               지금 바로
               <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-blue to-prism-violet">
                 체험해보세요
               </span>
             </h2>
-            <p className="text-xl text-muted-foreground">
+            <p className="text-xl max-md:text-base text-muted-foreground">
               LMPD의 감정 분석 기술을 직접 경험해보세요
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-2 max-md:grid-cols-1 gap-8 max-md:gap-6">
             {/* Test 1: 나의 바다를 찾아서 */}
             <Link
               href="https://perma.lamdampd.com"
