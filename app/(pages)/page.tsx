@@ -606,10 +606,10 @@ export default function Home() {
       <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-card/30 border-y border-border">
         <div className="mb-16 max-md:mb-8 text-center">
           <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
-            감정이 스며드는
+            람다엠피디가 제시하는
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-green to-prism-blue">
-              시스템
+              미래
             </span>
           </h2>
           <p className="text-xl max-md:text-base text-muted-foreground">
