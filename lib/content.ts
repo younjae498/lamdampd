@@ -87,8 +87,8 @@ export const MARKET_DATA = {
     mentalHealth: "$12.4B",
   },
   korea: {
-    wellness: "93.7억 달러",
-    mentalHealth: "5.5억 달러",
+    wellness: "5.5억 달러",
+    mentalHealth: "12조 원",
   },
   growth: {
     cagr: "21.9%",

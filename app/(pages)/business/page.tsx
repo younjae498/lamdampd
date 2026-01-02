@@ -39,25 +39,25 @@ export default function BusinessPage() {
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div className="p-8 border border-border rounded-2xl bg-card hover:border-prism-orange transition-colors">
-                        <div className="text-6xl font-bold mb-2">$9.01<span className="text-2xl text-muted-foreground">B</span></div>
+                        <div className="text-6xl font-bold mb-2">$556<span className="text-2xl text-muted-foreground">M</span></div>
                         <div className="h-1 w-full bg-muted rounded mb-4 overflow-hidden">
                             <div className="h-full bg-prism-orange w-[80%]"></div>
                         </div>
-                        <p className="text-sm text-muted-foreground">2030년 예상 글로벌 시장 규모</p>
+                        <p className="text-sm text-muted-foreground">국내 디지털 멘탈케어 시장 (2024)</p>
                     </div>
                     <div className="p-8 border border-border rounded-2xl bg-card hover:border-green-500 transition-colors">
-                        <div className="text-6xl font-bold mb-2">21.9<span className="text-2xl text-muted-foreground">%</span></div>
+                        <div className="text-6xl font-bold mb-2">12<span className="text-2xl text-muted-foreground">조원</span></div>
                         <div className="h-1 w-full bg-muted rounded mb-4 overflow-hidden">
                             <div className="h-full bg-green-500 w-[60%]"></div>
                         </div>
-                        <p className="text-sm text-muted-foreground">연평균 성장률 (CAGR)</p>
+                        <p className="text-sm text-muted-foreground">국내 정신건강 전체 시장 (Total TAM)</p>
                     </div>
                     <div className="p-8 border border-border rounded-2xl bg-card hover:border-blue-500 transition-colors">
-                        <div className="text-6xl font-bold mb-2">30.5<span className="text-2xl text-muted-foreground">%</span></div>
+                        <div className="text-6xl font-bold mb-2">21.9<span className="text-2xl text-muted-foreground">%</span></div>
                         <div className="h-1 w-full bg-muted rounded mb-4 overflow-hidden">
                             <div className="h-full bg-blue-500 w-[30%]"></div>
                         </div>
-                        <p className="text-sm text-muted-foreground">APAC 시장 비중</p>
+                        <p className="text-sm text-muted-foreground">연평균 성장률 (CAGR)</p>
                     </div>
                 </div>
 
