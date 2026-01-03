@@ -137,5 +137,5 @@ export const CONTACT_INFO = {
 export const SEO_DEFAULTS = {
   title: "LambdaMPD | 차세대 감정 분석 AI 솔루션",
   description: "LambdaMPD는 독자적인 6DL(6-Directory Layer) 엔진 기반의 감정 분석 AI 솔루션을 제공합니다. 행동지향, 인지성능, 심리상태를 정밀하게 분석하여 멘탈케어의 새로운 기준을 제시합니다.",
-  keywords: ["감정분석 AI", "Emotion AI", "멘탈케어", "Mental Health", "6DL 엔진", "Vision Learning", "디지털 헬스케어", "LambdaMPD", "심리 분석", "B2B 솔루션"],
+  keywords: ["감정분석 AI", "Emotion AI", "멘탈케어", "Mental Health", "6DL 엔진", "Vision Learning", "디지털 헬스케어", "LambdaMPD", "심리 분석", "B2B 솔루션", "람다엠피디"],
 };
