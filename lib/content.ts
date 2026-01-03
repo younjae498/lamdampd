@@ -1,7 +1,7 @@
 export const COMPANY_INFO = {
-  name: "LAMDAMPD", // Placeholder, will update if real name found
+  name: "LambdaMPD",
   tagline: "우리는 감정을 이해하는 AI를 만듭니다",
-  description: "감정 벡터를 이미지화해 멀티모달 분석 모델로 해석하고 추적하는 감정 분석 AI 모듈 기업",
+  description: "LambdaMPD는 감정 분석 AI 솔루션 전문 기업입니다. 독자적인 6DL(6-Directory Layer) 엔진을 통해 비정형 감정 데이터를 행동, 인지, 심리의 다차원 벡터로 변환하고, Vision Learning 기술로 실시간 심리 상태를 정밀하게 분석합니다.",
   email: "johan.yu@lamdampd.com",
   location: "Seoul, Republic of Korea",
 };
@@ -135,7 +135,7 @@ export const CONTACT_INFO = {
 };
 
 export const SEO_DEFAULTS = {
-  title: "감정 분석 AI 모듈 기업 | Emotion AI",
-  description: "6차원 감정 벡터를 이미지화해 감정을 이해하고 추적하는 AI 모듈. B2C, B2B, B2G를 아우르는 정신건강 솔루션.",
-  keywords: ["감정 AI", "Emotion AI", "감정 분석", "AI 모듈", "멘탈케어", "정신건강", "B2B 솔루션"],
+  title: "LambdaMPD | 차세대 감정 분석 AI 솔루션",
+  description: "LambdaMPD는 독자적인 6DL(6-Directory Layer) 엔진 기반의 감정 분석 AI 솔루션을 제공합니다. 행동지향, 인지성능, 심리상태를 정밀하게 분석하여 멘탈케어의 새로운 기준을 제시합니다.",
+  keywords: ["감정분석 AI", "Emotion AI", "멘탈케어", "Mental Health", "6DL 엔진", "Vision Learning", "디지털 헬스케어", "LambdaMPD", "심리 분석", "B2B 솔루션"],
 };

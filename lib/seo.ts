@@ -5,7 +5,7 @@ export function constructMetadata({
   title = SEO_DEFAULTS.title,
   description = SEO_DEFAULTS.description,
   image = "/images/prism-main.png",
-  icons = "/favicon.ico",
+  icons = "/images/new-logo-v2.jpg",
   noIndex = false,
 }: {
   title?: string
@@ -38,13 +38,13 @@ export function constructMetadata({
     },
     robots: noIndex
       ? {
-          index: false,
-          follow: false,
-        }
+        index: false,
+        follow: false,
+      }
       : {
-          index: true,
-          follow: true,
-        },
+        index: true,
+        follow: true,
+      },
     icons,
     metadataBase: new URL("https://example.com"), // TODO: Update with actual domain
   }
