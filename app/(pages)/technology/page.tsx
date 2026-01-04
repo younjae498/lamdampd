@@ -77,7 +77,7 @@ export default function TechnologyPage() {
                </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-6">
                <div className="bg-card border border-border p-8 rounded-xl hover:border-prism-orange transition-colors group">
                   <Activity className="text-prism-orange mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
                   <h4 className="text-2xl font-bold mb-3">Behavioral Orientation</h4>
@@ -131,7 +131,7 @@ export default function TechnologyPage() {
                </div>
             </div>
 
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
                <div className="p-6 bg-card border border-border rounded-xl">
                   <EyePictogram size={48} className="mb-4 text-prism-blue" />
                   <h4 className="font-bold mb-2">Visual Input Signal</h4>

@@ -59,7 +59,7 @@ export default function UseCasesPage() {
                   </div>
                </div>
 
-               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+               <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
                   <div className="bg-card border border-border rounded-2xl p-8 hover:border-red-500 transition-colors group">
                      <div className="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-red-500/20 transition-colors">
                         <AlertPictogram size={36} className="text-red-500" />
@@ -134,7 +134,7 @@ export default function UseCasesPage() {
                </div>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
                <div className="border border-border rounded-2xl p-8 bg-card hover:border-yellow-500 transition-colors">
                   <SunRisePictogram size={48} className="mb-6 text-yellow-500" />
                   <h3 className="text-2xl font-bold mb-4">침묵의 환영</h3>
@@ -193,7 +193,7 @@ export default function UseCasesPage() {
                </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
                <div className="border border-border rounded-2xl p-8 bg-card hover:border-red-500 transition-colors">
                   <GhostPictogram size={48} className="mb-6 text-red-500" />
                   <h3 className="text-2xl font-bold mb-4">적응형 호러</h3>

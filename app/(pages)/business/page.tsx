@@ -37,7 +37,7 @@ export default function BusinessPage() {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
                     <div className="p-8 border border-border rounded-2xl bg-card hover:border-prism-orange transition-colors">
                         <div className="text-6xl font-bold mb-2">$556<span className="text-2xl text-muted-foreground">M</span></div>
                         <div className="h-1 w-full bg-muted rounded mb-4 overflow-hidden">
@@ -75,7 +75,7 @@ export default function BusinessPage() {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
                     {/* B2C */}
                     <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-prism-orange/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-prism-orange/20 transition-colors">
