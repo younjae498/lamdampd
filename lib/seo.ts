@@ -46,6 +46,6 @@ export function constructMetadata({
         follow: true,
       },
     icons,
-    metadataBase: new URL("https://example.com"), // TODO: Update with actual domain
+    metadataBase: new URL("https://www.lamdampd.com"), // Updated with actual domain
   }
 }
