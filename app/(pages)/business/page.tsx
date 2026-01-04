@@ -8,12 +8,12 @@ export default function BusinessPage() {
         <div className="min-h-screen bg-background text-foreground selection:bg-prism-orange/30 font-sans overflow-x-hidden pt-24">
 
             {/* HERO */}
-            <section className="px-6 md:px-12 lg:px-24 mb-32 min-h-[70vh] flex items-center">
+            <section className="px-6 md:px-12 lg:px-24 mb-32 max-md:mb-8 min-h-[70vh] flex items-center">
                 <div className="max-w-5xl">
                     <span className="text-prism-orange font-mono text-sm tracking-widest uppercase mb-6 block">
                         Business Model
                     </span>
-                    <h1 className="text-7xl md:text-9xl font-black leading-[0.9] mb-12" style={{ letterSpacing: '0' }}>
+                    <h1 className="text-7xl md:text-9xl font-black leading-[0.9] mb-12 max-md:mb-4 max-md:text-4xl" style={{ letterSpacing: '0' }}>
                         확장 가능한
                         <br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
@@ -29,31 +29,31 @@ export default function BusinessPage() {
             </section>
 
             {/* 시장 기회 */}
-            <section className="px-6 md:px-12 lg:px-24 mb-32 py-24 bg-card/50 border-y border-border">
+            <section className="px-6 md:px-12 lg:px-24 mb-32 max-md:mb-8 max-md:py-8 bg-card/50 border-y border-border">
                 <div className="mb-16">
-                    <h2 className="text-6xl font-bold mb-6">시장 기회</h2>
+                    <h2 className="text-6xl font-bold mb-6 max-md:text-2xl">시장 기회</h2>
                     <p className="text-xl text-muted-foreground max-w-3xl">
                         Emotion AI 시장은 연평균 21.9% 성장하는 고성장 산업입니다.
                     </p>
                 </div>
 
-                <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
-                    <div className="p-8 border border-border rounded-2xl bg-card hover:border-prism-orange transition-colors">
-                        <div className="text-6xl font-bold mb-2">$556<span className="text-2xl text-muted-foreground">M</span></div>
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8 max-md:gap-2">
+                    <div className="p-8 border border-border rounded-2xl bg-card hover:border-prism-orange transition-colors max-md:p-3">
+                        <div className="text-6xl font-bold mb-2 max-md:text-2xl">$556<span className="text-2xl text-muted-foreground">M</span></div>
                         <div className="h-1 w-full bg-muted rounded mb-4 overflow-hidden">
                             <div className="h-full bg-prism-orange w-[80%]"></div>
                         </div>
                         <p className="text-sm text-muted-foreground">국내 디지털 멘탈케어 시장 (2024)</p>
                     </div>
                     <div className="p-8 border border-border rounded-2xl bg-card hover:border-green-500 transition-colors">
-                        <div className="text-6xl font-bold mb-2">12<span className="text-2xl text-muted-foreground">조원</span></div>
+                        <div className="text-6xl font-bold mb-2 max-md:text-2xl">12<span className="text-2xl text-muted-foreground">조원</span></div>
                         <div className="h-1 w-full bg-muted rounded mb-4 overflow-hidden">
                             <div className="h-full bg-green-500 w-[60%]"></div>
                         </div>
                         <p className="text-sm text-muted-foreground">국내 정신건강 전체 시장 (Total TAM)</p>
                     </div>
                     <div className="p-8 border border-border rounded-2xl bg-card hover:border-blue-500 transition-colors">
-                        <div className="text-6xl font-bold mb-2">21.9<span className="text-2xl text-muted-foreground">%</span></div>
+                        <div className="text-6xl font-bold mb-2 max-md:text-2xl">21.9<span className="text-2xl text-muted-foreground">%</span></div>
                         <div className="h-1 w-full bg-muted rounded mb-4 overflow-hidden">
                             <div className="h-full bg-blue-500 w-[30%]"></div>
                         </div>
@@ -67,9 +67,9 @@ export default function BusinessPage() {
             </section>
 
             {/* 수익 모델 */}
-            <section className="px-6 md:px-12 lg:px-24 mb-32">
+            <section className="px-6 md:px-12 lg:px-24 mb-32 max-md:mb-8">
                 <div className="max-w-4xl mx-auto text-center mb-16">
-                    <h2 className="text-6xl font-bold mb-6">수익 모델</h2>
+                    <h2 className="text-6xl font-bold mb-6 max-md:text-2xl">수익 모델</h2>
                     <p className="text-lg text-muted-foreground">
                         4가지 핵심 수익원을 통한 안정적 성장 구조
                     </p>
@@ -77,7 +77,7 @@ export default function BusinessPage() {
 
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
                     {/* B2C */}
-                    <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
+                    <div className="bg-card border border-border p-8 max-md:p-3 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-prism-orange/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-prism-orange/20 transition-colors">
                             <UsersPictogram className="text-prism-orange" size={32} />
                         </div>
@@ -93,7 +93,7 @@ export default function BusinessPage() {
                     </div>
 
                     {/* B2B */}
-                    <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
+                    <div className="bg-card border border-border p-8 max-md:p-3 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-blue-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-blue-500/20 transition-colors">
                             <HandshakePictogram className="text-blue-500" size={32} />
                         </div>
@@ -109,7 +109,7 @@ export default function BusinessPage() {
                     </div>
 
                     {/* B2G */}
-                    <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
+                    <div className="bg-card border border-border p-8 max-md:p-3 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-green-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-green-500/20 transition-colors">
                             <ScalePictogram className="text-green-500" size={32} />
                         </div>
@@ -125,7 +125,7 @@ export default function BusinessPage() {
                     </div>
 
                     {/* 전문가 매칭 */}
-                    <div className="bg-card border border-border p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
+                    <div className="bg-card border border-border p-8 max-md:p-3 rounded-2xl hover:-translate-y-2 transition-transform duration-300 group">
                         <div className="w-16 h-16 bg-purple-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-purple-500/20 transition-colors">
                             <CoinsPictogram className="text-purple-500" size={32} />
                         </div>
@@ -143,7 +143,7 @@ export default function BusinessPage() {
             </section>
 
             {/* 재무 효율성 */}
-            <section className="px-6 md:px-12 lg:px-24 mb-32 py-24 bg-card/50 border-y border-border">
+            <section className="px-6 md:px-12 lg:px-24 mb-32 max-md:mb-8 max-md:py-8 bg-card/50 border-y border-border">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                     <div>
                         <h2 className="text-5xl font-bold mb-6">압도적인 비용 효율성</h2>

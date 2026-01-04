@@ -29,13 +29,13 @@ export default function TechnologyPage() {
       <div className="min-h-screen bg-background text-foreground selection:bg-prism-orange/30 font-sans overflow-x-hidden pt-24">
 
          {/* HERO - Neural Prism */}
-         <section className="px-6 md:px-12 lg:px-24 mb-32 min-h-[80vh] flex items-center">
+         <section className="px-6 md:px-12 lg:px-24 mb-32 max-md:mb-8 min-h-[80vh] flex items-center">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center w-full">
                <div>
                   <span className="text-prism-orange font-mono text-sm tracking-widest uppercase mb-6 block">
                      Core Technology
                   </span>
-                  <h1 className="text-7xl md:text-9xl font-black tracking-tighter leading-[0.85] mb-12">
+                  <h1 className="text-7xl md:text-9xl font-black tracking-tighter leading-[0.85] mb-12 max-md:mb-4 max-md:text-4xl">
                      NEURAL
                      <br />
                      <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-violet">
@@ -67,9 +67,9 @@ export default function TechnologyPage() {
          </section>
 
          {/* 6DL - 핵심 기술 */}
-         <section className="py-24 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
+         <section className="max-md:py-8 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
             <div className="mb-16">
-               <h2 className="text-6xl font-bold mb-6">6DL (6-Directory Layer) 연산</h2>
+               <h2 className="text-6xl font-bold mb-6 max-md:text-2xl">6DL (6-Directory Layer) 연산</h2>
                <p className="text-xl text-muted-foreground max-w-3xl">
                   단순한 감정 분류를 넘어, <strong>행동지향(Behavioral)</strong>, <strong>인지성능(Cognitive)</strong>, <strong>심리상태(Psychology)</strong>를
                   <br />
@@ -78,7 +78,7 @@ export default function TechnologyPage() {
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-6">
-               <div className="bg-card border border-border p-8 rounded-xl hover:border-prism-orange transition-colors group">
+               <div className="bg-card border border-border p-8 max-md:p-3 rounded-xl hover:border-prism-orange transition-colors group">
                   <Activity className="text-prism-orange mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
                   <h4 className="text-2xl font-bold mb-3">Behavioral Orientation</h4>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-2">행동 지향성 및 충동 조절</p>
@@ -89,7 +89,7 @@ export default function TechnologyPage() {
                   </ul>
                </div>
 
-               <div className="bg-card border border-border p-8 rounded-xl hover:border-blue-500 transition-colors group">
+               <div className="bg-card border border-border p-8 max-md:p-3 rounded-xl hover:border-blue-500 transition-colors group">
                   <Cpu className="text-blue-500 mb-6 group-hover:scale-110 transition-transform" size={48} />
                   <h4 className="text-2xl font-bold mb-3">Cognitive Performance</h4>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-2">인지 처리 및 판단 능력</p>
@@ -100,7 +100,7 @@ export default function TechnologyPage() {
                   </ul>
                </div>
 
-               <div className="bg-card border border-border p-8 rounded-xl hover:border-green-500 transition-colors group">
+               <div className="bg-card border border-border p-8 max-md:p-3 rounded-xl hover:border-green-500 transition-colors group">
                   <Layers className="text-green-500 mb-6 w-12 h-12 group-hover:scale-110 transition-transform" />
                   <h4 className="text-2xl font-bold mb-3">Psychological State</h4>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-2">심리 및 정서 상태 (PESMA)</p>
@@ -114,9 +114,9 @@ export default function TechnologyPage() {
          </section>
 
          {/* 멀티모달 입력 */}
-         <section className="py-24 px-6 md:px-12 lg:px-24">
+         <section className="max-md:py-8 px-6 md:px-12 lg:px-24">
             <div className="mb-16">
-               <h2 className="text-6xl font-bold mb-6">4-Channel 멀티모달 퓨전</h2>
+               <h2 className="text-6xl font-bold mb-6 max-md:text-2xl">4-Channel 멀티모달 퓨전</h2>
                <p className="text-xl text-muted-foreground mb-4">
                   4가지 <strong>입력 신호(Input Signal)</strong>를 동시 연산하여 불확실성을 최소화하는 퓨전 아키텍처
                </p>
@@ -132,7 +132,7 @@ export default function TechnologyPage() {
             </div>
 
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
-               <div className="p-6 bg-card border border-border rounded-xl">
+               <div className="p-6 max-md:p-3 bg-card border border-border rounded-xl">
                   <EyePictogram size={48} className="mb-4 text-prism-blue" />
                   <h4 className="font-bold mb-2">Visual Input Signal</h4>
                   <p className="text-sm text-muted-foreground mb-4 font-mono">Facial Action Coding System</p>
@@ -149,7 +149,7 @@ export default function TechnologyPage() {
                   </ul>
                </div>
 
-               <div className="p-6 bg-card border border-border rounded-xl">
+               <div className="p-6 max-md:p-3 bg-card border border-border rounded-xl">
                   <SoundPictogram size={48} className="mb-4 text-prism-orange" />
                   <h4 className="font-bold mb-2">Audio Input Signal</h4>
                   <p className="text-sm text-muted-foreground mb-4 font-mono">Prosodic Features</p>
@@ -166,7 +166,7 @@ export default function TechnologyPage() {
                   </ul>
                </div>
 
-               <div className="p-6 bg-card border border-border rounded-xl">
+               <div className="p-6 max-md:p-3 bg-card border border-border rounded-xl">
                   <MessagePictogram size={48} className="mb-4 text-prism-violet" />
                   <h4 className="font-bold mb-2">Text Input Signal</h4>
                   <p className="text-sm text-muted-foreground mb-4 font-mono">NLP & Sentiment Analysis</p>
@@ -183,7 +183,7 @@ export default function TechnologyPage() {
                   </ul>
                </div>
 
-               <div className="p-6 bg-card border border-border rounded-xl">
+               <div className="p-6 max-md:p-3 bg-card border border-border rounded-xl">
                   <HeartbeatPictogram size={48} className="mb-4 text-prism-green" />
                   <h4 className="font-bold mb-2">Bio Input Signal</h4>
                   <p className="text-sm text-muted-foreground mb-4 font-mono">Physiological Signals</p>
@@ -203,7 +203,7 @@ export default function TechnologyPage() {
          </section>
 
          {/* 감정 이미지화 - Vision Learning */}
-         <section className="py-24 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
+         <section className="max-md:py-8 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
                <div>
                   <h2 className="text-5xl font-bold mb-8">
@@ -260,7 +260,7 @@ export default function TechnologyPage() {
          </section>
 
          {/* 조기 경보 시스템 */}
-         <section className="py-24 px-6 md:px-12 lg:px-24">
+         <section className="max-md:py-8 px-6 md:px-12 lg:px-24">
             <div className="grid lg:grid-cols-2 gap-16">
                <div>
                   <h2 className="text-5xl font-bold mb-8">
@@ -274,11 +274,11 @@ export default function TechnologyPage() {
                   </p>
 
                   <div className="grid grid-cols-2 gap-6 mb-8">
-                     <div className="p-6 bg-card border border-border rounded-xl">
+                     <div className="p-6 max-md:p-3 bg-card border border-border rounded-xl">
                         <div className="text-4xl font-bold text-prism-orange mb-2">Target 94%</div>
                         <div className="text-xs text-muted-foreground">위험 감지 목표 정확도</div>
                      </div>
-                     <div className="p-6 bg-card border border-border rounded-xl">
+                     <div className="p-6 max-md:p-3 bg-card border border-border rounded-xl">
                         <div className="text-4xl font-bold text-prism-blue mb-2">Target 24h+</div>
                         <div className="text-xs text-muted-foreground">목표 선행 탐지 시간</div>
                      </div>

@@ -38,7 +38,7 @@ export default function Home() {
     <div className="min-h-screen bg-background text-foreground selection:bg-prism-orange/30 font-sans overflow-x-hidden">
 
       {/* HERO - 신뢰성 & 사업 명확성 - Always Dark for Consistency */}
-      <section className="relative min-h-screen flex items-center justify-center px-24 max-lg:px-12 max-md:px-6 overflow-hidden bg-slate-950 text-white">
+      <section className="relative min-h-screen flex items-center justify-center px-24 max-lg:px-12 max-md:px-3 overflow-hidden bg-slate-950 text-white">
         {/* Ambient Glow */}
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-1/4 left-1/4 w-[800px] h-[800px] max-md:w-[400px] max-md:h-[400px] bg-prism-blue/20 blur-[150px] rounded-full animate-blob" />
@@ -103,7 +103,7 @@ export default function Home() {
       </section>
 
       {/* 감정 스펙트럼 시각화 - Neural Prism Vision Learning */}
-      <section className="py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-background via-card/20 to-background">
+      <section className="py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 bg-gradient-to-b from-background via-card/20 to-background">
         <div className="max-w-7xl mx-auto">
           {/* Stats Grid - Mobile Optimized */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-8 mb-12 md:mb-16">
@@ -220,7 +220,7 @@ export default function Home() {
         </div>
 
         {/* PESMA 2D 스펙트럼 비교 */}
-        <div className="mb-12 max-md:mb-8">
+        <div className="mb-12 max-md:mb-4">
           <h3 className="text-3xl max-md:text-2xl font-bold mb-8 max-md:mb-4 text-center">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-violet to-prism-orange">
               개인별 감정 패턴의 시각적 차이
@@ -314,12 +314,12 @@ export default function Home() {
           </div>
         </div>
     </div>
-      </section>
+      </section >
 
     {/* 핵심 가치 제안 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-card/30 border-y border-border" >
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 bg-card/30 border-y border-border" >
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-6xl max-md:text-5xl font-bold mb-16 max-md:mb-8 text-center">
+        <h2 className="text-6xl max-md:text-3xl font-bold mb-16 max-md:mb-4 text-center">
           단순 분석을 넘어
           <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
@@ -359,16 +359,16 @@ export default function Home() {
           </div>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* 도덕적 비즈니스 모델 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-card/50 to-background border-y border-border" >
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 bg-gradient-to-b from-card/50 to-background border-y border-border" >
       <div className="max-w-5xl mx-auto">
-        <div className="text-center mb-16 max-md:mb-8">
+        <div className="text-center mb-16 max-md:mb-4">
           <span className="px-4 py-2 bg-prism-green/10 border border-prism-green/30 rounded-full text-prism-green text-sm font-bold uppercase tracking-wider inline-block mb-8 max-md:mb-4">
             Ethical Business Model
           </span>
-          <h2 className="text-6xl max-md:text-5xl font-bold mb-8 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+          <h2 className="text-6xl max-md:text-3xl font-bold mb-8 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
             우리는
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-green to-prism-blue">
@@ -437,12 +437,12 @@ export default function Home() {
           </p>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* 타겟 시장 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6" >
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3" >
       <div className="max-w-6xl mx-auto">
-        <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center">
+        <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-2 items-center">
           <div>
             <h2 className="text-5xl font-bold mb-8">
               비임상 구간의
@@ -499,12 +499,12 @@ export default function Home() {
           </div>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* 3단계 로드맵 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-card/30 border-y border-border" >
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 bg-card/30 border-y border-border" >
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-5xl max-md:text-4xl font-bold mb-16 max-md:mb-8 text-center">3단계 확장 전략</h2>
+        <h2 className="text-5xl max-md:text-4xl font-bold mb-16 max-md:mb-4 text-center">3단계 확장 전략</h2>
 
         <div className="grid grid-cols-3 max-md:grid-cols-1 gap-8 max-md:gap-6">
           <div className="relative">
@@ -553,11 +553,11 @@ export default function Home() {
           </div>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* 기술 시각화 섹션 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6" >
-      <div className="grid grid-cols-2 max-md:grid-cols-1 gap-16 max-md:gap-8 items-center">
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3" >
+      <div className="grid grid-cols-2 max-md:grid-cols-1 gap-16 max-md:gap-2 items-center">
         <div className="relative aspect-square rounded-2xl overflow-hidden border border-border bg-slate-950">
           <Image
             src="/images/tech-neural.png"
@@ -612,12 +612,12 @@ export default function Home() {
           </div>
         </div>
       </div>
-    </section>
+    </section >
 
     {/* Use Cases 비주얼 그리드 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-card/30 border-y border-border" >
-        <div className="mb-16 max-md:mb-8 text-center">
-          <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 bg-card/30 border-y border-border" >
+        <div className="mb-16 max-md:mb-4 text-center">
+          <h2 className="text-6xl max-md:text-3xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
             LambdaMPD가 제시하는
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-green to-prism-blue">
@@ -705,11 +705,11 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section >
 
     {/* Impact 비주얼 섹션 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6" >
-      <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-8 items-center">
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3" >
+      <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-16 max-md:gap-2 items-center">
         <div>
           <h2 className="text-5xl font-bold mb-8" style={{ letterSpacing: '-0.02em' }}>
             안전하고 건강한
@@ -771,27 +771,27 @@ export default function Home() {
           </div>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* 미래 시장 가치 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-background to-card/30" >
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 bg-gradient-to-b from-background to-card/30" >
       <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-16 max-md:mb-8">
-          <h2 className="text-6xl max-md:text-5xl font-bold mb-8 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+        <div className="text-center mb-16 max-md:mb-4">
+          <h2 className="text-6xl max-md:text-3xl font-bold mb-8 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
             미래 시장,
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
               우리가 선도합니다
             </span>
           </h2>
-          <p className="text-2xl max-md:text-xl text-muted-foreground font-light leading-relaxed mb-12 max-md:mb-8 max-w-4xl mx-auto">
+          <p className="text-2xl max-md:text-xl text-muted-foreground font-light leading-relaxed mb-12 max-md:mb-4 max-w-4xl mx-auto">
             Emotion AI 시장은 2030년까지 <span className="text-foreground font-bold">{MARKET_DATA.global.emotionAI}</span> 규모로 성장하며,
             <br />
             연평균 <span className="text-foreground font-bold">{MARKET_DATA.growth.cagr}</span>의 폭발적인 성장세를 보이고 있습니다.
           </p>
         </div>
 
-        <div className="grid grid-cols-2 max-md:grid-cols-1 gap-8 max-md:gap-6 mb-12 max-md:mb-8">
+        <div className="grid grid-cols-2 max-md:grid-cols-1 gap-8 max-md:gap-6 mb-12 max-md:mb-4">
           <div className="p-8 max-md:p-6 bg-card border-2 border-prism-orange/30 rounded-2xl">
             <div className="text-sm text-prism-orange font-bold uppercase tracking-wider mb-4">Global Market</div>
             <div className="text-5xl max-md:text-4xl font-black mb-2">{MARKET_DATA.global.emotionAI}</div>
@@ -830,16 +830,16 @@ export default function Home() {
           </p>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* 경쟁우위 분석 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 border-y border-border" >
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 border-y border-border" >
       <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-16 max-md:mb-8">
+        <div className="text-center mb-16 max-md:mb-4">
           <span className="px-4 py-2 bg-prism-blue/10 border border-prism-blue/30 rounded-full text-prism-blue text-sm font-bold uppercase tracking-wider inline-block mb-8 max-md:mb-4">
             Competitive Advantage
           </span>
-          <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+          <h2 className="text-6xl max-md:text-3xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
             압도적인
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-blue to-prism-violet">
@@ -890,25 +890,25 @@ export default function Home() {
           </p>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* 연락처 및 CTA */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 bg-gradient-to-b from-card/30 to-background" >
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 bg-gradient-to-b from-card/30 to-background" >
       <div className="max-w-5xl mx-auto text-center">
-        <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+        <h2 className="text-6xl max-md:text-3xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
           함께 성장할
           <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-orange to-prism-red">
             파트너를 찾습니다
           </span>
         </h2>
-        <p className="text-xl max-md:text-lg text-muted-foreground mb-12 max-md:mb-8 max-w-3xl mx-auto leading-relaxed">
+        <p className="text-xl max-md:text-lg text-muted-foreground mb-12 max-md:mb-4 max-w-3xl mx-auto leading-relaxed">
           감정 AI의 미래를 함께 만들어갈 파트너사, 투자자, 연구기관을 찾고 있습니다.
           <br />
           SDK/API 통합부터 기술 협력까지, 다양한 형태의 협업이 가능합니다.
         </p>
 
-        <div className="grid grid-cols-3 max-md:grid-cols-1 gap-6 max-md:gap-4 mb-16 max-md:mb-8">
+        <div className="grid grid-cols-3 max-md:grid-cols-1 gap-6 max-md:gap-4 mb-16 max-md:mb-4">
           <a
             href={`mailto:${CONTACT_INFO.email}?subject=비즈니스 문의`}
             className="group relative p-8 max-md:p-6 bg-card border-2 border-prism-orange/30 rounded-2xl hover:border-prism-orange hover:shadow-lg hover:shadow-prism-orange/20 transition-all duration-300"
@@ -980,13 +980,13 @@ export default function Home() {
           </div>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* 테스트 체험 섹션 */ }
-    <section className = "py-32 max-md:py-16 px-24 max-lg:px-12 max-md:px-6 border-t border-border" >
+    < section className = "py-32 max-md:py-8 px-24 max-lg:px-12 max-md:px-3 border-t border-border" >
       <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-16 max-md:mb-8">
-          <h2 className="text-6xl max-md:text-5xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
+        <div className="text-center mb-16 max-md:mb-4">
+          <h2 className="text-6xl max-md:text-3xl font-bold mb-6 max-md:mb-4" style={{ letterSpacing: '-0.02em' }}>
             지금 바로
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-blue to-prism-violet">
@@ -1078,16 +1078,16 @@ export default function Home() {
           </Link>
         </div>
       </div>
-      </section>
+      </section >
 
     {/* FOOTER */ }
-    <footer className = "py-20 border-t border-border bg-card/30 text-center" >
+    < footer className = "py-20 border-t border-border bg-card/30 text-center" >
         <div className="mb-8 relative w-12 h-12 mx-auto opacity-50">
           <Image src="/images/logo-glass.jpg" alt="LMPD" fill className="object-contain" />
         </div>
         <p className="text-muted-foreground text-sm mb-2">LMPD Labs. Seoul, Republic of Korea.</p>
         <p className="text-muted-foreground/60 text-xs">© 2025 All Rights Reserved.</p>
-    </footer>
-    </div>
+    </footer >
+    </div >
   );
 }

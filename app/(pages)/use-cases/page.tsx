@@ -7,12 +7,12 @@ export default function UseCasesPage() {
       <div className="min-h-screen bg-background text-foreground selection:bg-prism-orange/30 font-sans overflow-x-hidden pt-24">
 
          {/* HERO */}
-         <section className="px-6 md:px-12 lg:px-24 mb-32 min-h-[70vh] flex items-center">
+         <section className="px-6 md:px-12 lg:px-24 mb-32 max-md:mb-8 min-h-[70vh] flex items-center">
             <div className="max-w-5xl">
                <span className="text-prism-orange font-mono text-sm tracking-widest uppercase mb-6 block">
                   Future Vision
                </span>
-               <h1 className="text-6xl md:text-8xl font-black leading-[0.95] mb-16" style={{ letterSpacing: '-0.015em' }}>
+               <h1 className="text-6xl md:text-8xl font-black leading-[0.95] mb-16 max-md:mb-4 max-md:text-4xl" style={{ letterSpacing: '-0.015em' }}>
                   LAMDAMPD와
                   <br />
                   함께하는
@@ -30,7 +30,7 @@ export default function UseCasesPage() {
          </section>
 
          {/* VERTICAL 1: ADAPTIVE MOBILITY */}
-         <section className="mb-32 py-24 bg-card/30 border-y border-border">
+         <section className="max-md:mb-8 max-md:py-8 bg-card/30 border-y border-border">
             <div className="px-6 md:px-12 lg:px-24">
                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
                   <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-border">
@@ -51,7 +51,7 @@ export default function UseCasesPage() {
                   <div>
                      <div className="flex items-center gap-6 mb-8">
                         <Car size={64} className="text-foreground" />
-                        <h2 className="text-6xl font-bold" style={{ letterSpacing: '-0.02em' }}>적응형 모빌리티</h2>
+                        <h2 className="text-6xl font-bold max-md:text-2xl" style={{ letterSpacing: '-0.02em' }}>적응형 모빌리티</h2>
                      </div>
                      <p className="text-xl text-muted-foreground mb-8">
                         도로 위에서 당신을 가장 잘 이해하는 움직이는 성소(Sanctuary)
@@ -59,8 +59,8 @@ export default function UseCasesPage() {
                   </div>
                </div>
 
-               <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
-                  <div className="bg-card border border-border rounded-2xl p-8 hover:border-red-500 transition-colors group">
+               <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8 max-md:gap-2">
+                  <div className="bg-card border border-border rounded-2xl p-8 hover:border-red-500 transition-colors group max-md:p-3">
                      <div className="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-red-500/20 transition-colors">
                         <AlertPictogram size={36} className="text-red-500" />
                      </div>
@@ -74,7 +74,7 @@ export default function UseCasesPage() {
                      </div>
                   </div>
 
-                  <div className="bg-card border border-border rounded-2xl p-8 hover:border-blue-500 transition-colors group">
+                  <div className="bg-card border border-border rounded-2xl p-8 hover:border-blue-500 transition-colors group max-md:p-3">
                      <div className="w-16 h-16 bg-blue-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-blue-500/20 transition-colors">
                         <MoonStarsPictogram size={36} className="text-blue-500" />
                      </div>
@@ -88,7 +88,7 @@ export default function UseCasesPage() {
                      </div>
                   </div>
 
-                  <div className="bg-card border border-border rounded-2xl p-8 hover:border-purple-500 transition-colors group">
+                  <div className="bg-card border border-border rounded-2xl p-8 hover:border-purple-500 transition-colors group max-md:p-3">
                      <div className="w-16 h-16 bg-purple-500/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-purple-500/20 transition-colors">
                         <MusicNotePictogram size={36} className="text-purple-500" />
                      </div>
@@ -111,7 +111,7 @@ export default function UseCasesPage() {
                <div>
                   <div className="flex items-center gap-6 mb-8">
                      <Home size={64} className="text-foreground" />
-                     <h2 className="text-6xl font-bold" style={{ letterSpacing: '-0.02em' }}>앰비언트 홈</h2>
+                     <h2 className="text-6xl font-bold max-md:text-2xl" style={{ letterSpacing: '-0.02em' }}>앰비언트 홈</h2>
                   </div>
                   <p className="text-xl text-muted-foreground mb-8">
                      명령어 없이 공기처럼 스며드는 케어
@@ -134,8 +134,8 @@ export default function UseCasesPage() {
                </div>
             </div>
 
-            <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
-               <div className="border border-border rounded-2xl p-8 bg-card hover:border-yellow-500 transition-colors">
+            <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8 max-md:gap-2">
+               <div className="border border-border rounded-2xl p-8 bg-card hover:border-yellow-500 transition-colors max-md:p-3">
                   <SunRisePictogram size={48} className="mb-6 text-yellow-500" />
                   <h3 className="text-2xl font-bold mb-4">침묵의 환영</h3>
                   <p className="text-muted-foreground leading-relaxed text-sm">
@@ -144,7 +144,7 @@ export default function UseCasesPage() {
                   </p>
                </div>
 
-               <div className="border border-border rounded-2xl p-8 bg-card hover:border-green-500 transition-colors">
+               <div className="border border-border rounded-2xl p-8 bg-card hover:border-green-500 transition-colors max-md:p-3">
                   <UsersPictogram size={48} className="mb-6 text-green-500" />
                   <h3 className="text-2xl font-bold mb-4">가족 조화</h3>
                   <p className="text-muted-foreground leading-relaxed text-sm">
@@ -153,7 +153,7 @@ export default function UseCasesPage() {
                   </p>
                </div>
 
-               <div className="border border-border rounded-2xl p-8 bg-card hover:border-purple-500 transition-colors">
+               <div className="border border-border rounded-2xl p-8 bg-card hover:border-purple-500 transition-colors max-md:p-3">
                   <MoonStarsPictogram size={48} className="mb-6 text-purple-500" />
                   <h3 className="text-2xl font-bold mb-4">깊은 수면 케어</h3>
                   <p className="text-muted-foreground leading-relaxed text-sm">
@@ -185,7 +185,7 @@ export default function UseCasesPage() {
                <div>
                   <div className="flex items-center gap-6 mb-8">
                      <Gamepad size={64} className="text-foreground" />
-                     <h2 className="text-6xl font-bold" style={{ letterSpacing: '-0.02em' }}>반응형 스토리텔링</h2>
+                     <h2 className="text-6xl font-bold max-md:text-2xl" style={{ letterSpacing: '-0.02em' }}>반응형 스토리텔링</h2>
                   </div>
                   <p className="text-xl text-muted-foreground mb-8">
                      당신의 심장박동이 곧 스토리의 전개가 됩니다
@@ -193,8 +193,8 @@ export default function UseCasesPage() {
                </div>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
-               <div className="border border-border rounded-2xl p-8 bg-card hover:border-red-500 transition-colors">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8 max-md:gap-2">
+               <div className="border border-border rounded-2xl p-8 bg-card hover:border-red-500 transition-colors max-md:p-3">
                   <GhostPictogram size={48} className="mb-6 text-red-500" />
                   <h3 className="text-2xl font-bold mb-4">적응형 호러</h3>
                   <p className="text-muted-foreground text-sm">
@@ -202,7 +202,7 @@ export default function UseCasesPage() {
                   </p>
                </div>
 
-               <div className="border border-border rounded-2xl p-8 bg-card hover:border-pink-500 transition-colors">
+               <div className="border border-border rounded-2xl p-8 bg-card hover:border-pink-500 transition-colors max-md:p-3">
                   <ClapperboardPictogram size={48} className="mb-6 text-pink-500" />
                   <h3 className="text-2xl font-bold mb-4">인터랙티브 시네마</h3>
                   <p className="text-muted-foreground text-sm">
@@ -210,7 +210,7 @@ export default function UseCasesPage() {
                   </p>
                </div>
 
-               <div className="border border-border rounded-2xl p-8 bg-card hover:border-blue-500 transition-colors">
+               <div className="border border-border rounded-2xl p-8 bg-card hover:border-blue-500 transition-colors max-md:p-3">
                   <BookOpenPictogram size={48} className="mb-6 text-blue-500" />
                   <h3 className="text-2xl font-bold mb-4">공감형 튜터</h3>
                   <p className="text-muted-foreground text-sm">
