@@ -67,7 +67,7 @@ export default function TechnologyPage() {
          </section>
 
          {/* 6DL - 핵심 기술 */}
-         <section className="max-md:py-8 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
+         <section className="py-24 max-md:py-8 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
             <div className="mb-16">
                <h2 className="text-6xl font-bold mb-6 max-md:text-2xl">6DL (6-Directory Layer) 연산</h2>
                <p className="text-xl text-muted-foreground max-w-3xl">
@@ -203,7 +203,7 @@ export default function TechnologyPage() {
          </section>
 
          {/* 감정 이미지화 - Vision Learning */}
-         <section className="max-md:py-8 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
+         <section className="py-24 max-md:py-8 px-6 md:px-12 lg:px-24 bg-card/50 border-y border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
                <div>
                   <h2 className="text-5xl font-bold mb-8">
