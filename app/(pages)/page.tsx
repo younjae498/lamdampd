@@ -340,7 +340,7 @@ export default function Home() {
 
             <div className="group relative bg-card border border-border rounded-xl overflow-hidden hover:border-prism-violet transition-colors">
               <div className="h-32 md:h-48 bg-gradient-to-br from-slate-900 to-slate-800 relative">
-                <Image src="/images/test-prism.png" alt="Education" fill className="object-contain p-4 opacity-80 group-hover:opacity-100 transition-opacity" />
+                <Image src="/images/usecase-education.png" alt="Education" fill className="object-cover opacity-60 group-hover:opacity-80 transition-opacity" />
               </div>
               <div className="p-4 md:p-6">
                 <h3 className="text-lg md:text-xl font-bold mb-1 md:mb-2">Education</h3>
