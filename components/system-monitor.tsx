@@ -149,19 +149,19 @@ const SystemMonitor = () => {
     return (
         <div className="w-full bg-[#0B0F17] rounded-xl overflow-hidden border border-slate-800 shadow-[0_0_50px_rgba(0,0,0,0.5)] font-mono text-xs relative group ring-1 ring-white/5">
             {/* Header */}
-            <div className="flex items-center justify-between px-4 py-3 bg-[#111928] border-b border-slate-800">
+            <div className="flex flex-col md:flex-row md:items-center justify-between px-4 py-3 bg-[#111928] border-b border-slate-800 gap-2 md:gap-0">
                 <div className="flex items-center gap-3">
-                    <Activity size={16} className="text-emerald-500 animate-pulse" />
-                    <span className="text-emerald-500 font-bold tracking-[0.2em] text-sm">SYSTEM_MONITOR_V2.4</span>
+                    <Activity size={16} className="text-emerald-500 animate-pulse shrink-0" />
+                    <span className="text-emerald-500 font-bold tracking-[0.2em] text-sm max-md:text-xs">SYSTEM_MONITOR_V2.4</span>
                 </div>
-                <div className="flex items-center gap-4 text-slate-400">
+                <div className="flex items-center gap-4 text-slate-400 max-md:text-[10px] max-md:gap-2 justify-between w-full md:w-auto">
                     <span className="flex items-center gap-2">
                         <Clock size={12} />
                         T+{elapsed.toFixed(1)}s
                     </span>
                     <span className={`px-2 py-0.5 rounded text-[10px] font-bold border ${status === 'MONITORING' ? 'bg-emerald-500/10 border-emerald-500/40 text-emerald-400' :
-                            status === 'ANALYZING' ? 'bg-amber-500/10 border-amber-500/40 text-amber-400' :
-                                'bg-red-500/10 border-red-500/40 text-red-400 animate-pulse'
+                        status === 'ANALYZING' ? 'bg-amber-500/10 border-amber-500/40 text-amber-400' :
+                            'bg-red-500/10 border-red-500/40 text-red-400 animate-pulse'
                         }`}>
                         {status}
                     </span>
@@ -186,9 +186,9 @@ const SystemMonitor = () => {
                     </div>
                 </div>
 
-                <div className="grid grid-cols-12 gap-1 p-3">
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-1 p-3">
                     {/* 2. Detailed Channel Metrics (Left Col) */}
-                    <div className="col-span-8 grid grid-cols-2 gap-2">
+                    <div className="md:col-span-8 grid grid-cols-2 gap-2">
                         {EMOTION_CHANNELS.map((ch, idx) => (
                             <div key={ch.id} className="bg-[#1e293b]/40 border border-slate-800 p-2 rounded flex flex-col gap-1">
                                 <div className="flex justify-between items-center mb-1">
@@ -211,7 +211,7 @@ const SystemMonitor = () => {
                     </div>
 
                     {/* 3. System Logs (Right Col) */}
-                    <div className="col-span-4 bg-black border border-slate-800 rounded p-2 overflow-hidden flex flex-col h-full min-h-[140px]">
+                    <div className="md:col-span-4 bg-black border border-slate-800 rounded p-2 overflow-hidden flex flex-col h-full min-h-[140px]">
                         <div className="flex items-center gap-2 text-slate-500 mb-2 pb-2 border-b border-slate-800/50">
                             <Database size={10} />
                             <span className="text-[10px]">EVENT_LOG_STREAM</span>

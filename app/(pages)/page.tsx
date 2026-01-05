@@ -75,7 +75,7 @@ export default function Home() {
           <div className="flex flex-wrap gap-6 justify-center">
             <Link
               href="/technology"
-              className="group relative px-8 py-4 font-bold rounded-xl text-lg overflow-hidden"
+              className="group relative px-6 py-3 max-md:px-4 max-md:py-2 font-bold rounded-xl text-base max-md:text-sm overflow-hidden"
             >
               {/* Glass Background */}
               <div className="absolute inset-0 bg-gradient-to-r from-prism-violet/90 via-prism-blue/90 to-prism-green/90 backdrop-blur-xl animate-[rainbow-shimmer_6s_ease-in-out_infinite]" style={{ backgroundSize: '200% 200%' }} />
@@ -88,7 +88,7 @@ export default function Home() {
 
             <Link
               href="/business"
-              className="group relative px-8 py-4 font-bold rounded-xl text-lg overflow-hidden text-white"
+              className="group relative px-6 py-3 max-md:px-4 max-md:py-2 font-bold rounded-xl text-base max-md:text-sm overflow-hidden text-white"
             >
               {/* Glass Background */}
               <div className="absolute inset-0 bg-white/10 backdrop-blur-xl border-2 border-prism-violet/50" />
@@ -908,19 +908,19 @@ export default function Home() {
             SDK/API 통합부터 기술 협력까지, 다양한 형태의 협업이 가능합니다.
           </p>
 
-          <div className="grid grid-cols-3 max-md:grid-cols-1 gap-6 max-md:gap-4 mb-16 max-md:mb-4">
+          <div className="grid grid-cols-3 gap-6 max-md:gap-1 mb-16 max-md:mb-4">
             <a
               href={`mailto:${CONTACT_INFO.email}?subject=비즈니스 문의`}
-              className="group relative p-8 max-md:p-6 bg-card border-2 border-prism-orange/30 rounded-2xl hover:border-prism-orange hover:shadow-lg hover:shadow-prism-orange/20 transition-all duration-300"
+              className="group relative p-8 max-md:p-2 bg-card border-2 border-prism-orange/30 rounded-2xl hover:border-prism-orange hover:shadow-lg hover:shadow-prism-orange/20 transition-all duration-300"
             >
-              <div className="w-16 h-16 max-md:w-12 max-md:h-12 mx-auto mb-6 max-md:mb-4 bg-prism-orange/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Mail className="w-8 h-8 max-md:w-6 max-md:h-6 text-prism-orange" />
+              <div className="w-16 h-16 max-md:w-8 max-md:h-8 mx-auto mb-6 max-md:mb-2 bg-prism-orange/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <Mail className="w-8 h-8 max-md:w-4 max-md:h-4 text-prism-orange" />
               </div>
-              <h3 className="text-2xl max-md:text-xl font-bold mb-3 max-md:mb-2">{CONTACT_INFO.cta.business.title}</h3>
-              <p className="text-sm text-muted-foreground mb-4 max-md:mb-3">
+              <h3 className="text-2xl max-md:text-[10px] font-bold mb-3 max-md:mb-1 max-md:leading-tight text-center">{CONTACT_INFO.cta.business.title}</h3>
+              <p className="text-sm text-muted-foreground mb-4 max-md:mb-2 max-md:text-[8px] max-md:leading-tight text-center">
                 {CONTACT_INFO.cta.business.description}
               </p>
-              <div className="flex items-center justify-center gap-2 text-prism-orange font-semibold text-sm">
+              <div className="flex items-center justify-center gap-2 text-prism-orange font-semibold text-sm max-md:text-[9px]">
                 <span>문의하기</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -928,16 +928,16 @@ export default function Home() {
 
             <a
               href={`mailto:${CONTACT_INFO.email}?subject=파트너십 상담`}
-              className="group relative p-8 max-md:p-6 bg-card border-2 border-prism-blue/30 rounded-2xl hover:border-prism-blue hover:shadow-lg hover:shadow-prism-blue/20 transition-all duration-300"
+              className="group relative p-8 max-md:p-2 bg-card border-2 border-prism-blue/30 rounded-2xl hover:border-prism-blue hover:shadow-lg hover:shadow-prism-blue/20 transition-all duration-300"
             >
-              <div className="w-16 h-16 max-md:w-12 max-md:h-12 mx-auto mb-6 max-md:mb-4 bg-prism-blue/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Phone className="w-8 h-8 max-md:w-6 max-md:h-6 text-prism-blue" />
+              <div className="w-16 h-16 max-md:w-8 max-md:h-8 mx-auto mb-6 max-md:mb-2 bg-prism-blue/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <Phone className="w-8 h-8 max-md:w-4 max-md:h-4 text-prism-blue" />
               </div>
-              <h3 className="text-2xl max-md:text-xl font-bold mb-3 max-md:mb-2">{CONTACT_INFO.cta.partnership.title}</h3>
-              <p className="text-sm text-muted-foreground mb-4 max-md:mb-3">
+              <h3 className="text-2xl max-md:text-[10px] font-bold mb-3 max-md:mb-1 max-md:leading-tight text-center">{CONTACT_INFO.cta.partnership.title}</h3>
+              <p className="text-sm text-muted-foreground mb-4 max-md:mb-2 max-md:text-[8px] max-md:leading-tight text-center">
                 {CONTACT_INFO.cta.partnership.description}
               </p>
-              <div className="flex items-center justify-center gap-2 text-prism-blue font-semibold text-sm">
+              <div className="flex items-center justify-center gap-2 text-prism-blue font-semibold text-sm max-md:text-[9px]">
                 <span>상담 신청</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -945,16 +945,16 @@ export default function Home() {
 
             <a
               href={`mailto:${CONTACT_INFO.email}?subject=자료 요청`}
-              className="group relative p-8 max-md:p-6 bg-card border-2 border-prism-violet/30 rounded-2xl hover:border-prism-violet hover:shadow-lg hover:shadow-prism-violet/20 transition-all duration-300"
+              className="group relative p-8 max-md:p-2 bg-card border-2 border-prism-violet/30 rounded-2xl hover:border-prism-violet hover:shadow-lg hover:shadow-prism-violet/20 transition-all duration-300"
             >
-              <div className="w-16 h-16 max-md:w-12 max-md:h-12 mx-auto mb-6 max-md:mb-4 bg-prism-violet/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                <FileText className="w-8 h-8 max-md:w-6 max-md:h-6 text-prism-violet" />
+              <div className="w-16 h-16 max-md:w-8 max-md:h-8 mx-auto mb-6 max-md:mb-2 bg-prism-violet/10 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <FileText className="w-8 h-8 max-md:w-4 max-md:h-4 text-prism-violet" />
               </div>
-              <h3 className="text-2xl max-md:text-xl font-bold mb-3 max-md:mb-2">{CONTACT_INFO.cta.materials.title}</h3>
-              <p className="text-sm text-muted-foreground mb-4 max-md:mb-3">
+              <h3 className="text-2xl max-md:text-[10px] font-bold mb-3 max-md:mb-1 max-md:leading-tight text-center">{CONTACT_INFO.cta.materials.title}</h3>
+              <p className="text-sm text-muted-foreground mb-4 max-md:mb-2 max-md:text-[8px] max-md:leading-tight text-center">
                 {CONTACT_INFO.cta.materials.description}
               </p>
-              <div className="flex items-center justify-center gap-2 text-prism-violet font-semibold text-sm">
+              <div className="flex items-center justify-center gap-2 text-prism-violet font-semibold text-sm max-md:text-[9px]">
                 <span>자료 받기</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
