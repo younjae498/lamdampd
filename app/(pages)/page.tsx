@@ -119,6 +119,7 @@ export default function Home() {
                 ), label: "패턴 예측 정확도"
               },
               { value: "24/7", label: "실시간 모니터링" },
+              { value: "6DL", label: "다차원 정밀 분석" },
             ].map((stat, index) => (
               <div key={index} className="bg-card/50 backdrop-blur-sm border border-border p-4 md:p-6 rounded-xl text-center">
                 <div className="text-2xl md:text-4xl font-bold text-prism-orange mb-1 md:mb-2">{stat.value}</div>
