@@ -114,7 +114,7 @@ export default function TechnologyPage() {
          </section>
 
          {/* 멀티모달 입력 */}
-         <section className="max-md:py-8 px-6 md:px-12 lg:px-24">
+         <section className="mt-32 max-md:mt-16 max-md:py-8 px-6 md:px-12 lg:px-24">
             <div className="mb-16">
                <h2 className="text-6xl font-bold mb-6 max-md:text-2xl">4-Channel 멀티모달 퓨전</h2>
                <p className="text-xl text-muted-foreground mb-4">
