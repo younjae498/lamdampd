@@ -111,7 +111,14 @@ export default function Home() {
             {/* Placeholder for PROBLEM_SECTION.stats */}
             {[
               { value: "70%", label: "감정 인식률" },
-              { value: "Target 90%", label: "패턴 예측 정확도" },
+              {
+                value: (
+                  <div className="flex flex-col items-center justify-center -space-y-1 leading-none">
+                    <span className="text-sm max-md:text-xs font-medium text-prism-orange/80 tracking-widest uppercase">Target</span>
+                    <span>90%+</span>
+                  </div>
+                ), label: "패턴 예측 정확도"
+              },
               { value: "24/7", label: "실시간 모니터링" },
             ].map((stat, index) => (
               <div key={index} className="bg-card/50 backdrop-blur-sm border border-border p-4 md:p-6 rounded-xl text-center">
