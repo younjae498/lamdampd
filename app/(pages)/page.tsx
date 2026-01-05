@@ -803,10 +803,6 @@ export default function Home() {
             <p className="text-3xl max-md:text-2xl font-bold text-foreground mb-4">
               이 거대한 시장을 선점합니다
             </p>
-            <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
-              <span>목표:</span>
-              <span className="font-semibold text-foreground">{MARKET_DATA.growth.targetRevenue}</span>
-            </div>
           </div>
 
           <div className="mt-8 max-md:mt-6 text-center">

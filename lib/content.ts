@@ -92,7 +92,6 @@ export const MARKET_DATA = {
   },
   growth: {
     cagr: "21.9%",
-    targetRevenue: "연간 2천만 달러 이상",
   },
   sources: ["KPMG 2024", "Market & Market", "S&S Insider", "Acumen Research", "Saramin"],
 };
