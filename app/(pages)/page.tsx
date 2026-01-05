@@ -54,7 +54,7 @@ export default function Home() {
           </div>
 
           {/* 메인 헤드라인 */}
-          <h1 className="text-center text-[7rem] max-xl:text-[5.5rem] max-lg:text-[7vw] max-md:text-[8vw] font-black leading-[0.95] mb-6 !text-white" style={{ letterSpacing: '-0.015em' }}>
+          <h1 className="text-center text-[7rem] max-xl:text-[5.5rem] max-lg:text-[7vw] max-md:text-[12vw] font-black leading-[0.95] max-md:leading-[1.1] mb-6 !text-white" style={{ letterSpacing: '-0.015em' }}>
             보이지 않는
             <br />
             마음을
