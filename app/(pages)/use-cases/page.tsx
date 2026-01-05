@@ -30,7 +30,7 @@ export default function UseCasesPage() {
          </section>
 
          {/* VERTICAL 1: ADAPTIVE MOBILITY */}
-         <section className="max-md:mb-8 max-md:py-8 bg-card/30 border-y border-border">
+         <section className="py-24 max-md:mb-8 max-md:py-8 bg-card/30 border-y border-border">
             <div className="px-6 md:px-12 lg:px-24">
                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
                   <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-border">
