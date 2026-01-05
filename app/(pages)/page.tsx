@@ -110,7 +110,6 @@ export default function Home() {
             {/* Assuming PROBLEM_SECTION.stats is defined elsewhere, e.g., in lib/content.js */}
             {/* Placeholder for PROBLEM_SECTION.stats */}
             {[
-              { value: "70%", label: "감정 인식률" },
               {
                 value: (
                   <div className="flex flex-col items-center justify-center -space-y-1 leading-none">

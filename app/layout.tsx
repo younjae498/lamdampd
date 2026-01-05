@@ -16,7 +16,7 @@ export default function RootLayout({
   return (
     <html lang="ko" suppressHydrationWarning>
       <body
-        className={`antialiased min-h-screen bg-background text-foreground`}
+        className={`antialiased min-h-screen bg-background text-foreground tracking-wide`}
       >
         <ThemeProvider
           attribute="class"
