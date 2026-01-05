@@ -106,7 +106,7 @@ export default function UseCasesPage() {
          </section>
 
          {/* VERTICAL 2: AMBIENT HOME */}
-         <section className="mb-32 px-6 md:px-12 lg:px-24">
+         <section className="py-24 mb-32 px-6 md:px-12 lg:px-24">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
                <div>
                   <div className="flex items-center gap-6 mb-8">
