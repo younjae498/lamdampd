@@ -182,144 +182,122 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="relative aspect-square rounded-2xl overflow-hidden border-2 border-border bg-black">
-            {/* Image 1: 3D Wave */}
-            <div
-              className={`absolute inset-0 transition-opacity duration-1000 ${visualIndex === 0 ? 'opacity-100' : 'opacity-0'}`}
-            >
-              <Image
-                src="/images/pesma-visual-1.jpg"
-                alt="PESMA Multi-layer Visualization - 3D View"
-                fill
-                className="object-cover"
-              />
-              <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black via-black/80 to-transparent">
-                <div className="font-mono text-xs text-green-400 mb-2">
-                  Neural Prism Output: Layer A
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mb-16">
+            <div className="relative aspect-video bg-black rounded-2xl overflow-hidden border-2 border-border">
+              {/* Image 1: 3D Wave */}
+              <div
+                className={`absolute inset-0 transition-opacity duration-1000 ${visualIndex === 0 ? 'opacity-100' : 'opacity-0'}`}
+              >
+                <Image
+                  src="/images/pesma-visual-1.jpg"
+                  alt="PESMA Multi-layer Visualization - 3D View"
+                  fill
+                  className="object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black via-black/80 to-transparent">
+                  <div className="font-mono text-xs text-green-400 mb-2">
+                    Neural Prism Output: Layer A
+                  </div>
+                  <div className="font-mono text-[10px] text-slate-400">
+                    Topographic Manifold Projection
+                  </div>
                 </div>
-                <div className="font-mono text-[10px] text-slate-400">
-                  Topographic Manifold Projection
+              </div>
+
+              {/* Image 2: 2D Map */}
+              <div
+                className={`absolute inset-0 transition-opacity duration-1000 ${visualIndex === 1 ? 'opacity-100' : 'opacity-0'}`}
+              >
+                <Image
+                  src="/images/pesma-visual-2.png"
+                  alt="PESMA Multi-layer Visualization - 2D Map"
+                  fill
+                  className="object-cover scale-150"
+                />
+                <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black via-black/80 to-transparent">
+                  <div className="font-mono text-xs text-prism-violet mb-2">
+                    Neural Prism Output: Layer B
+                  </div>
+                  <div className="font-mono text-[10px] text-slate-400">
+                    Vector Field & Gradient Map
+                  </div>
                 </div>
               </div>
             </div>
 
-            {/* Image 2: 2D Map */}
-            <div
-              className={`absolute inset-0 transition-opacity duration-1000 ${visualIndex === 1 ? 'opacity-100' : 'opacity-0'}`}
-            >
-              <Image
-                src="/images/pesma-visual-2.png"
-                alt="PESMA Multi-layer Visualization - 2D Map"
-                fill
-                className="object-cover scale-150"
-              />
-              <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black via-black/80 to-transparent">
-                <div className="font-mono text-xs text-prism-violet mb-2">
-                  Neural Prism Output: Layer B
+            <div className="flex flex-col justify-center h-full">
+              <div className="mb-8">
+                <h3 className="text-3xl max-md:text-2xl font-bold mb-4">
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-violet to-prism-orange">
+                    개인별 감정 패턴의 시각적 차이
+                  </span>
+                </h3>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-8">
+                  동일한 자극도 개인의 심리적 기제에 따라 완전히 다른 연산 결과로 나타납니다.
+                  이러한 복잡성을 2D 이미지로 변환하여 직관적으로 비교·분석합니다.
+                </p>
+
+                <div className="grid grid-cols-4 gap-3">
+                  <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-violet transition-colors bg-black">
+                    <img
+                      src="/assets/pesma/pesma-7.png"
+                      alt="PESMA Vector 7"
+                      className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
+                    />
+                  </div>
+                  <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-blue transition-colors bg-black">
+                    <img
+                      src="/assets/pesma/pesma-8.png"
+                      alt="PESMA Vector 8"
+                      className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
+                    />
+                  </div>
+                  <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-green transition-colors bg-black">
+                    <img
+                      src="/assets/pesma/pesma-9.png"
+                      alt="PESMA Vector 9"
+                      className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
+                    />
+                  </div>
+                  <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-orange transition-colors bg-black">
+                    <img
+                      src="/assets/pesma/pesma-11.png"
+                      alt="PESMA Vector 11"
+                      className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
+                    />
+                  </div>
                 </div>
-                <div className="font-mono text-[10px] text-slate-400">
-                  Vector Field & Gradient Map
-                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Technical Specifications */}
+          <div className="mt-16 grid grid-cols-3 max-md:grid-cols-1 gap-6">
+            <div className="p-6 bg-card border border-border rounded-xl">
+              <div className="text-3xl font-bold text-prism-blue mb-2">Multi-layer</div>
+              <div className="text-sm text-muted-foreground mb-3">Computation</div>
+              <div className="text-xs text-muted-foreground">
+                다층 레이어 연산 결과를 단일 2D 이미지 평면에 압축 및 표현
+              </div>
+            </div>
+
+            <div className="p-6 bg-card border border-border rounded-xl">
+              <div className="text-3xl font-bold text-prism-orange mb-2">Vector</div>
+              <div className="text-sm text-muted-foreground mb-3">Image Format</div>
+              <div className="text-xs text-muted-foreground">
+                해상도 제약 없는 벡터 이미지로 변환하여 미세한 패턴까지 정밀하게 보존
+              </div>
+            </div>
+
+            <div className="p-6 bg-card border border-border rounded-xl">
+              <div className="text-3xl font-bold text-prism-violet mb-2">Target 95%</div>
+              <div className="text-sm text-muted-foreground mb-3">Target Accuracy</div>
+              <div className="text-xs text-muted-foreground">
+                CNN 기반 감정 분류 정확도 목표 (Research Goal)
               </div>
             </div>
           </div>
         </div>
-
-        {/* PESMA 2D 스펙트럼 비교 */}
-        <div className="mb-12 max-md:mb-4">
-          <h3 className="text-3xl max-md:text-2xl font-bold mb-8 max-md:mb-4 text-center">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-prism-violet to-prism-orange">
-              개인별 감정 패턴의 시각적 차이
-            </span>
-          </h3>
-          <p className="text-center text-muted-foreground mb-12 max-md:mb-6 max-w-3xl mx-auto">
-            동일한 자극도 개인의 심리적 기제에 따라 완전히 다른 연산 결과로 나타납니다.
-            <br />
-            이러한 복잡성을 2D 이미지로 변환하여 직관적으로 비교·분석합니다.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-4 max-md:grid-cols-2 gap-6 max-md:gap-4">
-          <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-violet transition-colors bg-black">
-            <img
-              src="/assets/pesma/pesma-7.png"
-              alt="PESMA Vector 7"
-              className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-              <div className="text-xs font-mono text-prism-violet">
-                ID: 7 | 2D Vector
-              </div>
-            </div>
-          </div>
-
-          <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-blue transition-colors bg-black">
-            <img
-              src="/assets/pesma/pesma-8.png"
-              alt="PESMA Vector 8"
-              className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-              <div className="text-xs font-mono text-prism-blue">
-                ID: 8 | 2D Vector
-              </div>
-            </div>
-          </div>
-
-          <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-green transition-colors bg-black">
-            <img
-              src="/assets/pesma/pesma-9.png"
-              alt="PESMA Vector 9"
-              className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-              <div className="text-xs font-mono text-prism-green">
-                ID: 9 | 2D Vector
-              </div>
-            </div>
-          </div>
-
-          <div className="group relative aspect-square rounded-xl overflow-hidden border border-border hover:border-prism-orange transition-colors bg-black">
-            <img
-              src="/assets/pesma/pesma-11.png"
-              alt="PESMA Vector 11"
-              className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-              <div className="text-xs font-mono text-prism-orange">
-                ID: 11 | 2D Vector
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Technical Specifications */}
-        <div className="mt-16 grid grid-cols-3 max-md:grid-cols-1 gap-6">
-          <div className="p-6 bg-card border border-border rounded-xl">
-            <div className="text-3xl font-bold text-prism-blue mb-2">Multi-layer</div>
-            <div className="text-sm text-muted-foreground mb-3">Computation</div>
-            <div className="text-xs text-muted-foreground">
-              다층 레이어 연산 결과를 단일 2D 이미지 평면에 압축 및 표현
-            </div>
-          </div>
-
-          <div className="p-6 bg-card border border-border rounded-xl">
-            <div className="text-3xl font-bold text-prism-orange mb-2">Vector</div>
-            <div className="text-sm text-muted-foreground mb-3">Image Format</div>
-            <div className="text-xs text-muted-foreground">
-              해상도 제약 없는 벡터 이미지로 변환하여 미세한 패턴까지 정밀하게 보존
-            </div>
-          </div>
-
-          <div className="p-6 bg-card border border-border rounded-xl">
-            <div className="text-3xl font-bold text-prism-violet mb-2">Target 95%</div>
-            <div className="text-sm text-muted-foreground mb-3">Target Accuracy</div>
-            <div className="text-xs text-muted-foreground">
-              CNN 기반 감정 분류 정확도 목표 (Research Goal)
-            </div>
-          </div>
-        </div>
-
       </section>
 
       {/* 핵심 가치 제안 */}
