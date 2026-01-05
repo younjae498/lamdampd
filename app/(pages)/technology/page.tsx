@@ -260,7 +260,7 @@ export default function TechnologyPage() {
          </section>
 
          {/* 조기 경보 시스템 */}
-         <section className="max-md:py-8 px-6 md:px-12 lg:px-24">
+         <section className="py-24 max-md:py-8 px-6 md:px-12 lg:px-24">
             <div className="grid lg:grid-cols-2 gap-16">
                <div>
                   <h2 className="text-5xl font-bold mb-8">
