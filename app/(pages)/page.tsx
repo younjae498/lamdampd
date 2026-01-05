@@ -340,7 +340,7 @@ export default function Home() {
 
             <div className="group relative bg-card border border-border rounded-xl overflow-hidden hover:border-prism-violet transition-colors">
               <div className="h-32 md:h-48 bg-gradient-to-br from-slate-900 to-slate-800 relative">
-                <Image src="/images/test-prism.png" alt="Education" fill className="object-cover opacity-60 group-hover:opacity-80 transition-opacity" />
+                <Image src="/images/test-prism.png" alt="Education" fill className="object-contain p-4 opacity-80 group-hover:opacity-100 transition-opacity" />
               </div>
               <div className="p-4 md:p-6">
                 <h3 className="text-lg md:text-xl font-bold mb-1 md:mb-2">Education</h3>
@@ -851,13 +851,13 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-3 max-lg:grid-cols-2 max-md:grid-cols-1 gap-4 max-md:gap-3">
+          <div className="grid grid-cols-3 gap-4 max-md:gap-1">
             {COMPETITIVE_ADVANTAGES.map((item, index) => (
               <div
                 key={index}
-                className="p-6 max-md:p-4 bg-card border border-border rounded-xl hover:border-prism-blue/50 transition-colors"
+                className="p-6 max-md:p-2 bg-card border border-border rounded-xl hover:border-prism-blue/50 transition-colors max-md:flex max-md:flex-col max-md:items-center max-md:text-center"
               >
-                <div className="flex items-center gap-3 mb-2">
+                <div className="flex items-center gap-3 mb-2 max-md:flex-col max-md:gap-1 max-md:mb-1">
                   {item.status === "YES" && (
                     <div className="w-6 h-6 rounded-full bg-prism-green/20 flex items-center justify-center flex-shrink-0">
                       <svg width="14" height="14" viewBox="0 0 14 14" fill="none" className="text-prism-green">
@@ -872,9 +872,9 @@ export default function Home() {
                       </svg>
                     </div>
                   )}
-                  <span className="text-sm font-semibold text-foreground">{item.feature}</span>
+                  <span className="text-sm font-semibold text-foreground max-md:text-[10px] max-md:break-keep">{item.feature}</span>
                 </div>
-                <div className="text-xs text-muted-foreground ml-9">
+                <div className="text-xs text-muted-foreground ml-9 max-md:ml-0 max-md:text-[9px]">
                   {item.status === "YES" ? "완전 지원" : "고해상도"}
                 </div>
               </div>
