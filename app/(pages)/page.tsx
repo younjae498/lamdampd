@@ -129,7 +129,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-16 items-center mb-12 md:mb-20">
             {/* 2D Spectrum Grid - Mobile Optimized */}
-            <div className="relative aspect-video md:aspect-square bg-black/50 rounded-2xl md:rounded-3xl overflow-hidden border border-border/50 shadow-2xl order-2 md:order-none">
+            <div className="relative aspect-[2/1] md:aspect-video bg-black/50 rounded-2xl md:rounded-3xl overflow-hidden border border-border/50 shadow-2xl order-2 md:order-none">
               <div className="absolute inset-0 grid grid-cols-2 grid-rows-2">
                 {pesmaImages.map((src, i) => (
                   <div key={i} className="relative border border-white/5">
