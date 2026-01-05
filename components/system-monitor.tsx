@@ -138,10 +138,10 @@ const SystemMonitor = () => {
             </div>
 
             {/* Main Visual Layout - Fixed Height */}
-            <div className="grid grid-cols-1 md:grid-cols-3 h-[400px] md:h-[320px]">
+            <div className="grid grid-cols-1 md:grid-cols-3 h-auto md:h-[360px]">
 
                 {/* Left: Graph Area (2/3 width on desktop) */}
-                <div className="relative md:col-span-2 bg-gradient-to-b from-transparent to-black/20" ref={containerRef}>
+                <div className="relative md:col-span-2 bg-gradient-to-b from-transparent to-black/20 min-h-[250px]" ref={containerRef}>
                     <canvas ref={canvasRef} className="w-full h-full block" />
 
                     {/* Floating Labels on Graph */}
@@ -156,10 +156,10 @@ const SystemMonitor = () => {
                 </div>
 
                 {/* Right: Metrics Panel (1/3 width) */}
-                <div className="border-t md:border-t-0 md:border-l border-white/5 bg-white/[0.02] p-6 flex flex-col justify-between">
+                <div className="border-t md:border-t-0 md:border-l border-white/5 bg-white/[0.02] p-5 flex flex-col justify-between gap-4 md:gap-0">
 
-                    <div className="space-y-4">
-                        <div className="text-xs font-bold text-white/40 uppercase tracking-widest mb-4">Signal Analysis</div>
+                    <div className="space-y-3">
+                        <div className="text-xs font-bold text-white/40 uppercase tracking-widest mb-3">Signal Analysis</div>
                         {EMOTION_CHANNELS.map((ch, idx) => (
                             <div key={ch.id} className="flex items-center justify-between group">
                                 <span className="text-xs text-white/60 group-hover:text-white transition-colors">{ch.fullName}</span>
