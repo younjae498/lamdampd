@@ -5,6 +5,7 @@ import { Network, Cpu, Zap, Activity, Layers, Database, Bell, TrendingUp } from 
 import { useState, useEffect } from "react";
 import { EyePictogram, SoundPictogram, MessagePictogram, HeartbeatPictogram } from "@/components/ui/pictograms";
 import SystemMonitor from "@/components/system-monitor";
+import { SolutionStepsSection } from "@/components/sections/SolutionStepsSection";
 
 export default function TechnologyPage() {
    // PESMA Image Cycling
@@ -258,6 +259,9 @@ export default function TechnologyPage() {
                </div>
             </div>
          </section>
+
+         {/* Technology Workflow - 4 Step Process */}
+         <SolutionStepsSection />
 
          {/* 조기 경보 시스템 */}
          <section className="py-24 max-md:py-8 px-6 md:px-12 lg:px-24">

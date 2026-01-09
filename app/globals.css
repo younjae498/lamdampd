@@ -1,92 +1,54 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 :root {
-  /* Prism Theme - Light Mode (Clean, Analytical, Laboratory) */
-  --background: #ffffff;
-  --foreground: #0f172a;
-  /* Slate 900 */
+  /* Digital Zen Theme - Neo-Ethereal & Data-Organic */
 
-  --card: #ffffff;
-  --card-foreground: #0f172a;
-
-  --popover: #ffffff;
-  --popover-foreground: #0f172a;
-
-  --primary: #0f172a;
-  --primary-foreground: #ffffff;
-
-  --secondary: #f1f5f9;
-  /* Slate 100 */
-  --secondary-foreground: #0f172a;
-
-  --muted: #f8fafc;
-  /* Slate 50 */
-  --muted-foreground: #64748b;
-  /* Slate 500 */
-
-  --accent: #f1f5f9;
-  --accent-foreground: #0f172a;
-
-  --destructive: #ef4444;
-  --destructive-foreground: #ffffff;
-
-  --border: #e2e8f0;
-  /* Slate 200 */
-  --input: #e2e8f0;
-  --ring: #94a3b8;
-  /* Slate 400 */
-
-  /* Prism Spectrum - The Core of the Brand */
-  /* Adjusted for better visibility on white backgrounds */
-  --prism-red: #ff3333;
-  --prism-orange: #ff8c00;
-  --prism-yellow: #f1c40f;
-  --prism-green: #27ae60;
-  --prism-blue: #2980b9;
-  --prism-indigo: #4834d4;
-  --prism-violet: #8e44ad;
-
-  --font-base-size: 0.95rem;
-}
-
-.dark {
-  /* Prism Theme - Dark Mode (Deep Black, Void-like) */
+  /* Background: Pure Black */
   --background: #000000;
-  /* Pure Black for OLED feel */
   --foreground: #ffffff;
-  /* Pure White */
 
-  --card: #0a0a0a;
-  /* Almost Black */
-  --card-foreground: #ffffff;
+  /* UI Surfaces */
+  --card: rgba(12, 10, 9, 0.4);
+  --card-foreground: #fafaf9;
 
-  --popover: #0a0a0a;
-  --popover-foreground: #ffffff;
+  --popover: #0c0a09;
+  --popover-foreground: #fafaf9;
 
-  --primary: #ffffff;
-  --primary-foreground: #000000;
+  --primary: #f8fafc;
+  --primary-foreground: #020617;
 
-  --secondary: #171717;
-  /* Neutral 900 */
-  --secondary-foreground: #ffffff;
+  --secondary: rgba(255, 255, 255, 0.05);
+  --secondary-foreground: #f8fafc;
 
-  --muted: #171717;
-  --muted-foreground: #a3a3a3;
-  /* Neutral 400 */
+  --muted: rgba(245, 245, 244, 0.03);
+  --muted-foreground: #a8a29e;
 
-  --accent: #171717;
-  --accent-foreground: #ffffff;
+  --accent: rgba(251, 191, 36, 0.1);
+  /* Amber tint */
+  --accent-foreground: #fef3c7;
 
-  --destructive: #7f1d1d;
+  --destructive: #be123c;
   --destructive-foreground: #ffffff;
 
-  --border: #262626;
-  /* Neutral 800 */
-  --input: #262626;
-  --ring: #d4d4d4;
-  /* Neutral 300 */
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.08);
+  --ring: rgba(251, 191, 36, 0.3);
+
+  /* Zen Emotion Palette (Organic & Fluid) */
+  /* Zen Emotion Palette (Organic & Fluid - Warm Edition) */
+  --zen-joy: #f59e0b;
+  /* Amber */
+  --zen-sadness: #78716c;
+  /* Warm Grey */
+  --zen-calm: #57534e;
+  /* Stone */
+  --zen-anger: #ef4444;
+  /* Red */
+  --zen-mystery: #ea580c;
+  /* Orange */
+
+  --font-inter: var(--font-inter);
+  --font-cormorant: var(--font-cormorant);
 }
 
 @theme inline {
@@ -110,294 +72,160 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  --color-prism-red: var(--prism-red);
-  --color-prism-orange: var(--prism-orange);
-  --color-prism-yellow: var(--prism-yellow);
-  --color-prism-green: var(--prism-green);
-  --color-prism-blue: var(--prism-blue);
-  --color-prism-indigo: var(--prism-indigo);
-  --color-prism-violet: var(--prism-violet);
+  --color-zen-joy: var(--zen-joy);
+  --color-zen-sadness: var(--zen-sadness);
+  --color-zen-calm: var(--zen-calm);
+  --color-zen-anger: var(--zen-anger);
+  --color-zen-mystery: var(--zen-mystery);
+
+  --font-sans: var(--font-noto);
+  --font-serif: var(--font-cormorant);
 }
 
-body {
-  background-color: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), sans-serif;
-  font-size: var(--font-base-size);
-  line-height: 1.6;
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-weight: 400;
+    /* Increased from light to normal for clarity */
+    line-height: 1.6;
+    cursor: none;
+    /* Hide default cursor for CustomCursor */
+  }
 }
 
-/* Glassmorphism Utilities - Prism Tint */
-.glass {
-  background: rgba(255, 255, 255, 0.7);
-  /* More opaque in light mode for clarity */
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(0, 0, 0, 0.05);
-  /* Subtle border for definition */
-  box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05);
-}
-
-.glass-card {
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-.text-gradient {
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-image: linear-gradient(to right, var(--prism-red), var(--prism-orange));
-}
-
+/* Typography Overrides */
 h1,
 h2,
 h3,
 h4,
-h5,
-h6 {
-  color: var(--foreground);
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  /* Tighter tracking for headlines */
+.font-serif {
+  font-family: var(--font-cormorant), serif;
+  letter-spacing: -0.01em;
+  /* Slightly less tight for better legibility */
 }
 
-/* Prism Button Styles - Light Refraction Concept */
-.btn-prism {
+/* Frosted Glass Utilities (Digital Zen) */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  /* Inner glow effect base */
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+    /* Inner glow */
+    0 8px 40px -12px rgba(2, 6, 23, 0.8);
+}
+
+.glass-card-hover {
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  /* Smooth easeOutQuint */
+}
+
+.glass-card-hover:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+    0 20px 60px -12px rgba(0, 0, 0, 0.9),
+    0 0 30px rgba(139, 92, 246, 0.1);
+  /* Subtle ambient glow */
+  transform: translateY(-4px) scale(1.005);
+}
+
+
+/* Text Gradients */
+.text-soul-gradient {
+  background: linear-gradient(135deg, var(--soul-cyan), var(--soul-magenta));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Blob Animation for Unconscious Card */
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+/* Ambient Aura Glow for Hero Orb */
+@keyframes aura-pulse {
+  0% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.6;
+    transform: scale(1.1);
+  }
+
+  100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+}
+
+/* Black Hole Glow Effect (Digital Zen) - Simplified */
+.black-hole-glow {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg,
-      var(--prism-violet) 0%,
-      var(--prism-blue) 25%,
-      var(--prism-green) 50%,
-      var(--prism-orange) 75%,
-      var(--prism-red) 100%);
-  background-size: 200% 200%;
-  animation: prism-shift 8s ease infinite;
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  background: transparent;
+  color: white;
   border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  z-index: 1;
 }
 
-.btn-prism::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg,
-      transparent,
-      rgba(255, 255, 255, 0.3),
-      transparent);
-  transition: left 0.5s;
+.black-hole-glow:hover {
+  background: black;
+  border-color: black;
+  transform: scale(1.1);
+  box-shadow:
+    0 0 30px 10px rgba(255, 255, 255, 0.1),
+    0 0 60px rgba(255, 255, 255, 0.05);
 }
 
-.btn-prism:hover::before {
-  left: 100%;
-}
-
-@keyframes prism-shift {
-
-  0%,
-  100% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-/* Prism Card - Spectral Border */
-.card-prism {
-  position: relative;
-  background: var(--card);
-  border: 2px solid transparent;
-  background-clip: padding-box;
-}
-
-.card-prism::before {
-  content: '';
-  position: absolute;
-  inset: -2px;
-  border-radius: inherit;
-  padding: 2px;
-  background: linear-gradient(135deg,
-      var(--prism-red),
-      var(--prism-orange),
-      var(--prism-yellow),
-      var(--prism-green),
-      var(--prism-blue),
-      var(--prism-violet));
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  opacity: 0.3;
-  transition: opacity 0.3s;
-}
-
-.card-prism:hover::before {
-  opacity: 0.6;
-}
-
-/* Light Scatter Effect */
-.light-scatter {
-  position: relative;
-}
-
-.light-scatter::after {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 0;
-  height: 0;
-  border-radius: 50%;
-  background: radial-gradient(circle,
-      rgba(255, 255, 255, 0.8) 0%,
-      transparent 70%);
-  transform: translate(-50%, -50%);
-  opacity: 0;
-  transition: all 0.6s ease;
-}
-
-.light-scatter:hover::after {
-  width: 300px;
-  height: 300px;
-  opacity: 0.15;
-}
-
-/* PESMA Image Cycling Animation */
-@keyframes pesma-cycle {
-
-  75%,
-  95% {
-    opacity: 0;
-  }
-
-  100% {
-    opacity: 1;
-  }
-}
-
-/* ========== PRISM ANIMATIONS ========== */
-
-/* Prism Light Refraction */
-@keyframes prism-refract {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
-/* Rainbow Shimmer Effect */
-@keyframes rainbow-shimmer {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
-/* Spectrum Rotation */
-@keyframes spectrum-rotate {
-  0% {
-    filter: hue-rotate(0deg);
-  }
-
-  100% {
-    filter: hue-rotate(360deg);
-  }
-}
-
-/* Light Beam Animation */
-@keyframes light-beam {
-  0% {
-    transform: translateX(-100%) rotate(45deg);
-    opacity: 0;
-  }
-
-  50% {
-    opacity: 0.6;
-  }
-
-  100% {
-    transform: translateX(200%) rotate(45deg);
-    opacity: 0;
-  }
-}
-
-/* Prism Glow Pulse */
-@keyframes prism-glow {
-
-  0%,
-  100% {
-    box-shadow: 0 0 20px rgba(138, 43, 226, 0.3),
-      0 0 40px rgba(0, 191, 255, 0.2);
-  }
-
-  50% {
-    box-shadow: 0 0 30px rgba(138, 43, 226, 0.5),
-      0 0 60px rgba(0, 191, 255, 0.4);
-  }
-}
-
-/* Flowing Light Animation */
-@keyframes light-flow {
-  0% {
-    stroke-dasharray: 0 1000;
-    stroke-dashoffset: 0;
-    opacity: 0;
-  }
-
-  10% {
-    opacity: 0.6;
-  }
-
-  90% {
-    opacity: 0.6;
-  }
-
-  100% {
-    stroke-dasharray: 1000 1000;
-    stroke-dashoffset: -1000;
-    opacity: 0;
-  }
-}
-
-/* Particle Flow Animation */
-@keyframes particle-flow {
-  0% {
-    cx: -50;
-    opacity: 0;
-  }
-
-  10% {
-    opacity: 0.8;
-  }
-
-  90% {
-    opacity: 0.8;
-  }
-
-  100% {
-    cx: 1400;
-    opacity: 0;
-  }
+.black-hole-glow:active {
+  transform: scale(0.95);
 }
